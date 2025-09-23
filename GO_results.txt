@@ -1,0 +1,68 @@
+Population	Ontology	Node ID	Name	FWER_high_rank
+Australia	biological_process	GO:0071897	DNA biosynthetic process	0.007
+Australia	biological_process	GO:0015074	DNA integration	0.058
+Australia	biological_process	GO:0006259	DNA metabolic process	0.105
+Australia	cellular_component	GO:0042575	DNA polymerase complex	0.011
+Australia	cellular_component	GO:0140535	intracellular protein-containing complex	0.025
+Australia	cellular_component	GO:0061695	transferase complex, transferring phosphorus-containing groups	0.066
+Australia	cellular_component	GO:0005811	lipid droplet	0.074
+Australia	cellular_component	GO:1990234	transferase complex	0.093
+Australia	cellular_component	GO:0005938	cell cortex	0.174
+Australia	cellular_component	GO:1902494	catalytic complex	0.299
+Italy	biological_process	GO:0006897	endocytosis	0.023
+Italy	biological_process	GO:0006996	organelle organization	0.029
+Italy	biological_process	GO:0006325	chromatin organization	0.094
+Italy	biological_process	GO:0002028	regulation of sodium ion transport	0.114
+Italy	biological_process	GO:0051276	chromosome organization	0.131
+Italy	biological_process	GO:0016043	cellular component organization	0.144
+Italy	biological_process	GO:0022607	cellular component assembly	0.167
+Italy	biological_process	GO:0045892	negative regulation of transcription, DNA-templated	0.171
+Italy	biological_process	GO:1902679	negative regulation of RNA biosynthetic process	0.171
+Italy	biological_process	GO:1903507	negative regulation of nucleic acid-templated transcription	0.171
+Italy	biological_process	GO:0045934	negative regulation of nucleobase-containing compound metabolic process	0.191
+Italy	biological_process	GO:0051253	negative regulation of RNA metabolic process	0.191
+Italy	biological_process	GO:0006333	chromatin assembly or disassembly	0.342
+Italy	biological_process	GO:0031497	chromatin assembly	0.342
+Italy	biological_process	GO:0043269	regulation of ion transport	0.36
+Italy	cellular_component	GO:0000786	nucleosome	0
+Italy	cellular_component	GO:0044815	DNA packaging complex	0
+Italy	cellular_component	GO:0032993	protein-DNA complex	0
+Italy	cellular_component	GO:0110165	cellular anatomical entity	0.002
+Italy	cellular_component	GO:0010008	endosome membrane	0.008
+Italy	cellular_component	GO:0000785	chromatin	0.011
+Italy	cellular_component	GO:0012506	vesicle membrane	0.02
+Italy	cellular_component	GO:0005774	vacuolar membrane	0.266
+Italy	cellular_component	GO:0030139	endocytic vesicle	0.278
+Italy	cellular_component	GO:0034045	phagophore assembly site membrane	0.378
+Italy	cellular_component	GO:0043197	dendritic spine	0.394
+Italy	cellular_component	GO:0044309	neuron spine	0.394
+Italy	molecular_function	GO:0030527	structural constituent of chromatin	0
+Italy	molecular_function	GO:0046982	protein heterodimerization activity	0
+Italy	molecular_function	GO:0044877	protein-containing complex binding	0.013
+Italy	molecular_function	GO:0031492	nucleosomal DNA binding	0.016
+Italy	molecular_function	GO:0046983	protein dimerization activity	0.017
+Italy	molecular_function	GO:0019107	myristoyltransferase activity	0.035
+Italy	molecular_function	GO:0033814	propanoyl-CoA C-acyltransferase activity	0.035
+Italy	molecular_function	GO:0050632	propionyl-CoA C2-trimethyltridecanoyltransferase activity	0.035
+Italy	molecular_function	GO:0050633	acetyl-CoA C-myristoyltransferase activity	0.035
+Italy	molecular_function	GO:0016408	C-acyltransferase activity	0.11
+Italy	molecular_function	GO:0031490	chromatin DNA binding	0.13
+Italy	molecular_function	GO:0016881	acid-amino acid ligase activity	0.19
+Italy	molecular_function	GO:0031491	nucleosome binding	0.23
+North America	biological_process	GO:0045005	DNA-dependent DNA replication maintenance of fidelity	0.269
+North America	biological_process	GO:0050808	synapse organization	0.345
+North America	cellular_component	GO:0000786	nucleosome	0.015
+North America	cellular_component	GO:0044815	DNA packaging complex	0.015
+North America	cellular_component	GO:0032993	protein-DNA complex	0.105
+North America	cellular_component	GO:0005765	lysosomal membrane	0.164
+North America	cellular_component	GO:0098852	lytic vacuole membrane	0.216
+North America	cellular_component	GO:0005813	centrosome	0.279
+North America	molecular_function	GO:0031490	chromatin DNA binding	0.003
+North America	molecular_function	GO:0031492	nucleosomal DNA binding	0.004
+North America	molecular_function	GO:0030527	structural constituent of chromatin	0.029
+North America	molecular_function	GO:0046983	protein dimerization activity	0.032
+North America	molecular_function	GO:0005515	protein binding	0.049
+North America	molecular_function	GO:0031491	nucleosome binding	0.091
+North America	molecular_function	GO:0046982	protein heterodimerization activity	0.22
+North America	molecular_function	GO:0005217	intracellular ligand-gated ion channel activity	0.311
+North America	molecular_function	GO:0044877	protein-containing complex binding	0.361

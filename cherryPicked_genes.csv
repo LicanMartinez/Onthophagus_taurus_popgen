@@ -1,0 +1,17 @@
+label	Country	Chr	start	PBS	PBS_std	n_snps	id	ecdy_description	OT2_description	ecdy_ID
+1	Australia	chr7	24598277	0.188205820215467	7.28852749980283	52	jg11129.t1	Uncharacterized protein	juvenile hormone acid O-methyltransferase-like	UniRef90_A0A139WJN5
+2	Australia	chr7	24621936	0.17220731008904	6.66878460227258	52	jg11131.t1	Methyltransf_11 domain-containing protein	juvenile hormone acid O-methyltransferase-like	UniRef90_A0A5N4AQV0
+3	Australia	chr8	16324290	0.149155532199866	6.42169039296503	50	jg14433.t1	DDE Tnp4 domain-containing protein	protein ALP1-like	UniRef90_A0A1B6KHN9
+4	Australia	chr8	16326263	0.149841311335665	6.45240397567379	25	jg14434.t1	Transcription factor Adf-1-like	transcription factor Adf-1-like	UniRef90_A0A6G0VY78
+5	Australia	chr8	16364952	0.169246000852203	7.32147027602035	23	jg14438.t1	SCAN domain-containing protein 3 (Fragment)	protein FAM200A-like	UniRef90_A0A087UJ93
+6	Italy	chr5	10078098	0.717843194286065	7.4233575059526	58	jg12997.t1	Odorant receptor	putative odorant receptor 92a, partial	UniRef90_A0A2P9JY68
+7	Italy	chr10	3263481	0.0945196132793862	3.78310967924046	155	jg15121.t1	TIMELESS_C domain-containing protein (Fragment)	protein timeless homolog	UniRef90_A0A0T6B8W9
+8	Italy	chr10	3302663	0.094934731791549	3.80305558248087	136	jg15125.t1	EGF-like domain containing protein (Fragment)	uncharacterized protein LOC111428217	UniRef90_A0A0T6AZG6
+9	NorthAmerica	chr1	10253647	0.142553142793166	3.45204023244095	97	jg5813.t1	Zinc finger and BTB domain-containing protein 14-like Protein	modifier of mdg4-like isoform X1	UniRef90_A0A139WDL5
+10	NorthAmerica	chr3	26625638	0.145414341132819	4.71220877541926	37	jg9014.t1	Homeobox protein B-H1-like Protein	homeobox protein MSX-2-like	UniRef90_D6WAD5
+11	NorthAmerica	chr5	6872860	0.588799486890983	5.5883441506378	105	jg12780.t1	Protein-tyrosine-phosphatase	phosphatidylinositol phosphatase PTPRQ-like	UniRef90_A0A5N4B3T8
+12	NorthAmerica	chr5	6889355	0.612320633469108	5.85266699154707	104	jg12782.t1	Odorant receptor	odorant receptor Or1-like	UniRef90_A0A482WEL2
+13	NorthAmerica	chr5	6935531	0.630524370064639	6.05723454339295	102	jg12789.t1	HEAT repeat-containing protein 6	HEAT repeat-containing protein 6 isoform X1	UniRef90_A0A0T6AV78
+14	NorthAmerica	chr7	24598277	0.186764867398229	4.52787503594788	52	jg11129.t1	Uncharacterized protein	juvenile hormone acid O-methyltransferase-like	UniRef90_A0A139WJN5
+15	NorthAmerica	chr7	24621936	0.183794950315117	4.42710508850279	52	jg11131.t1	Methyltransf_11 domain-containing protein	juvenile hormone acid O-methyltransferase-like	UniRef90_A0A5N4AQV0
+16	NorthAmerica	chr11	4756074	0.283228921705354	7.51877342289396	70	jg845.t1	Regulatory protein zeste	myb/SANT-like DNA-binding domain-containing protein 4	UniRef90_B4K5I9

@@ -1,0 +1,2942 @@
+---
+title: "Script for analysis and visualization of Onthophagus taurus population genomics"
+author: "Lican Martínez"
+date: "2025-09-23"
+output:
+  html_document:
+    toc: true
+    toc_depth: 6
+---
+
+```{r, echo=F}
+
+knitr::opts_chunk$set(eval=F, echo=T)
+
+
+```
+
+
+# Preliminary set up
+
+All R code has been run with R 4.3.0
+
+## Dependencies
+
+```{r dependencies}
+library(ggplot2)
+library(sf)
+library(gt)
+library(ggrepel)
+library(scales)
+library(ggh4x)
+library(stringr)
+library(pheatmap)
+library(ggtree)
+library(ggpubr)
+library(snpR)
+library(GenomicRanges)
+library(IRanges)
+library(GOfuncR)
+library(ggnewscale) 
+library(dplyr)
+library(tidyr)
+
+
+```
+
+## Samples metadata
+
+```{r reading metadata}
+
+setwd("D:/Lican/uni/Doctorado/Workspace/Onthophagus/Analysis/")
+
+
+# table with collection site of each sample
+samples_sites =
+  readODS::read_ods('../Specimens extracted_CDGenomics_.ods') %>% 
+  select(c('ID', 'Locality')) %>% 
+    mutate(id=paste0(ID, '_sorted_algn')) %>% 
+  dplyr::rename(site=Locality)
+
+# coordinates of each collection site
+sites_coords =
+  readODS::read_ods('../Specimens extracted_CDGenomics_.ods', 
+                                 sheet = 'sites', col_names = F) %>% 
+  filter(!is.na(...2)) %>% 
+  `colnames<-`(.[1,]) %>% 
+  dplyr::slice(-1)
+
+# join samples to site coordinates
+full_sites=full_join(samples_sites, sites_coords) %>% 
+  dplyr::mutate(ID=as.character(ID)) %>% 
+  `rownames<-`(.$id)
+
+# populations popmap (will be replaced for metapopulations by region)
+pops = read.csv('popmaps/popmap_sites.txt', sep = '\t', header = F) %>% 
+  `names<-`(c('id', 'pop_name'))
+
+# polygons for general subregions to define metapopulations
+subr = st_read('./popmaps/Subregions.kml') %>% st_as_sf()
+
+subr %>% 
+  mutate(Name = ifelse(Name=='USA_midWest', 'USA_mid-West', 
+                       ifelse(Name=='USA_east', 'USA_East', Name)))
+
+# asign samples to metapopulations based on geographic origin
+points = st_as_sf(full_sites, coords = c('lon', 'lat')) %>% 
+  `st_crs<-`(st_crs(subr))
+
+points_subr=
+  st_join(points, subr) %>% 
+  st_drop_geometry() %>% 
+  select(c('id', 'Name', 'site')) %>%
+  mutate(Name=ifelse(site=="UF Santa Fe River Ranch", 'USA_Florida', 
+                     ifelse(site=='Jerrabomberra, ACT', 'Australia_Canberra', Name)), 
+         Country=ifelse(grepl('USA', Name), 'USA', 
+                          ifelse(grepl('Australia', Name), 'Australia', 
+                                ifelse(grepl('Italy', Name), 'Italy', Name))),
+         Continent=ifelse(grepl('USA', Name), 'North America', 
+                          ifelse(grepl('Australia', Name), 'Australia', 
+                                'Europe'))) %>%
+  as.data.frame() %>% 
+  `rownames<-`(.$id)
+
+st_join(points, subr) %>%
+  st_drop_geometry() %>%
+  select(c('id', 'Name')) %>%
+  write.table(file='./popmaps/popmap_subcountries.txt', sep='\t', 
+              row.names = F, col.names = F, quote = F)
+
+```
+
+## Maps downloading and preparation
+
+```{r maps preparation}
+
+us_map = rnaturalearth::ne_states(country =  c('United States of America', 'Canada'), 
+                                     # scale = 'large', 
+                                  returnclass = c("sf"))
+
+oc_map=rnaturalearth::ne_countries(continent =  'Oceania', 
+                                   scale = 'large', returnclass = c("sf"))
+
+it_map=rnaturalearth::ne_countries(continent =  'Europe', 
+                                   scale = 'large', returnclass = c("sf"))
+
+# Generating new coordinates for samples hex-mapping
+# Split by continent to project to specific UTM in each region.
+
+hex_ceontriods =
+  full_sites %>%
+  dplyr::count(site, lon, lat) %>%
+  left_join(points_subr %>% select(-1) %>% unique()) %>% 
+  mutate(lat=as.numeric(lat), 
+         lon=as.numeric(lon)) %>% 
+  mutate(lat=ifelse(site=='Torino (IPLA) or Pianezza', lat+0.5, lat), 
+         lon=ifelse(site=='Torino (IPLA) or Pianezza', lon-0.5, lon))  %>% 
+  
+  mutate(lat=ifelse(site=='Torino (IPLA)', lat-2, lat), 
+         lon=ifelse(site=='Torino (IPLA)', lon-0, lon))  %>% 
+  
+  mutate(lon=ifelse(site=='Whitehall, Athens', lon-1.5, lon), 
+         lat=ifelse(site=='Whitehall, Athens', lat-1.5, lat))  %>% 
+  
+  mutate(lon=ifelse(site=='Goldsboro', lon+1.5, lon), 
+         lat=ifelse(site=='Goldsboro', lat-1.5, lat))  %>% 
+  
+  mutate(lon=ifelse(site=='Mt. Cucco', lon+1, lon), 
+         lat=ifelse(site=='Mt. Cucco', lat-1.5, lat))  %>% 
+  
+  mutate(lon=ifelse(site=='Wantagong, NSW', lon+1, lon), 
+         lat=ifelse(site=='Wantagong, NSW', lat-2.3, lat))  %>% 
+  
+  mutate(lon=ifelse(site=='Gerogery, NSW', lon-3, lon), 
+         lat=ifelse(site=='Gerogery, NSW', lat+0, lat))   %>% 
+  
+  mutate(lon=ifelse(site=='Jerrabomberra, ACT', lon+1.1, lon), 
+         lat=ifelse(site=='Jerrabomberra, ACT', lat+4, lat))   %>% 
+  
+  mutate(lon=ifelse(site=='Manjimup', lon+1.5, lon), 
+         lat=ifelse(site=='Manjimup', lat+0, lat))  %>% 
+  
+  st_as_sf(coords = c("lon", "lat"), crs = st_crs(it_map)) %>% 
+  mutate(continent = ifelse(stringr::str_detect(Name, 'USA'), 'North America', 
+                            ifelse(str_detect(Name, 'Australia'), 'Australia', 
+                                   'Europe')))
+
+centroids_ls =
+  hex_ceontriods %>% group_split(continent, .keep = T) %>% 
+  `names<-`(hex_ceontriods$continent %>% as.factor() %>% levels())
+  
+  
+hex_points_ls = list()
+
+crs_transformations_vector = 
+  c("+proj=utm +zone=53", #australia
+    "+proj=utm +zone=31", #Europe
+    "+proj=utm +zone=16" #usa
+    ) %>% 
+  `names<-`(hex_ceontriods$continent %>% as.factor() %>% levels())
+
+sampler_hex = function(x){
+  
+  switch.i=T
+  
+  for (i in 1:1000) {
+    
+    if (switch.i) {
+      y=st_sample(x=x, size=x$n,
+              type='hexagonal') %>%
+        st_as_sf()
+      
+      switch.i=nrow(y)!=x$n
+    }
+    
+  }
+  return(y)
+}
+
+for (p in 1:length(centroids_ls)) {
+  
+  hex_ceontriods = centroids_ls[[p]] %>% 
+    st_transform(crs = crs_transformations_vector[p])
+  
+  if (names(centroids_ls)[p]=='Australia') {
+    dist_buff = 70000
+  }else{
+    dist_buff = 40000
+  }
+  
+  hex_polygons=
+    st_buffer(hex_ceontriods, 
+              dist = dist_buff*sqrt(hex_ceontriods$n))
+  
+  
+  hex_polygons.ls = hex_polygons %>% 
+    split(hex_polygons$site)
+  
+  hex_points.ls=list()
+  
+  for (i in 1:length(hex_polygons.ls)) {
+    
+    y = sampler_hex(x=hex_polygons.ls[[i]])
+    
+      y$site=hex_polygons.ls[[i]]$site
+      y$n=hex_polygons.ls[[i]]$n
+      y$Name=hex_polygons.ls[[i]]$Name
+      
+    hex_points.ls[[i]] = y
+  }
+  
+  hex_points_p =
+    hex_points.ls %>% 
+    bind_rows() %>%
+    st_transform(crs = "+proj=longlat +datum=WGS84") %>% 
+    mutate(continent = centroids_ls[[p]]$continent[1])
+  
+  hex_points_ls[[p]] = hex_points_p
+  
+}
+
+
+hex_points = hex_points_ls %>% 
+    bind_rows() %>% 
+  arrange(site)
+
+
+```
+
+# Analysis main script
+
+## RADseq raw data pre-processing
+
+Reads were manually inspected for quality check using fastQC. No dropping or trimming was performed.
+
+### Reads Mapping
+
+```{bash}
+
+
+```
+
+
+### Variant calling
+
+```{bash}
+
+N/u/ezattara/Carbonate/bin/stacks-2.64/gstacks \
+  -I /N/u/ezattara/Carbonate/slate/otau_radseq/BWA_alignments/sorted \
+  -O gstacks \
+  -M allpops.tsv \
+  -t 8
+
+```
+
+
+## Neutral variation analysis
+
+### Analysis of Global genetic variation and structure
+
+#### Variants selection with populations stacks
+
+```{bash populations maf5}
+
+mkdir populations_output/maf05_R95
+
+# with outputs for radpainter, admikture (plink format) and everything else (vcf)
+
+populations \
+  -P ./gstacks/ \
+  -O populations_output/maf05_R95 \
+  -M ./popmaps/popmap_continents.txt \
+  --min-maf 0.05 \
+  -R 0.95 \
+  -t 4 \
+  --vcf \
+  --radpainter \
+  --plink
+
+```
+
+#### Global Admixture
+
+```{bash, eval=F}
+
+cd populations_output/maf01_R95
+
+# plink to parse genotypes
+plink --file populations.plink \
+  --recode12 --out \
+  admixture --allow-extra-chr
+
+# admixture for different Ks
+for K in 1 2 3 4 5 6 7 8 9
+do 
+admixture32 --cv admixture.ped \
+  $K -j6 | tee log${K}.out 
+done
+
+
+csv_file="loglikelihood_table.csv"
+
+# Initialize CSV file with headers
+echo "k,logLik" > "$csv_file"
+
+# Loop through files from log1.out to log8.out
+for i in {1..9}; do
+    file="log${i}.out"
+    
+    # Check if file exists
+    if [ -e "$file" ]; then
+        # Extract Loglikelihood value from the line starting with "Loglikelihood"
+        loglikelihood=$(grep "^Loglikelihood:" "$file" | awk '{print $2}')
+        
+        # Output file number and Loglikelihood value in CSV format
+        echo "${file:3:1},$loglikelihood" >> "$csv_file"
+    fi
+done
+
+```
+
+##### Reading results
+
+```{r adm reading}
+
+samples=
+  read.csv('./populations_output/maf05_R95/admixture.nosex',
+           sep='\t',  header = F) %>%
+  dplyr::select(2) %>%
+  unlist() %>%
+  c()
+
+in.ls=list()
+long.ls=list()
+
+kmax=list()
+
+k.select=9
+
+for (i in 2:k.select) {
+  
+  x=read.csv(sep=' ',
+             paste0('./populations_output/mac1_R95/admixture.',
+                    i, '.Q'), 
+             header = F)
+  colnames(x) = paste0('pop', 1:i)
+  
+  
+  x.max=x %>% 
+    mutate(max=colnames(x)[max.col(x)], 
+             id=samples %>% `names<-`(NULL)) %>% 
+    select(id, max)
+  
+  df2=
+    x.max %>% 
+    left_join(points_subr)
+  
+  # colnames(df2)[colnames(df2)=='max']=paste0('maxK', i)
+  
+  
+  kmax[[i-1]]=df2
+  
+  
+  x$id = samples
+  x$k = paste0('k = ', i)
+  
+  in.ls[[i-1]]=x
+    long.ls[[i-1]]=pivot_longer(x, cols = 1:i)
+}
+
+names(in.ls) = paste0('K=', 2:k.select)
+names(long.ls) = paste0('K=', 2:k.select)
+names(kmax) = paste0('K=', 2:k.select)
+
+long.df=
+  bind_rows(long.ls) %>%
+  right_join(pops) %>% 
+  right_join(points_subr) %>% 
+  right_join(sites_coords, 'site') %>% 
+  mutate(Name = ifelse(Name=='USA_midWest', 'USA_mid-West',
+                       ifelse(Name=='USA_east', 'USA_East', Name))) %>% 
+  # create some hierarchy in populations
+  mutate(sub_pop_usa.aus = ifelse(Name %in% c("USA_mid-West",
+                                              "USA_East",
+                                              "Australia_East"),
+                                  pop_name, Name), 
+         continent=  ifelse(Name %in% c("USA_mid-West", "USA_East", 'USA_Florida'), "North America",
+                            ifelse(Name %in% c("Australia_East", "Australia_West", "Australia_Canberra"), "Australia", 'Europe')) %>% 
+           as.factor() %>% relevel('Europe'))
+
+cols=c("#EE0000", "#1874CD", "#FF7F24", "#9A32CD", "#FFFF00", "#008B00", "#FF6EB4", "#8B5A2B", "#00CD00") %>% 
+  `names<-`(paste0('pop', 1:9))
+
+```
+
+##### Admixture plotting
+
+logLikelihood curve respective to K
+
+```{R logLik curve plot}
+
+read.csv('./populations_output/maf05_R95/loglikelihood_table.csv') %>% 
+  ggplot()+theme_bw()+
+  geom_point(aes(k, logLik), size=3)+
+  geom_line(aes(k, logLik))+
+  scale_x_continuous(breaks=c(1:8))
+
+ggsave(filename = '../manuscript/Submission/assets/Admixture_maf05_R95_logLikelihood_curve.pdf', 
+       device = 'pdf',
+       units = 'cm', width = 12, height = 6)
+
+```
+
+```{r admixture plot}
+
+adm.p=
+  long.df %>% 
+  filter(k %in% paste0('k = ', c(2:8))) %>% 
+  
+  
+  mutate(Name = gsub('Australia_', '', Name) %>% 
+           gsub('USA_', '', .) %>% 
+           gsub('_North', '', .) %>% 
+           gsub('_South', '', .)) %>% 
+  mutate(ID=gsub('_sorted_algn', '', id), 
+         Name=gsub('_', '
+', Name)) %>% 
+  mutate(Name=factor(Name, levels=c('mid-West', 'East', 'Florida', 'Canberra',
+                                    'West', 'Italy', 'France', 'Spain'
+  )[8:1] %>% gsub('_', '
+', .)),) %>%
+  mutate(continent = factor(continent, levels=c('North America', 'Europe', 'Australia'))) %>% 
+  
+  mutate(n_blank=as.numeric(as.factor(sub_pop_usa.aus))) %>% 
+  mutate(sub_pop_usa.aus_blank = strrep(" ", times = n_blank)) %>% 
+  ggplot()+
+  theme_classic()+
+  geom_col(aes(id, value, fill=name), 
+           col='gray10',
+           position = 'stack', width = 1, lwd=0.1)+
+  
+  ggh4x::facet_nested(k~continent+Name                      , 
+                      scales = 'free', switch = 'y', space = "free")+
+  
+  scale_fill_manual(values = cols)+
+  labs(fill='Pop', 
+       x=NULL)+
+  theme(axis.text.y = element_blank(), 
+        axis.title.y = element_blank(), 
+        axis.line = element_blank(), 
+        axis.ticks.y = element_blank(), 
+        strip.text.x = element_text(size = 10,
+                                    margin = margin(.25, 0, .25, 0, "cm"), 
+                                    vjust = 0.5), 
+        strip.text.y = element_text(size=13),
+        legend.position = 'none', 
+        legend.direction = 'horizontal', 
+        axis.text.x=element_blank(),
+        axis.ticks = element_blank(), 
+        panel.spacing = unit(0.2, "lines"))
+
+ggsave('../manuscript/Submission/assets/Admixture_plot_maf05_R95_k2-8.pdf', adm.p, 
+       device = 'pdf',
+       units = 'cm', width = 30, height = 12)
+
+ggsave('../manuscript/Submission/assets/Admixture_plot_maf05_R95_k2-8.svg', adm.p, 
+       device = 'svg',
+       units = 'cm', width = 30, height = 12)
+```
+
+#### VCF based analysis (PCA and summary stats)
+
+```{r maf05}
+snps_maf05=
+  read_vcf('./populations_output/maf05_R95/populations.snps.vcf')
+
+meta0 = snps_maf05@sample.meta
+
+snps_maf05@sample.meta=
+  meta0 %>% 
+  left_join(points_subr %>% rename(sampID=id))
+
+snps_maf05@snp.meta=
+  snps_maf05@snp.meta %>% 
+  mutate(CHROM=gsub('\\.', '_', CHROM))
+
+```
+
+```{r maf01}
+
+snps_maf01=
+  read_vcf('./populations_output/maf01_R95/populations.snps.vcf')
+
+meta0 = snps_maf01@sample.meta
+
+snps_maf01@sample.meta=
+  meta0 %>% 
+  left_join(points_subr %>% rename(sampID=id))
+
+snps_maf01@snp.meta=
+  snps_maf01@snp.meta %>% 
+  mutate(CHROM=gsub('\\.', '_', CHROM))
+
+```
+
+##### PCA
+
+```{r PCA}
+
+global_pca_cols = c("#FF4040", "#FFB90F", "#FFFF00", "#8A2BE2", "#66CD00") %>% 
+  `names<-`(c('Spain', 'France', 'Italy', 
+              'Australia', 'North America'))
+
+pca=
+  snps_maf05 %>%
+  plot_clusters(facets = 'Country')
+
+pca$data$pca  %>% 
+  mutate(Country=ifelse(Country=='USA', 'North America', Country)) %>% 
+  mutate(Country=factor(Country, levels=c('Spain', 'France', 'Italy', 
+                                          'Australia', 'North America'))) %>% 
+  ggplot(aes(PC1, PC2))+
+  stat_ellipse(level = 0.95, linewidth = 0.5, aes(col=Country), 
+               show.legend = F)+
+  geom_point(aes(fill=Country), 
+             pch=21, size=1.6, alpha=0.7)+
+  scale_fill_manual(values = global_pca_cols)+
+  scale_color_manual(values = global_pca_cols)+
+  theme_bw()+
+  labs(fill = NULL,
+       x= paste0('PC1 (', round(pca$pca_loadings[1], 2), ' %)'),
+       y= paste0('PC2 (', round(pca$pca_loadings[2], 2), ' %)')
+  )+
+  guides(fill = guide_legend(override.aes = list(size=3)))+
+  theme(legend.position = "top", 
+        legend.direction="horizontal", 
+        legend.justification = "left",
+        legend.margin = margin(t=-2, r=0, b=-5, l=0),
+        legend.spacing = unit(0, "mm"))+
+  guides(fill=guide_legend(nrow=2, byrow=T))
+
+ggsave('../manuscript/Submission/assets/PCA_global_maf05_small.pdf', 
+       device = 'pdf', 
+       width = 9, height=10, units='cm')
+
+ggsave('../manuscript/Submission/assets/PCA_global_maf05_small.svg', 
+       device = 'svg', 
+       width = 8, height=10, units='cm')
+
+
+
+```
+
+##### Summary statistics
+
+###### Single-pop stats
+
+```{r single stats}
+
+snps_GlobalSummStatsTable=snps_maf01
+
+# variant sites
+snps_GlobalSummStatsTable = snps_GlobalSummStatsTable %>% 
+  calc_seg_sites(facets = 'Country')%>% 
+  calc_he(facets = 'Country')%>% 
+  calc_pi(facets = 'Country')%>% 
+  calc_fis(facets = 'Country')%>% 
+  calc_tajimas_d(facet=c('Country'), par=2, global = T)%>% 
+  calc_allelic_richness(facets = 'Country')%>% 
+  calc_private(facets = 'Country', rarefaction = T)%>% 
+  calc_pairwise_fst(facets = 'Country')
+
+
+```
+
+###### Fst matrix
+
+```{r}
+
+long_fst_mat1=
+snps_GlobalSummStatsTable@weighted.means %>% 
+  filter(grepl('~', subfacet), facet=='Country') %>% 
+  select(subfacet, mean_fst) %>% 
+  separate(subfacet, '~', into=c('pop1', 'pop2'))
+
+long_fst_mat2=
+  long_fst_mat1 %>% 
+  rename(p2=pop1, pop1=pop2) %>% 
+  rename(pop2=p2) %>% 
+  full_join(long_fst_mat1) %>% #head
+  bind_rows(data.frame(pop1=unique(c(long_fst_mat1$pop2, long_fst_mat1$pop1)), 
+                       pop2=unique(c(long_fst_mat1$pop2, long_fst_mat1$pop1)), 
+                       mean_fst=NA)) %>% 
+  mutate(pop1=factor(pop1, levels=c('Spain', 'France', 'Italy', 'Australia', 'USA')), 
+         pop2=factor(pop2, levels=c('Spain', 'France', 'Italy', 'Australia', 'USA')[5:1]))
+  
+```
+
+###### Gen_dist matrix
+
+```{r}
+
+snps_GlobalSummStatsTable=
+  calc_genetic_distances(snps_GlobalSummStatsTable, facets = 'Country')
+
+distances=
+get.snpR.stats(snps_GlobalSummStatsTable, facets = 'Country', 
+               stats = 'genetic_distance')
+
+long_dst_mat2=
+distances$Country$.base$Edwards %>% 
+  as.matrix() %>% 
+  as.data.frame() %>% 
+  mutate(pop1=rownames(.)) %>% 
+  pivot_longer(1:5, names_to = 'pop2', values_to = 'dist') %>% 
+  mutate(dist=ifelse(dist==0, NA, dist)) %>% 
+  mutate(pop1=factor(pop1, levels=c('Spain', 'France', 'Italy', 'Australia', 'USA')), 
+         pop2=factor(pop2, levels=c('Spain', 'France', 'Italy', 'Australia', 'USA')[5:1]))
+
+```
+
+###### Table buil and export
+
+```{r table build}
+
+single_stats=
+snps_GlobalSummStatsTable@weighted.means %>% 
+  filter(!grepl('~', subfacet), 
+         snp.subfacet=='.base', 
+          facet=='Country') %>% 
+  select(Population=subfacet, 
+         `Seg. Sites`=seg_sites, 
+         He=weighted_mean_he, 
+         Pi=weighted_mean_pi, 
+         Richness=weighted_mean_richness, 
+         Private=total_pa_corrected, 
+         Fis=weighted_mean_fis, 
+         `Tajima's D`=global_D)
+
+
+pairwise_stats_fst=
+long_fst_mat2 %>% 
+  rename(Population=pop1) %>% 
+  mutate(mean_fst=ifelse(is.na(mean_fst), 0, mean_fst)) %>%
+  pivot_wider(values_from = 'mean_fst', names_from = 'pop2') %>% 
+  as.data.frame()
+
+
+pairwise_stats_dist=
+long_dst_mat2 %>% 
+  rename(Population=pop1) %>% 
+  mutate(dist=ifelse(is.na(dist), 0, dist)) %>%
+  pivot_wider(values_from = 'dist', names_from = 'pop2') %>% 
+  `colnames<-`(paste0('dst_', colnames(.))) %>% 
+  rename(Population=dst_Population)
+
+sample_size = snps_GlobalSummStatsTable@sample.meta %>% 
+  count(Country) %>% 
+  rename(N=n, Population=Country) %>% 
+  `rownames<-`(.$Population)
+
+both=
+  sample_size[c('Spain', 'France', 'Italy', 'Australia', 'USA'),] %>% 
+  left_join(single_stats[c(4, 2, 3, 1, 5),]) %>% 
+  left_join(pairwise_stats_fst[,c(1, 5, 3, 4, 2, 6)]) %>% 
+  left_join(pairwise_stats_dist[,c(1, 5, 3, 4, 2, 6)])
+
+both_print = both %>% 
+  mutate(`Seg. Sites`=round(`Seg. Sites`), 
+         He=round(He, 3), 
+         Pi=round(Pi, 3), 
+         Richness=round(Richness, 2), 
+         Private=round(Private), 
+         Fis=round(Fis, 2), 
+         `Tajima's D`=round(`Tajima's D`, 3), 
+         fst_Spain=round(Spain, 3), 
+         fst_France=round(France, 3), 
+         fst_Italy=round(Italy, 3), 
+         fst_Australia=round(Australia, 3), 
+         fst_USA=round(USA, 3), 
+         dst_Spain=round(dst_Spain, 3), 
+         dst_France=round(dst_France, 3), 
+         dst_Italy=round(dst_Italy, 3), 
+         dst_Australia=round(dst_Australia, 3), 
+         dst_USA=round(dst_USA, 3))
+  
+
+write.table(both_print, './results/stats_table_maf01.tsv', sep='\t', quote = F, row.names = F)
+
+
+```
+
+```{r print table}
+
+# 1. Create matrix block (Fst upper triangle, dst lower triangle)
+populations <- both_print$Population
+n_pops <- length(populations)
+mat_block <- matrix(0, nrow = n_pops, ncol = n_pops)
+
+for (i in 1:n_pops) {
+  for (j in 1:n_pops) {
+    if (i < j) {  # Upper triangle (Fst)
+      mat_block[i, j] <- both_print[i, paste0("fst_", populations[j])]
+    } else if (i > j) {  # Lower triangle (dst)
+      mat_block[i, j] <- both_print[i, paste0("dst_", populations[j])]
+    }
+  }
+}
+colnames(mat_block) <- populations
+
+# 2. Combine with summary statistics
+summary_df <- both_print[, 1:9]
+final_df <- cbind(summary_df, mat_block)
+
+# 3. Calculate global min/max for matrix block
+matrix_values <- na.omit(as.numeric(mat_block))
+global_min <- min(matrix_values)
+global_max <- max(matrix_values)
+
+# 4. Create formatted table with gt
+library(gt)
+gt_table <-
+  final_df %>%
+  gt() %>%
+  # Format numbers
+  fmt_integer(columns = c("N", "Seg. Sites", "Private")) %>%
+  fmt_number(columns = c("He", "Pi", "Fis", "Tajima's D"), decimals = 3) %>%
+  fmt_number(columns = "Richness", decimals = 2) %>%
+  fmt_number(columns = 10:14, decimals = 3#, na_symbol = "-"
+             ) %>%
+  # Apply grayscale to summary columns (per-column scaling)
+  data_color(
+    columns = 3:9,
+    colors = scales::col_numeric(
+      palette = c("white", "gray40"),
+      domain = NULL
+    )
+  ) %>%
+  # Apply grayscale to matrix block (global scaling)
+  data_color(
+    columns = 10:14,
+    colors = scales::col_numeric(
+      palette = c("white", "gray40"),
+      domain = c(global_min, global_max),
+  )) %>%
+  tab_style(
+    style = cell_text(weight = "bold"),
+    locations = cells_column_labels()
+  ) %>%
+  tab_options(
+    table.font.size = 12,
+    table.width = "95%"
+  )
+
+# 5. Export to file
+gtsave(gt_table, "../manuscript/Submission/assets/Global_summstats_table_maf01.docx") # docx format
+
+```
+
+#### RADpainter
+
+```{bash RADpainter_running}
+
+mkdir ./populations_output/maf05_R95/RADpainter
+
+./resources/fineRADstructure/RADpainter \
+  paint \
+  ./populations_output/maf05_R95/populations.haps.radpainter
+
+./resources/fineRADstructure/finestructure \
+  -X -Y \
+  ./populations_output/maf05_R95/populations.haps_chunks.out \
+  ./populations_output/maf05_R95/RADpainter/populations.haps_chunks.mcmc.xml
+
+# tree building
+./resources/fineRADstructure/finestructure -m T \
+  -X -Y \
+  ./populations_output/maf05_R95/populations.haps_chunks.out \
+  ./populations_output/maf05_R95/RADpainter/populations.haps_chunks.mcmc.xml \
+  ./populations_output/maf05_R95/RADpainter/populations.haps_chunks.mcmcTree.xml
+
+```
+
+
+Here I re-adapted one of the original Rscripts from Radpainter package
+
+```{r RADpainter_plotting}
+
+### 1) EDIT THE FOLLOWING THREE LINES TO PROVIDE PATHS TO THE fineRADstructure OUTPUT 
+
+chunkfile<-"./populations_output/maf05_R95/populations.haps_chunks.out"
+mcmcfile<-"./populations_output/maf05_R95/RADpainter/populations.haps_chunks.mcmc.xml" 
+treefile<-"./populations_output/maf05_R95/RADpainter/populations.haps_chunks.mcmcTree.xml" 
+
+### 3) SET VALUES FOR THESE VARIABLES: "analysisName" will be included in output plots
+maxIndv = 10000
+maxPop=10000
+
+
+### 4) EDIT THE PATH TO YOUR COPY of FinestructureLibrary.R
+source("./resources/fineRADstructure/FinestructureLibrary.R", chdir = TRUE) 
+
+### 5) EXECUTE THE CODE ABOVE AND THE REST OF THE CODE BELOW
+# ###### READ IN THE CHUNKCOUNT FILE
+dataraw=as.matrix(read.table(chunkfile, row.names=1, header=T, skip=1)) # read in the pairwise coincidence
+###### READ IN THE MCMC FILES
+
+mcmcxml=xmlTreeParse(mcmcfile) ## read into xml format
+mcmcdata=as.data.frame.myres(mcmcxml) ## convert this into a data frame
+###### READ IN THE TREE FILES
+treexml=xmlTreeParse(treefile) ## read the tree as xml format
+ttree=extractTree(treexml) ## extract the tree into ape's phylo format
+tdend=myapetodend(ttree,factor=1)
+## Now we work on the MAP state
+mapstate=extractValue(treexml,"Pop") # map state as a finestructure clustering
+mapstatelist=popAsList(mapstate) # .. and as a list of individuals in populations
+popnames=lapply(mapstatelist,NameSummary) # population names IN A REVERSIBLE FORMAT (I.E LOSSLESS)
+# ## NOTE: if your population labels don't correspond to the format we used (NAME<number>) YOU MAY HAVE TROUBLE HERE. YOU MAY NEED TO RENAME THEM INTO THIS FORM AND DEFINE YOUR POPULATION NAMES IN popnamesplot BELOW
+
+popnamesplot=lapply(mapstatelist,NameMoreSummary) # a nicer summary of the populations
+names(popnames)=popnamesplot # for nicety only
+names(popnamesplot)=popnamesplot # for nicety only
+popdend=makemydend(tdend,mapstatelist) # use NameSummary to make popdend
+popdend=fixMidpointMembers(popdend) # needed for obscure dendrogram reasons
+popdendclear=makemydend(tdend,mapstatelist,"NameMoreSummary")# use NameMoreSummary to make popdend
+popdendclear=fixMidpointMembers(popdendclear) # needed for obscure dendrogram reasons
+# 
+# 	
+
+# ## Plot 1: COANCESTRY MATRIX
+fullorder=labels(tdend) # the order according to the tree
+colnames(dataraw) = gsub('X', '', colnames(dataraw))
+datamatrix=dataraw[fullorder,fullorder] # reorder the data matrix 
+tmpmat=datamatrix
+tmpmat[tmpmat>maxIndv]=maxIndv #  # cap the heatmap
+
+ann.df =
+  points_subr %>% as.data.frame() %>% 
+  select(Continent, Country, Region=Name) %>% 
+  mutate(Region=ifelse(Region%in%c('Italy_North', 'Italy_South'), 'Italy', Region)) %>% 
+  mutate(Region=factor(Region, levels=c('Spain', 'France', 'Italy', 
+                                        'Australia_East', 'Australia_Canberra', 'Australia_West', 
+                                        'USA_midWest', 'USA_east', 'USA_Florida'))) %>% 
+    as.data.frame() %>% `rownames<-`(points_subr$id)
+
+# these lines are for a filtering that is not currently applied
+tmpmat2 = tmpmat
+tmpmat2[tmpmat2==0]=NA
+
+tmpmat4=scale(tmpmat2)
+
+ph=
+  pheatmap(tmpmat4, 
+           color = viridis::viridis(100, option = 'B', direction = -1),
+           cluster_rows = as.hclust(ttree %>% ladderize(right = F)), 
+           cluster_cols = as.hclust(ttree %>% ladderize(right = F)), treeheight_col=0,
+           annotation_row = ann.df[rownames(tmpmat),c(3, 1)],
+           annotation_colors = list(
+             Continent = c("#FFB90F", "#9400D3", "#00CD00") %>% 
+               `names<-`(c('Europe', 'Australia', 'North America')),
+             
+             `Region`=c("#FF4040", "#FF7F00", "#FFFF00", 
+                        "#E066FF", "#C71585", "#68228B", 
+                        "#7FFF00", "#32CD32", 'darkgreen') %>% 
+               `names<-`(ann.df$Region %>% levels())
+           ),
+           show_colnames = F, fontsize_row = 2.5, treeheight_row = 0,
+           annotation_names_row = T, silent = F, show_rownames = F,
+  )
+
+ttree.p = 
+  ttree %>% 
+  fortify() %>% left_join(ann.df %>% mutate(label=rownames(.)))
+
+ttree.p$label[!ttree.p$isTip & ttree.p$label<=0.6]=NA
+ttree.p$label[!ttree.p$isTip]=round(as.numeric(ttree.p$label[!ttree.p$isTip]), 2)
+
+tp=
+  ttree.p %>% 
+  ggtree(ladderize = T, right = F)+
+  scale_y_reverse()+
+  geom_tree(aes())+
+  geom_nodepoint(data=ttree.p[!ttree.p$isTip & 
+                                as.numeric(ttree.p$label)>0.5 & 
+                                as.numeric(ttree.p$label)<1,],
+                 aes(fill=as.numeric(label)), 
+                 pch=21, fill='orange', size=2)+
+  geom_nodepoint(data=ttree.p[!ttree.p$isTip & as.numeric(ttree.p$label)==1,],
+                 aes(fill=as.numeric(label)), 
+                 pch=21, fill='red', size=2)+
+  scale_color_viridis_d(option = 'H', direction = -1, na.value='grey20')+
+  theme(legend.position = 'none', plot.margin = unit(c(-0.6, 0, 0.95, 0), units = 'cm'))
+
+ggpubr::ggarrange(tp, ph$gtable, widths = c(0.8, 8), heights = c(1, 0.9))
+
+ggsave('../manuscript/Submission/assets/ancestry_heatmap_dendro_maf05_R95_no-inv-logit.pdf', 
+       device = 'pdf', 
+       units = 'cm', height = 19, width = 27)
+
+ggsave('../manuscript/Submission/assets/ancestry_heatmap_dendro_maf05_R95_no-inv-logit.svg', 
+       device = 'svg', 
+       units = 'cm', height = 19, width = 27)
+
+
+```
+
+### Analysis of neutral variation in USA
+
+```{bash}
+
+mkdir populations_output/mac1_R95_USA
+
+populations \
+  -P ./gstacks/ \
+  -O populations_output/mac1_R95_USA \
+  -M ./popmaps/popmap_usa.txt \
+  --min-mac 1 \
+  -R 0.95 \
+  -t 4 \
+  --vcf
+
+```
+
+#### Summaries by site USA
+
+```{r USA SNP reading}
+
+samples_coords=
+  points %>% 
+    st_coordinates() %>%
+    cbind(points %>% st_drop_geometry()) %>% 
+  rename(sampID=id)
+
+ot_snps=read_vcf("./populations_output/mac1_R95_USA/populations.snps.vcf")
+
+ot_snps_meta0 = ot_snps@sample.meta
+
+ot_snps@sample.meta=
+  ot_snps_meta0 %>% 
+  left_join(points_subr %>% rename(sampID=id)) %>% 
+  left_join(samples_coords %>% select(X, Y, sampID)) %>% 
+  mutate(site = gsub(' ', '_', site))
+
+usa_snps = ot_snps[,ot_snps@sample.meta$Continent=='North America'] 
+
+```
+
+```{r Summary stats}
+
+selected_sites_n10=
+  usa_snps@sample.meta %>% 
+  dplyr::count(site) %>% 
+  filter(n>=9)
+
+usa_snps2 = 
+  usa_snps[,usa_snps@sample.meta$site%in%selected_sites_n10$site] 
+
+ot_pca_usa2 = plot_clusters(usa_snps2)
+
+sites_by_pc1=
+  ot_pca_usa2$data$pca %>% 
+  group_by(site) %>% 
+  summarise(pc1_mean=mean(PC1)) %>% 
+  arrange(-pc1_mean) %>% 
+    left_join(sites_coords %>% 
+                mutate(site=gsub(' ', '_', site)))
+
+usa_snps2 = 
+  usa_snps2 %>% 
+  calc_private(facets = 'site', rarefaction = F) %>% 
+  calc_he(facets = 'site') %>% 
+  calc_pi(facets = 'site') %>% 
+  calc_seg_sites(facets = 'site', rarefaction = F) %>% 
+  calc_fis(facets = 'site') %>% 
+  calc_tajimas_d(facets = 'site', par=4, global = T) 
+
+summary_usa=
+usa_snps2@weighted.means %>% 
+  filter(!grepl('~', subfacet), facet=='site') %>% 
+  select(site=subfacet, 
+         Private=total_pa_uncorrected, 
+         He=weighted_mean_he, 
+         Pi=weighted_mean_pi, 
+         `Seg. sites`=global_num_seg, 
+         Fis=weighted_mean_fis, 
+         `Tajima's D`=global_D) %>% 
+  left_join(sites_by_pc1) %>% 
+  arrange(-pc1_mean) %>% 
+  mutate(Site=1:nrow(.), 
+         Location = gsub('_', ' ', site)) %>% 
+  mutate(Region = ifelse(Site%in%6:10, 'Mid-West', 
+                         ifelse(Site==1, 'Florida', 'East'))) %>% 
+  left_join(selected_sites_n10)
+
+usa_summstat_table = 
+  summary_usa %>% 
+  select(Site, Location, N=n, Lon=lon, Lat=lat, Region, `Av. PC1`=pc1_mean,
+         Private, `Seg. sites`, He ,Fis, `Tajima's D`) 
+
+usa_summstat_table %>% 
+  write.table(., './results/summary_Stats_mac1_R95_USA.tsv', 
+              sep='\t', quote = F, row.names = F)
+
+```
+
+#### PCA USA
+
+```{r usa pca map}
+
+ot_pca_usa =
+  usa_snps %>%
+  plot_clusters()
+
+usa_map=
+ot_pca_usa$data$pca %>% 
+  arrange(site) %>% 
+  cbind(hex_points %>% 
+          filter(continent=='North America') %>% 
+          arrange(site) %>% 
+          select(hex_p=x), 
+        st_coordinates(hex_points%>% 
+                         filter(continent=='North America')) %>% 
+          as.data.frame() %>% 
+          `names<-`(c('hex_x', 'hex_y'))) %>% 
+  left_join(sites_coords %>% 
+              mutate(site=gsub(' ', '_', site), 
+                     lon=as.numeric(lon), lat=as.numeric(lat))) %>%  
+  rename(`PC1 (North America)`=PC1, PC2_usa=PC2) %>% 
+  
+  ggplot()+
+  theme_bw()+
+  geom_sf(data=us_map, fill='grey95', col='grey30')+
+  geom_segment(aes(x=lon, y=lat, xend=hex_x, yend=hex_y))+
+  geom_sf(aes(fill=`PC1 (North America)`, geometry=hex_p), 
+          show.legend = T,
+          pch=21, size=3.8, alpha=1)+
+  scale_fill_viridis_c(option = 'F', 
+                       guide = guide_colorbar(order = 1, 
+                                              title.position = "top"))+
+  new_scale_fill()+
+  geom_label(data=summary_usa %>%
+               select(site, pc1_mean, Region) %>%
+               left_join(hex_ceontriods %>% 
+                           st_transform(crs=4326) %>% 
+                           st_coordinates() %>% as.data.frame() %>% 
+                           mutate(site=gsub(' ', '_', hex_ceontriods$site))) %>% 
+               mutate(pop=1:nrow(.), 
+                      Region=factor(Region, levels=c( 'Mid-West', 'East','Florida'))),
+             mapping=aes(X-2, Y, label=pop, fill=Region))+
+  scale_fill_manual(values=c('darkgreen', "#32CD32", "#7FFF00") %>% 
+                      `names<-`(summary_usa$Region %>% unique), 
+                    guide = guide_legend(order = 2, title.position = "top")) +
+  
+  xlim(-91, -72)+ylim(28, 43)+
+  theme(panel.background = element_rect(fill = 'white'), 
+        panel.grid = element_blank(), 
+        legend.position = 'top' 
+        )+
+  labs(x=NULL, y=NULL)
+
+```
+
+```{r usa pca plot}
+
+usa_pca_plot=
+ot_pca_usa$data$pca %>% 
+  mutate(Name=factor(gsub('USA_', '', Name) %>% 
+                       gsub('east', 'East', .) %>% 
+                       gsub('midWest', 'Mid-West', .), 
+                     levels=c("Florida", 
+                              "East", 
+                              "Mid-West"))) %>%  
+  rename(PC1_usa=PC1, PC2_usa=PC2) %>% 
+  ggplot(aes(PC1_usa, PC2_usa, fill=Name))+
+  theme_bw()+
+  scale_x_reverse()+
+  geom_point(pch=21, alpha=0.8, size=2)+
+  stat_ellipse(level = 0.95, linewidth = 0.5, aes(col=Name), 
+               show.legend = F)+
+  scale_fill_manual(values=c('darkgreen', "#32CD32", "#7FFF00") %>% 
+                      `names<-`(ot_pca_usa$data$pca$Name %>% levels))+
+  scale_color_manual(values=c('darkgreen', "#32CD32", "#7FFF00") %>% 
+                      `names<-`(ot_pca_usa$data$pca$Name %>% levels))+
+  theme_bw()+
+  labs(fill = NULL,
+       x = bquote(PC1[NorthAmerica] ~ "(" * .(round(ot_pca_usa$pca_loadings[1], 2)) * "%)"),
+       y = bquote(PC2[NorthAmerica] ~ "(" * .(round(ot_pca_usa$pca_loadings[2], 2)) * "%)")
+  )+
+  guides(fill = guide_legend(override.aes = list(size=3)))+
+  theme(legend.position = 'top', legend.direction = 'horizontal')
+
+
+```
+
+### Analysis of neutral variation in Australia
+
+#### Populations Australia-only
+
+```{bash}
+
+cd /mnt/d/Lican/uni/Doctorado/Workspace/Onthophagus/Analysis
+
+mkdir populations_output/mac1_R95_Australia
+
+populations \
+  -P ./gstacks/ \
+  -O populations_output/mac1_R95_Australia \
+  -M ./popmaps/popmap_Australia.txt \
+  --min-mac 1 \
+  -R 0.95 \
+  -t 4 \
+  --vcf
+
+```
+
+#### Summaries by site Australia
+
+```{r Australia SNP reading}
+
+samples_coords=
+  points %>% 
+    st_coordinates() %>%
+    cbind(points %>% st_drop_geometry()) %>% 
+  rename(sampID=id)
+
+ot_snps=read_vcf("./populations_output/mac1_R95_Australia/populations.snps.vcf")
+
+ot_snps_meta0 = ot_snps@sample.meta
+
+ot_snps@sample.meta=
+  ot_snps_meta0 %>% 
+  left_join(points_subr %>% rename(sampID=id)) %>% 
+  left_join(samples_coords %>% select(X, Y, sampID)) %>% 
+  mutate(site = gsub(' ', '_', site))
+
+aus_snps = ot_snps[,ot_snps@sample.meta$Continent=='Australia'] 
+
+```
+
+```{r}
+
+selected_sites=
+  aus_snps@sample.meta %>% 
+  count(site)
+
+aus_snps2 = 
+  aus_snps[,aus_snps@sample.meta$site%in%selected_sites$site]
+
+ot_pca_aus2 = plot_clusters(aus_snps2)
+
+sites_by_pc1=
+  ot_pca_aus2$data$pca %>% 
+  group_by(site) %>% 
+  summarise(pc1_mean=mean(PC1)) %>% 
+  arrange(-pc1_mean)  %>% 
+    left_join(sites_coords %>% 
+                mutate(site=gsub(' ', '_', site)))
+
+aus_snps2 = 
+  aus_snps2 %>% 
+  calc_private(facets = 'site', rarefaction = T) %>% 
+  calc_he(facets = 'site') %>% 
+  calc_pi(facets = 'site') %>% 
+  calc_seg_sites(facets = 'site', rarefaction = T) %>% 
+  calc_fis(facets = 'site') %>% 
+  calc_tajimas_d(facets = 'site', par=4, global = T)
+
+summary_aus=
+aus_snps2@weighted.means %>% 
+  filter(facet=='site') %>% 
+  select(site=subfacet, 
+         Private=total_pa_corrected, 
+         He=weighted_mean_he, 
+         Pi=weighted_mean_pi, 
+         `Seg. sites`=seg_sites, 
+         Fis=weighted_mean_fis, 
+         `Tajima's D`=global_D) %>% 
+  left_join(sites_by_pc1) %>% 
+  arrange(-pc1_mean) %>% 
+  mutate(Site=1:nrow(.), 
+         Location = gsub('_', ' ', site)) %>% 
+  mutate(Region = ifelse(Site==4, 'West', 
+                         ifelse(Site==3, 'Canberra', 'East'))) %>% 
+  left_join(selected_sites)
+
+Aus_summstat_table=
+  summary_aus %>% 
+  mutate(Site=1:nrow(.)) %>% 
+  select(Site, Location, N=n, Lon=lon, Lat=lat, Region, 
+         `Av. PC1`=pc1_mean, Private, `Seg. sites`, He ,Fis, `Tajima's D`) 
+
+aus_snps2=
+  aus_snps2 %>%
+  calc_private(facets = 'Name', rarefaction = T)
+
+pa_aus=
+  get.snpR.stats(aus_snps2, 'Name', 'private')
+
+```
+
+#### PCA Australia
+
+```{r aus pca map}
+
+australia_map=
+  ot_pca_aus2$data$pca %>% 
+  arrange(site) %>% 
+  cbind(hex_points %>% 
+          filter(continent=='Australia') %>% 
+          arrange(site) %>% 
+          select(hex_p=x), 
+        st_coordinates(hex_points%>% 
+                         filter(continent=='Australia')) %>% 
+          as.data.frame() %>% 
+          `names<-`(c('hex_x', 'hex_y'))) %>% 
+  left_join(sites_coords %>% 
+              mutate(site=gsub(' ', '_', site), 
+                     lon=as.numeric(lon), lat=as.numeric(lat))) %>%  
+  rename(`PC1 (Australia)`=PC1, PC2_australia=PC2) %>%
+  
+  ggplot()+
+  theme_bw()+
+  geom_sf(data=oc_map, fill='grey95', col='grey30')+
+  geom_segment(aes(x=lon, y=lat, xend=hex_x, yend=hex_y))+
+  geom_sf(aes(fill=`PC1 (Australia)`, geometry=hex_p), 
+          show.legend = T, 
+          pch=21, size=3.7, alpha=1)+
+  scale_fill_viridis_c(option = 'F', 
+                       guide = guide_colorbar(order = 1, 
+                                              title.position = "top")) +
+  new_scale_fill()+
+  geom_label(data=summary_aus %>%
+               select(site, pc1_mean, Region) %>%
+               left_join(centroids_ls$Australia %>% 
+                           # st_transform(crs=4326) %>% 
+                           st_coordinates() %>% as.data.frame() %>% 
+                           mutate(site=gsub(' ', '_', centroids_ls$Australia$site))) %>% 
+               mutate(pop=1:nrow(.), 
+                      Region=factor(Region, levels=c('West', 'Canberra', 'East'))),
+             mapping=aes(X-2.4, Y-1.8, label=pop, fill=Region))+
+  scale_fill_manual(values=c("#E066FF", "#C71585","#68228A") %>% 
+                      `names<-`(summary_aus$Region %>% unique),
+                    guide = guide_legend(order = 2, title.position = "top")) +
+  
+  xlim(114, 153)+ylim(-44, -24)+
+  theme(panel.background = element_rect(fill = 'white'), 
+        panel.grid = element_blank(), 
+        legend.position = 'top')+
+  labs(x=NULL, y=NULL#, fill='PC1 (Australia)'
+       )
+
+```
+
+```{r aus_pca_plot}
+
+aus_pca_plot=
+ot_pca_aus2$data$pca %>% 
+  mutate(Name=factor(gsub('Australia_', '', Name), 
+                     levels=c( "West", 
+                               "Canberra", 
+                               "East"))) %>%  
+  rename(PC1_australia=PC1, PC2_australia=PC2) %>% 
+  ggplot(aes(PC1_australia, PC2_australia, fill=Name))+
+  theme_bw()+
+  geom_point(aes(PC1_australia, PC2_australia, fill=Name), 
+             pch=21, alpha=0.8, size=2)+
+  stat_ellipse(level = 0.95, linewidth = 0.5, aes(col=Name), 
+               show.legend = F)+
+  scale_fill_manual(values=c("#E066FF", "#C71585","#68228A")[3:1] %>% 
+                      `names<-`(ot_pca_aus2$data$pca$Name %>% gsub('Australia_', '', .) %>%
+                                  as.factor() %>%  levels))+
+  scale_color_manual(values=c("#E066FF", "#C71585","#68228A")[3:1] %>% 
+                      `names<-`(ot_pca_aus2$data$pca$Name %>% gsub('Australia_', '', .) %>% 
+                                  as.factor() %>% levels))+
+  theme_bw()+
+  labs(fill = NULL,
+       x = bquote(PC1[Australia] ~ "(" * .(round(ot_pca_aus2$pca_loadings[1], 2)) * "%)"),
+       y = bquote(PC2[Australia] ~ "(" * .(round(ot_pca_aus2$pca_loadings[2], 2)) * "%)")
+       )+
+  guides(fill = guide_legend(override.aes = list(size=3)))+
+  theme(legend.position = 'top', legend.direction = 'horizontal')
+
+
+```
+
+### join pca plots and mapd USA + Australia, and tables
+
+```{r pca maps plots}
+
+gg4=
+  ggarrange(ggarrange(plotlist=list(australia_map, 
+                                    aus_pca_plot), 
+                      widths = c(1.3, 1), 
+                      ncol=2, nrow=1, common.legend = T, labels = c('A', 'B')),
+            
+            ggarrange(plotlist=list(usa_map, 
+                                    usa_pca_plot), 
+                      widths = c(1.3, 1),
+                      ncol=2, nrow=1, common.legend = T, labels = c('C', 'D')), 
+            heights = c(1, 1.4),
+            
+            nrow=2)
+
+ggsave(filename = '../manuscript/Submission/assets/pca_plots_maps_2x2_mac1R95.pdf', 
+       device = 'pdf',
+       plot=gg4,
+       units='cm', width = 18, height = 20)
+
+ggsave(filename = '../manuscript/Submission/assets/pca_plots_maps_2x2_mac1R95.svg', 
+       device = 'svg',
+       plot=gg4,
+       units='cm', width = 18, height = 20)
+
+```
+
+```{r sumstats tables}
+
+aus_cols=c("#C71585", "#E066FF", "#68228A") %>% 
+  `names<-`(summary_aus$Region %>% unique)
+
+usa_cols=c("#32CD32", 'darkgreen', "#7FFF00") %>% 
+  `names<-`(summary_usa$Region %>%
+              as.factor %>% levels)
+
+agg_pa=pa_aus$weighted.means %>% 
+  mutate(Region=gsub('Australia_', '',
+                     subfacet)) %>% 
+  select(Region, total_pa_corrected)
+
+
+# Australia data preparation
+aus_df <- Aus_summstat_table %>%
+  left_join(agg_pa, by = "Region") %>%
+  rename(`Private R` = total_pa_corrected) %>%
+  mutate(across(c(Private, `Private R`, `Seg. sites`), ~round(., 0))) %>%
+  mutate(across(c(`Av. PC1`, He, Fis, `Tajima's D`), ~round(., 3))) %>%
+  select(Site, Region, Location, N, Lon, Lat, `Av. PC1`, Private, `Private R`, 
+         `Seg. sites`, He, Fis, `Tajima's D`)
+
+# Create named color vectors
+aus_colors <- c("East" = "#E066FF", "Canberra" = "#C71585", "West" = "#68228A")
+usa_colors <- c("East" = "#32CD32", "Florida" = "darkgreen", "Mid-West" = "#7FFF00")
+
+# Create Australia table
+aus_table <- aus_df %>%
+  gt() %>%
+  tab_header(title = "Australia") %>%
+  # Apply region colors
+  data_color(
+    columns = Region,
+    colors = scales::col_factor(
+      palette = aus_colors,
+      domain = names(aus_colors)
+  )) %>%
+  # Apply grayscale to summary columns (per-column scaling)
+  data_color(
+    columns = 7:13,
+    colors = scales::col_numeric(
+      palette = c("white", "gray40"),
+      domain = NULL
+    )
+  ) %>%
+  # Format numbers
+  fmt_number(columns = c(Lon, Lat), decimals = 3) %>%
+  fmt_number(columns = c(`Av. PC1`, He, Fis, `Tajima's D`), decimals = 3) %>%
+  fmt_integer(columns = c(Private, `Private R`, `Seg. sites`)) %>%
+  # Add footnote
+  tab_footnote(
+    footnote = "Private R: aggregated for sites 1 and 2 (East)",
+    locations = cells_column_labels(columns = "Private R")
+  ) %>%
+  # Styling
+  tab_style(
+    style = cell_text(weight = "bold"),
+    locations = cells_title()
+  ) %>%
+  tab_style(
+    style = cell_text(weight = "bold"),
+    locations = cells_column_labels()
+  ) %>%
+  cols_align(align = "center", columns = everything()) %>%
+  tab_options(
+    table.font.size = 12,
+    table.width = "100%",
+    heading.title.font.size = 16
+  )
+
+# North America table
+usa_table <- usa_summstat_table %>%
+  mutate(across(c(Private, `Seg. sites`), ~round(., 0))) %>%
+  mutate(across(c(`Av. PC1`, He, Fis, `Tajima's D`), ~round(., 3))) %>%
+  select(Site, Region, Location, N, Lon, Lat, `Av. PC1`, Private, 
+         `Seg. sites`, He, Fis, `Tajima's D`) %>%
+  gt() %>%
+  tab_header(title = "North America") %>%
+  # Apply region colors
+  data_color(
+    columns = Region,
+    colors = scales::col_factor(
+      palette = usa_colors,
+      domain = names(usa_colors))
+  ) %>%
+  # Apply grayscale to summary columns (per-column scaling)
+  data_color(
+    columns = 7:12,
+    colors = scales::col_numeric(
+      palette = c("white", "gray40"),
+      domain = NULL
+    )
+  ) %>%
+  # Format numbers
+  fmt_number(columns = c(`Av. PC1`, He, Fis, `Tajima's D`, Lon, Lat), decimals = 3) %>%
+  fmt_integer(columns = c(Private, `Seg. sites`)) %>%
+  # Styling
+  tab_style(
+    style = cell_text(weight = "bold"),
+    locations = cells_title()
+  ) %>%
+  tab_style(
+    style = cell_text(weight = "bold"),
+    locations = cells_column_labels()
+  ) %>%
+  cols_align(align = "center", columns = everything()) %>%
+  tab_options(
+    table.font.size = 12,
+    table.width = "100%",
+    heading.title.font.size = 16
+  )
+
+gtsave(aus_table, "../manuscript/Submission/assets/australia_summstatsTable_mac1R95.docx")
+gtsave(usa_table, "../manuscript/Submission/assets/northamerica_summstatsTable_mac1R95.docx")
+
+```
+
+## Natural selection analysis
+
+```{r SNP_reading}
+
+ot_snps=read_vcf("./populations_output/maf01_R95/populations.snps.vcf")
+
+ot_snps_meta0 = ot_snps@sample.meta
+
+ot_snps@sample.meta=
+  ot_snps_meta0 %>%
+  left_join(points_subr %>% dplyr::rename(sampID=id)) %>%
+  mutate(site = gsub(' ', '_', site),
+         Continent = gsub(' ', '_', Continent))
+
+ot_snps_ns = ot_snps
+
+```
+
+### Genomic cans
+
+#### Fst scan
+
+```{r Fst calc and smoothing}
+
+sigma_selected = 50
+step_selected = 2*sigma_selected
+
+gaussian_selected = T
+triple.sigma_selected = T 
+
+ot_snps_ns = calc_pairwise_fst(ot_snps_ns, facets = 'Country.CHROM')
+
+ot_snps_ns=
+  calc_smoothed_averages(ot_snps_ns, facets = 'Country.CHROM', par = 4, 
+                         stats.type = c('pairwise'), 
+                         sigma = sigma_selected,
+                         step=step_selected,
+                         gaussian=gaussian_selected, triple_sigma = triple.sigma_selected
+                         )
+
+```
+
+#### PBS scanning
+
+```{r Population Branch Statistic (PBS)}
+
+wide_fsts=
+ot_snps_ns@pairwise.window.stats %>% 
+  filter(subfacet != '.GLOBAL',  
+         sigma==sigma_selected,
+         step==step_selected,
+         gaussian == gaussian_selected, 
+         triple_sigma == triple.sigma_selected
+         ) %>% 
+  select(subfacet, snp.subfacet, position, fst, n_snps) %>% 
+  pivot_wider(values_from = fst, names_from = subfacet) %>% 
+  as.data.frame() %>% 
+  `rownames<-`(1:nrow(.))
+
+
+n_snps_filter = 10
+
+wide_fsts_pbs =
+  wide_fsts %>% 
+  mutate(T_it.au = -log(1-`Australia~Italy`), 
+         T_it.us = -log(1-`Italy~USA`),
+         T_au.us = -log(1-`Australia~USA`),
+         
+         Italy_PBS = (T_it.au+T_it.us-T_au.us)/2, 
+         Australia_PBS = (T_it.au+T_au.us-T_it.us)/2, 
+         NorthAmerica_PBS = (T_au.us+T_it.us-T_it.au)/2, 
+         
+         Italy_PBSn1 = Italy_PBS / (1+Italy_PBS+Australia_PBS+NorthAmerica_PBS), 
+         Australia_PBSn1 = Australia_PBS / (1+Italy_PBS+Australia_PBS+NorthAmerica_PBS), 
+         NorthAmerica_PBSn1 = NorthAmerica_PBS / (1+Italy_PBS+Australia_PBS+NorthAmerica_PBS), 
+         
+         Italy_PBE = Italy_PBS - (T_au.us * median(Italy_PBS, na.rm=T)) / median(T_au.us, 
+                                                                                 na.rm=T),
+         Australia_PBE = Australia_PBS - (T_it.us * median(Australia_PBS, na.rm=T)) / median(T_it.us,
+                                                                                             na.rm=T),
+         NorthAmerica_PBE = NorthAmerica_PBS - (T_it.au * median(NorthAmerica_PBS, na.rm=T)) / median(T_it.au, 
+                                                                                                      na.rm=T)
+         )
+
+long_pbs =
+  wide_fsts_pbs %>% 
+  select(-c("Australia~Italy", "Australia~USA", "Italy~USA")) %>% 
+  select(-c(T_it.au, T_it.us, T_au.us)) %>%
+  pivot_longer(cols=c(Italy_PBS, Australia_PBS, NorthAmerica_PBS, 
+                      Italy_PBSn1, Australia_PBSn1, NorthAmerica_PBSn1, 
+                      Italy_PBE, Australia_PBE, NorthAmerica_PBE, 
+                      ), 
+               names_to = 'subfacet') %>% 
+  filter(!snp.subfacet%in%c('.base', 
+  'chr9', 'chr4', 'ScKx7SY_13', 'ScKx7SY_20', 
+  'ScKx7SY_22', 'ScKx7SY_25', 'ScKx7SY_26', 'ScKx7SY_30'), 
+  n_snps>=n_snps_filter) %>% 
+  mutate(snp.subfacet = factor(snp.subfacet, levels=c(paste0('chr', 
+                                                             1:5),
+                                                      'Schr6', 
+                                                      paste0('chr', 
+                                                             7:20),
+                                                      paste0('ScKx7SY_', 
+                                                             1:50))),) %>% 
+  separate(subfacet, c("country", "statistic"), sep ='_', remove = T)
+
+snps_wide_pbs =
+  ot_snps_ns@pairwise.stats %>%
+  dplyr::rename(snp.subfacet=CHROM,
+         subfacet=comparison) %>%
+  filter(subfacet!='.GLOBAL', facet=='Country',
+         !snp.subfacet%in%c('.base',
+         'chr9', 'chr4', 'ScKx7SY_13', 'ScKx7SY_20',
+         'ScKx7SY_22', 'ScKx7SY_25', 'ScKx7SY_26', 'ScKx7SY_30')
+  ) %>% 
+  select(subfacet, snp.subfacet, position, fst) %>% 
+  # Ensure unique rows (remove duplicates)
+  distinct() %>%
+  # Keep only the first value per group to avoid list-columns
+  group_by(snp.subfacet, position, subfacet) %>%
+  dplyr::summarize(fst = first(fst), .groups = "drop") %>% 
+  pivot_wider(values_from = fst, names_from = subfacet, 
+              id_cols = c(snp.subfacet, position)) %>% 
+  dplyr::mutate(T_it.au = -log(1-`Australia~Italy`), 
+         T_it.us = -log(1-`Italy~USA`),
+         T_au.us = -log(1-`Australia~USA`),
+         
+         Italy_PBS = (T_it.au+T_it.us-T_au.us)/2, 
+         Australia_PBS = (T_it.au+T_au.us-T_it.us)/2, 
+         NorthAmerica_PBS = (T_au.us+T_it.us-T_it.au)/2, 
+         
+         Italy_PBSn1 = Italy_PBS / (1+Italy_PBS+Australia_PBS+NorthAmerica_PBS), 
+         Australia_PBSn1 = Australia_PBS / (1+Italy_PBS+Australia_PBS+NorthAmerica_PBS), 
+         NorthAmerica_PBSn1 = NorthAmerica_PBS / (1+Italy_PBS+Australia_PBS+NorthAmerica_PBS), 
+         
+         Italy_PBE = Italy_PBS - (T_au.us * median(Italy_PBS, na.rm=T)) / median(T_au.us, na.rm=T),
+         Australia_PBE = Australia_PBS - (T_it.us * median(Australia_PBS, na.rm=T)) / median(T_it.us, na.rm=T),
+         NorthAmerica_PBE = NorthAmerica_PBS - (T_it.au * median(NorthAmerica_PBS, na.rm=T)) / median(T_it.au, na.rm=T)
+         )
+
+snp_long_pbs =
+  snps_wide_pbs %>% 
+  select(-c("Australia~Italy", "Australia~USA", "Italy~USA")) %>% 
+  select(-c(T_it.au, T_it.us, T_au.us))  %>%
+  pivot_longer(cols=c(Italy_PBS, Australia_PBS, NorthAmerica_PBS, 
+                      Italy_PBSn1, Australia_PBSn1, NorthAmerica_PBSn1, 
+                      Italy_PBE, Australia_PBE, NorthAmerica_PBE), 
+               names_to = 'subfacet')  %>% 
+  filter(!snp.subfacet%in%c('.base',  #'chr5',
+         'chr9', 'chr4', 'ScKx7SY_13', 'ScKx7SY_20', 
+         'ScKx7SY_22', 'ScKx7SY_25', 'ScKx7SY_26', 'ScKx7SY_30')) %>% 
+  mutate(snp.subfacet = factor(snp.subfacet, levels=c(paste0('chr', 
+                                                             1:5),
+                                                      'Schr6', 
+                                                      paste0('chr', 
+                                                             7:20),
+                                                      paste0('ScKx7SY_', 
+                                                             1:50))),) %>% 
+  separate(subfacet, c("country", "statistic"), sep ='_', remove = T)
+
+
+# selected_regions_branchs = 
+#   read.table('./natural_selected_regions/selected_regions_branchs.txt', 
+#              header = T, sep='\t')%>% 
+#   mutate(region = 1:nrow(.), 
+#          region_orig = region,
+#          region = gsub('14', '13', region),
+#          region = ifelse(region %in% c("1", '2', '3'), '1, 2, 3', 
+#                          ifelse(region %in% c("4", '5'), '4, 5', 
+#                                 ifelse(region %in% c("11", '12'), '11, 12', region)
+#                          )
+#          )
+#   ) %>%
+#   mutate(most_div = gsub('_5', '', most_div) %>%
+#       gsub(' ', '', .)) %>%
+#   rename(position=start, snp.subfacet=chr, country = most_div)
+# 
+# max_stat_country=
+# snp_long_pbs %>% 
+#   group_by(country, statistic) %>% 
+#   summarise(value = max(value, na.rm = T)) %>% 
+#   filter(statistic=='PBSn1')
+
+
+
+```
+
+#### GO transfer
+
+```{r, models to GOs joining}
+selected_regions =
+  read.table('./natural_selected_regions/selected_regions_branchs.txt', header = T, sep='\t')
+
+# gene models annotated by Davidson 2024
+  models =
+  rtracklayer::import("./data/Otau3.gtf") %>%
+  as.data.frame() %>% 
+  filter(type=='transcript') %>% 
+  select(chr=seqnames, start, end, id=transcript_id)
+
+
+# Davidson 2024: Best_hits to RefSeq non-redundant Ecdysozoan protein database and NCBI gene models of the O. taurus v.2 protein models: https://datadryad.org/stash/dataset/doi:10.5061/dryad.wdbrv15t8
+best_hits=
+  read.table('./data/Otau_best_hits.txt', fill = T, sep='\t', header = T) %>% 
+  filter(!is.na(ecdy_ID), ecdy_pident>=0.7) %>% 
+  select(id=Otau_ID, Pident=OT2_pident, uniref=ecdy_ID, ecdy_description, OT2_description)
+
+
+best_hits %>% 
+  select(uniref) %>% 
+  unique() %>% 
+  write.table(row.names = F, col.names = F, quote = F,
+              file = './data/uniref_uniques.txt')
+
+
+
+# UniRef GO terms. Obtained getting UniRef90 ids from PhilipDavidson2024 and mapped to GO terms using plataform:
+# https://www.uniprot.org/id-mapping
+# 11,125 IDs were mapped to 17,942 results
+# 2,558 ID were not mapped:
+GO_terms=
+  read.table('./data/GO_terms/idmapping_2024_08_14.tsv', 
+             sep='\t', fill = T, header = T) %>% 
+  select(uniref=From, 
+         uniref_name=Protein.names,
+         GO_BioProcess=`Gene.Ontology..biological.process.`,
+         GO_CellComp=`Gene.Ontology..cellular.component.`,
+         GO_MolFunc=`Gene.Ontology..molecular.function.`,
+         GO_ids=Gene.Ontology.IDs) %>% 
+  unique()
+
+models_GOs=
+  models %>% 
+  left_join(best_hits) %>% 
+  left_join(GO_terms) %>% 
+  filter(nchar(GO_ids)!=max(nchar(GO_ids), na.rm = T))
+
+```
+
+
+```{r PBS_to_modelGO}
+
+# 1. Procesamiento de SNPs ----------------------------------------------------
+snps_wide_pbs <- snps_wide_pbs %>%
+  mutate(chr = sapply(strsplit(snp.subfacet, "_"), `[`, 1))
+
+# Crear objeto GenomicRanges para SNPs
+snps_gr <- GRanges(
+  seqnames = snps_wide_pbs$chr,  # Asumo que ya creaste esta columna
+  ranges = IRanges(start = snps_wide_pbs$position, end = snps_wide_pbs$position),
+  
+  Italy = snps_wide_pbs$Italy_PBS,
+  Australia = snps_wide_pbs$Australia_PBS,
+  NorthAmerica = snps_wide_pbs$NorthAmerica_PBS
+)
+
+# 2. Procesamiento de genes ---------------------------------------------------
+models_GOs_gr <- makeGRangesFromDataFrame(
+  models_GOs,
+  seqnames.field = "chr",
+  start.field = "start",
+  end.field = "end",
+  keep.extra.columns = TRUE
+)
+
+# 3. Calcular PBS para genes (versión corregida) ------------------------------
+
+# pbs_window = "window"
+pbs_window = "gaussian"
+sigma = 50000
+
+if(pbs_window == 'window'){
+  # Método de ventana fija ----------------------------------------------------
+  # Corregir: Añadir 2*sigma (50kb a cada lado)
+  genes_extended <- resize(models_GOs_gr, 
+                          width(models_GOs_gr) + 6*sigma, 
+                          fix = "center")
+  
+  overlaps <- findOverlaps(genes_extended, snps_gr)
+  
+  gene_pbs <- data.frame(
+    id = models_GOs_gr$id[queryHits(overlaps)],
+    PBS_Italy = snps_gr$Italy[subjectHits(overlaps)],
+    PBS_Australia = snps_gr$Australia[subjectHits(overlaps)],
+    PBS_NorthAmerica = snps_gr$NorthAmerica[subjectHits(overlaps)]
+  ) %>%
+    group_by(id) %>%
+    summarise(
+      PBS_Italy = mean(PBS_Italy, na.rm = TRUE),
+      PBS_Australia = mean(PBS_Australia, na.rm = TRUE),
+      PBS_NorthAmerica = mean(PBS_NorthAmerica, na.rm = TRUE), 
+      n_snps = n()
+    ) %>%
+    # Asegurar que todos los genes están incluidos (incluso sin SNPs)
+    right_join(data.frame(id = models_GOs_gr$id), by = "id") %>%
+    mutate(across(starts_with("PBS"), ~ ifelse(is.na(.), 0, .)))
+  
+} else if(pbs_window == 'gaussian'){
+  # Método de kernel Gaussiano ------------------------------------------------
+  gene_mid <- (start(models_GOs_gr) + end(models_GOs_gr))/2
+  
+  # Usar 3*sigma para cubrir 99.7% de la distribución
+  max_distance <- 3*sigma
+  
+  genes_gr_mid <- GRanges(
+    seqnames = seqnames(models_GOs_gr),
+    ranges = IRanges(start = gene_mid - max_distance, 
+                    end = gene_mid + max_distance),
+    id = models_GOs_gr$id
+  )
+  
+  hits <- findOverlaps(genes_gr_mid, snps_gr)
+  distances <- GenomicRanges::distance(
+    GRanges(seqnames = seqnames(genes_gr_mid[queryHits(hits)]),
+           ranges = IRanges(start = gene_mid[queryHits(hits)],
+                           end = gene_mid[queryHits(hits)])),
+    snps_gr[subjectHits(hits)]
+  )
+  
+  weights <- dnorm(distances, sd = sigma)
+  
+  gene_pbs <- 
+    data.frame(
+    id = genes_gr_mid$id[queryHits(hits)],
+    PBS_Italy = snps_gr$Italy[subjectHits(hits)],
+    PBS_Australia = snps_gr$Australia[subjectHits(hits)],
+    PBS_NorthAmerica = snps_gr$NorthAmerica[subjectHits(hits)],
+    weight = weights
+  ) %>%
+    group_by(id) %>%
+    summarise(across(starts_with("PBS"), 
+                     ~ weighted.mean(., w = weight, na.rm = TRUE)), 
+              n_snps = n()) %>%
+    # Manejar genes sin SNPs
+    right_join(data.frame(id = models_GOs_gr$id), by = "id") %>%
+    mutate(across(starts_with("PBS"), ~ ifelse(is.na(.), 0, .)))
+}
+
+min_nsnps = 10
+
+gene_pbs = 
+  gene_pbs %>% 
+  filter(n_snps>=min_nsnps)
+
+
+# 4. Preparar anotaciones GO --------------------------------------------------
+go_annotations <- models_GOs %>%
+  select(id, GO_ids) %>%
+  mutate(GO_ids = strsplit(GO_ids, ";\\s*")) %>%
+  unnest(GO_ids) %>%
+  filter(GO_ids != "")
+
+custom_annotations <- data.frame(
+  gene = go_annotations$id,
+  go_id = go_annotations$GO_ids
+)
+
+```
+
+```{r Fst_to_modelGO}
+
+# 1. Procesamiento de SNPs ----------------------------------------------------
+# Asumiendo que el cromosoma está en snp.subfacet (ej: "chr1_1234")
+snps_wide_fst <-
+  snps_wide_pbs %>%
+  mutate(chr = sapply(strsplit(snp.subfacet, "_"), `[`, 1))
+
+# Crear objeto GenomicRanges para SNPs
+snps_gr <- GRanges(
+  seqnames = snps_wide_fst$chr,  # Asumo que ya creaste esta columna
+  ranges = IRanges(start = snps_wide_fst$position, end = snps_wide_fst$position),
+  
+  Usa_Aus = snps_wide_fst$`Australia~USA`,
+  Aus_Ita = snps_wide_fst$`Australia~Italy`,
+  Usa_Ita = snps_wide_fst$`Italy~USA`
+)
+
+# 2. Procesamiento de genes ---------------------------------------------------
+models_GOs_gr <- makeGRangesFromDataFrame(
+  models,
+  seqnames.field = "chr",
+  start.field = "start",
+  end.field = "end",
+  keep.extra.columns = TRUE
+)
+
+# 3. Calcular PBS para genes (versión corregida) ------------------------------
+
+# pbs_window = "window"
+fst_window = "gaussian"
+sigma = 50000
+
+if(fst_window == 'window'){
+  # Método de ventana fija ----------------------------------------------------
+  # Corregir: Añadir 2*sigma (50kb a cada lado)
+  genes_extended <- resize(models_GOs_gr, 
+                          width(models_GOs_gr) + 6*sigma, 
+                          fix = "center")
+  
+  overlaps <- findOverlaps(genes_extended, snps_gr)
+  
+  gene_fst <- data.frame(
+    id = models_GOs_gr$id[queryHits(overlaps)],
+    Fst_Usa_Ita = snps_gr$Usa_Ita[subjectHits(overlaps)],
+    Fst_Aus_Ita = snps_gr$Aus_Ita[subjectHits(overlaps)],
+    Fst_Usa_Aus = snps_gr$Usa_Aus[subjectHits(overlaps)]
+  ) %>%
+    group_by(id) %>%
+    summarise(
+      Fst_Usa_Ita = mean(Usa_Ita, na.rm = TRUE),
+      Fst_Aus_Ita = mean(Fst_Aus_Ita, na.rm = TRUE),
+      Fst_Usa_Aus = mean(Fst_Usa_Aus, na.rm = TRUE), 
+      n_snps = n()
+    ) %>%
+    # Asegurar que todos los genes están incluidos (incluso sin SNPs)
+    right_join(data.frame(id = models_GOs_gr$id), by = "id") %>%
+    mutate(across(starts_with("Fst"), ~ ifelse(is.na(.), 0, .)))
+  
+} else if(fst_window == 'gaussian'){
+  # Método de kernel Gaussiano ------------------------------------------------
+  gene_mid <- (start(models_GOs_gr) + end(models_GOs_gr))/2
+  
+  # Usar 3*sigma para cubrir 99.7% de la distribución
+  max_distance <- 3*sigma
+  
+  genes_gr_mid <- GRanges(
+    seqnames = seqnames(models_GOs_gr),
+    ranges = IRanges(start = gene_mid - max_distance, 
+                    end = gene_mid + max_distance),
+    id = models_GOs_gr$id
+  )
+  
+  hits <- findOverlaps(genes_gr_mid, snps_gr)
+  distances <- GenomicRanges::distance(
+    GRanges(seqnames = seqnames(genes_gr_mid[queryHits(hits)]),
+           ranges = IRanges(start = gene_mid[queryHits(hits)],
+                           end = gene_mid[queryHits(hits)])),
+    snps_gr[subjectHits(hits)]
+  )
+  
+  weights <- dnorm(distances, sd = sigma)
+  
+  gene_fst <- data.frame(
+    id = genes_gr_mid$id[queryHits(hits)],
+    Fst_Usa_Ita = snps_gr$Usa_Ita[subjectHits(hits)],
+    Fst_Aus_Ita = snps_gr$Aus_Ita[subjectHits(hits)],
+    Fst_Usa_Aus = snps_gr$Usa_Aus[subjectHits(hits)],
+    weight = weights
+  ) %>%
+    group_by(id) %>%
+    summarise(across(starts_with("Fst"), 
+                     ~ weighted.mean(., w = weight, na.rm = TRUE)), 
+              n_snps = n()) %>%
+    # Manejar genes sin SNPs
+    right_join(data.frame(id = models_GOs_gr$id), by = "id") %>%
+    mutate(across(starts_with("Fst"), ~ ifelse(is.na(.), 0, .)))
+}
+
+min_nsnps = 10
+
+gene_fst = 
+  gene_fst %>% 
+  filter(n_snps>=min_nsnps)
+
+
+# 4. Preparar anotaciones GO --------------------------------------------------
+go_annotations <- models_GOs %>%
+  select(id, GO_ids) %>%
+  mutate(GO_ids = strsplit(GO_ids, ";\\s*")) %>%
+  unnest(GO_ids) %>%
+  filter(GO_ids != "")
+
+custom_annotations <- data.frame(
+  gene = go_annotations$id,
+  go_id = go_annotations$GO_ids
+)
+
+```
+
+#### Plotting PBS and genes
+
+```{r PBS plot}
+
+genes_plot_data =
+  gene_pbs%>% 
+  pivot_longer(
+    cols = starts_with("PBS_"),
+    names_to = "country",
+    names_prefix = "PBS_",
+    values_to = "PBS"
+  ) %>% 
+  left_join(models, by='id') %>%
+  rename(snp.subfacet=chr) %>%
+  group_by(country, 
+           snp.subfacet) %>% 
+  mutate(PBS_std=scale(PBS)) %>% 
+  filter(PBS_std>=3) %>% 
+  left_join(best_hits,
+            by = 'id')%>% 
+  ungroup() %>% 
+  select(country, snp.subfacet, id, start, PBS, PBS_std, n_snps,
+         "ecdy_description", "OT2_description", "uniref", "uniref_name", 
+         )%>% 
+  filter(!is.na(ecdy_description)|!is.na(OT2_description)|!is.na(uniref)) %>% 
+  arrange(country, snp.subfacet, start) #%>% 
+  # mutate(row_id=1:nrow(.))
+
+cherryPicked_genes =
+  genes_plot_data %>% 
+  filter(id%in%c('jg11129.t1', 'jg11131.t1', 
+                 'jg15121.t1', # timeless
+                 'jg12780.t1', 'jg12782.t1', 'jg12789.t1', 
+                 'jg11131.t1', 'jg845.t1', 'jg3611.t1', 'jg4670.t1',
+                 'jg14438.t1', 'jg5842.t1', 'jg14434.t1', 'jg12997.t1', 'jg14433.t1',
+                 'jg17567.t1', 'jg17563.t1', 'jg16002.t1', 'jg17074.t1', 
+                 'jg11304.t1', 'jg11305.t1', 'jg15121.t1', 'jg15773.t1', 
+                 'jg15125.t1', 'jg1319.t1', 'jg1326.t1', 
+                 'jg5813.t1', 'jg6247.t1', 'jg17578.t1', 
+                 'jg9014.t1', 'jg4676.t1'), 
+         # !row_id%in%c(163:165, 
+         #              52:54,
+         #              227:229, 
+         #              237:239, 
+         #              321:323, 
+         #              335:337, 
+         #              169:192, 
+         #              194:215)
+         )%>% 
+  #second gene filtering
+  filter(id %in% c('jg11131.t1', 'jg11129.t1', 'jg14433.t1', 'jg14434.t1', 'jg14438.t1', 
+                   'jg15121.t1', # timeless
+                   'jg12997.t1', 'jg15121.t1', 'jg15125.t1', 'jg12782.t1', 'jg12789.t1',
+                   'jg5813.t1', 'jg9014.t1', 'jg12780.t1', 'jg11131.t1', 'jg845.t1')) %>% 
+  unique() %>% 
+  mutate(snp.subfacet = factor(snp.subfacet, levels=levels(snp_long_pbs$snp.subfacet))) %>% 
+  arrange(country, snp.subfacet, start) %>% 
+  mutate(plot_label=1:nrow(.))
+
+
+
+pbs_plot=
+  long_pbs %>% 
+  filter(statistic=='PBS', 
+         grepl('chr', snp.subfacet)) %>% #head
+  ggplot(aes(x=position/1000000, y=value))+
+  theme_classic()+
+  
+  geom_point(aes(y=value/1),
+             alpha=0.8, col='grey80', size=0.3,
+             data=snp_long_pbs %>% filter(statistic=='PBS', 
+                                          grepl('chr', snp.subfacet))
+  )+
+  
+  geom_line(aes(col=country,
+                y=1*value), 
+            alpha=1, linewidth=0.5, 
+            show.legend = F
+  )+
+  
+  geom_point(aes(start/1000000, PBS),
+             col='black', alpha=0.8, size=0.7,
+             data=genes_plot_data)+
+  
+  geom_text_repel(aes(start/1000000, PBS, label=plot_label), 
+                  col='red', size=3,
+                  nudge_x = -5,
+                  nudge_y=0.05,
+                  min.segment.length = 0.1,
+                  data=cherryPicked_genes)+
+  
+  scale_color_manual(values=c("#9A32CD", "orange3", "#008B00")) +
+  
+  scale_x_continuous(breaks = round(seq(0, 45, by = 5),1), 
+                     expand = c(0.01, 0.5))+
+  
+  facet_nested(country~snp.subfacet, scales = 'free', space="free_x")+
+  
+  labs(y='Branch length', x='Position (Mbp)')+
+  theme(
+    axis.text.x = element_text(size = 7, angle=90, hjust = 1, vjust = 0.5),
+    strip.background = element_blank(),
+    strip.text.x = element_text(angle=90, hjust = 0, face = 'bold'),
+    strip.text.y = element_text(size=12),
+    panel.spacing = unit(0, "lines"), # No horizontal spacing between panels
+    panel.border = element_rect(color = "grey40", fill = NA, linewidth = 0.5), # Add borders
+    legend.position = 'bottom', legend.direction = 'horizontal',
+    legend.text = element_text(size=13), 
+    axis.title.y = element_text(size = 14)
+  )
+
+
+ggsave(paste0('../manuscript/Submission/assets/PBS_maf01_R95_andGenes.moreFiltered_P.sigma',
+              sigma_selected,
+              '_', n_snps_filter, 'snps.png'),
+       plot = pbs_plot,
+       device = 'png', bg='white', dpi=600,
+       units = 'cm', height = 17, width = 18, limitsize = F)
+
+ggsave(paste0('../manuscript/Submission/assets/PBS_maf01_R95_andGenes.moreFiltered_P.sigma',
+              sigma_selected,
+              '_', n_snps_filter, 'snps.pdf'),
+       plot = pbs_plot,
+       device = 'pdf',
+       units = 'cm', height = 17, width = 18, limitsize = F)
+
+ggsave(paste0('../manuscript/Submission/assets/PBS_maf01_R95_andGenes.moreFiltered_P.sigma',
+              sigma_selected,
+              '_', n_snps_filter, 'snps.svg'),
+       plot = pbs_plot,
+       device = 'svg',
+       units = 'cm', height = 17, width = 18, limitsize = F)
+
+
+
+
+genes_plot_data %>%
+  mutate(snp.subfacet = factor(snp.subfacet, levels=levels(snp_long_pbs$snp.subfacet))) %>%
+  arrange(country, snp.subfacet, start) %>% 
+  rename(chr=snp.subfacet) %>% 
+  write.table(file='../manuscript/Submission/assets/All_genes_PBSsd.get3.txt',
+              quote=F, row.names =F, sep='\t')
+
+
+genes_plot_data %>%
+  mutate(snp.subfacet = factor(snp.subfacet, levels=levels(snp_long_pbs$snp.subfacet))) %>%
+  arrange(country, snp.subfacet, start) %>% 
+  rename(chr=snp.subfacet) %>% 
+  write.table(file='../manuscript/Submission/assets/All_genes_PBSsd.get3.txt',
+              quote=F, row.names =F, sep='\t')
+
+
+cherryPicked_genes %>% 
+  select(label=plot_label, Country=country, Chr=snp.subfacet, start, 
+         PBS, PBS_std, n_snps, id,
+         "ecdy_description", "OT2_description", ecdy_ID=uniref, 
+         # "GO_BioProcess", 
+         # "GO_CellComp", 
+         # "GO_MolFunc"
+         ) %>% #View
+  # DT::datatable()
+  write.table(file='../manuscript/Submission/assets/cherryPicked_genes.csv', 
+              quote = F, row.names = F, sep='\t')
+
+```
+
+#### GO enrichment analysis
+
+##### Based on PBS ranks quantitatively
+
+```{r run GO enrichment analysis}
+
+# 5. Función para análisis de enriquecimiento ---------------------------------
+run_go_enrich <- function(pbs_data, population) {
+  genes_input <- pbs_data %>%
+    select(id, !!sym(population)) %>%
+    filter(!is.na(!!sym(population))) %>%
+    rename(score = !!sym(population))
+  
+  genes_with_go <- genes_input %>% 
+    filter(id %in% go_annotations$id)
+  
+  go_enrich(
+    genes = data.frame(gene_ids = genes_with_go$id, 
+                      score = genes_with_go$score),
+    test = 'wilcoxon',
+    annotations = custom_annotations,
+    organismDb = NULL,
+    n_randsets = 1000,
+    domains = c('biological_process', 'molecular_function', 'cellular_component')
+  )
+}
+
+# 6. Ejecutar análisis para cada población ------------------------------------
+results_italy <- run_go_enrich(gene_pbs, "PBS_Italy")
+results_australia <- run_go_enrich(gene_pbs, "PBS_Australia")
+results_na <- run_go_enrich(gene_pbs, "PBS_NorthAmerica")
+
+# 7. Extraer resultados ------------------------------------------------------
+extract_top_results <- function(go_results, population) {
+  go_results$results %>%
+    filter(FWER_high_rank<=0.4) %>% 
+    arrange(FWER_high_rank) %>%
+    mutate(Population = population)
+}
+
+final_results <- bind_rows(
+  extract_top_results(results_italy, "Italy"),
+  extract_top_results(results_australia, "Australia"),
+  extract_top_results(results_na, "North America")
+)
+
+
+final_results %>% 
+  select(-c(raw_p_low_rank, raw_p_high_rank, FWER_low_rank)) %>% 
+  arrange(Population, ontology, FWER_high_rank) %>% 
+  write.table(file=paste0('../manuscript/Submission/assets/PBS_GO_sigma', 
+                          sigma/1000, 'kb_', pbs_window, 
+                          '_moreThan', min_nsnps-1, 'snps.txt'), 
+              x = .,
+              sep='\t', quote = F, row.names = F)
+
+```
+
+```{r import go enrichment results}
+
+final_results =
+  read.table("results/Natural selection/PBS_GO_sigma50kb_gaussian_moreThan9snps.txt", 
+             sep='\t', header = T)
+
+final_results %>% 
+  arrange(Population, ontology, FWER_high_rank) %>% 
+  select(Population, Ontology=ontology, `Node ID`=node_id,
+         Name=node_name, FWER_high_rank) %>% 
+  write.table('../manuscript/Submission/assets/GO_results.txt', 
+              quote = F, row.names = F, sep='\t')
+
+```
+
+### RNAseq differential expression
+
+#### RNAseq data generation in cluster
+
+```{bash decompress}
+# Directories containing raw gzipped FASTQ files
+DATADIRS=(
+    "/N/u/ezattara/Quartz/scratch/MP_Otau_DevRNAseq_NC"
+    "/N/u/ezattara/Quartz/scratch/MP_Otau_DevRNAseq_WA"
+    "/N/u/ezattara/Quartz/scratch/RNAseq/MP_Otau_PopSeq_IT"
+)
+
+OUTDIR="/N/u/ezattara/Quartz/scratch/otau_mp_rnaseq"
+mkdir -p "$OUTDIR"
+
+for basedir in "${DATADIRS[@]}"; do
+    for sampledir in "$basedir"/*; do
+        [ -d "$sampledir" ] || continue
+
+        sample=$(basename "$sampledir")
+
+        echo "Processing sample: $sample"
+
+        # Find and sort gzipped FASTQ R1 and R2 files
+        fq1_files=($(find "$sampledir" -maxdepth 1 -type f -name "*_R1_*.fastq.gz" | sort))
+        fq2_files=($(find "$sampledir" -maxdepth 1 -type f -name "*_R2_*.fastq.gz" | sort))
+
+        if [ ${#fq1_files[@]} -eq 0 ] || [ ${#fq2_files[@]} -eq 0 ]; then
+            echo "Warning: Missing FASTQ files for sample $sample — skipping."
+            continue
+        fi
+
+        # Output file paths (uncompressed)
+        out_fq1="$OUTDIR/${sample}_R1.fastq"
+        out_fq2="$OUTDIR/${sample}_R2.fastq"
+
+        echo "  Concatenating and decompressing R1 files into $out_fq1"
+        zcat "${fq1_files[@]}" > "$out_fq1"
+
+        echo "  Concatenating and decompressing R2 files into $out_fq2"
+        zcat "${fq2_files[@]}" > "$out_fq2"
+    done
+done
+
+```
+
+Fixing the original annotation GTF
+BRAKER by default outputs gene, transcript, CDS, start_codon, stop_codon, but it does not always include explicit exon features. STAR, htseq-count, and many other RNA-seq tools expect those.
+To fix the original GTF, I used AGAT v.1.0.0 running locally.
+
+```{bash convert gtf}
+agat_convert_sp_gxf2gxf.pl --gff Otau3.gtf -o Otau3.agat.gtf
+```
+
+Generating STAR index
+
+```{bash STAR index}
+STAR  \
+--runThreadN 8 \
+--runMode genomeGenerate \
+--genomeDir /home/ezattara/scratch/otau/genomes/STAR_index  \
+--genomeFastaFiles /home/ezattara/scratch/otau/genomes/Otau3.fasta\
+--sjdbGTFfile /home/ezattara/scratch/otau/genomes/Otau3.agat.gtf \
+--sjdbOverhang 99 \
+--genomeSAindexNbases 13
+
+```
+
+Mapping the RNAseq data using STAR
+
+```{bash STAR mapping}
+
+# Path to STAR genome index
+GENOME_DIR="/N/u/ezattara/Quartz/slate/otau_STAR_index"
+
+# Annotation file (GTF)
+GTF_FILE="/N/u/ezattara/Quartz/slate/otau_radseq/Otau3.agat.gtf"
+
+# Directory with concatenated FASTQ files
+READS_DIR="/N/u/ezattara/Quartz/scratch/otau_mp_rnaseq"
+
+# Output directory
+OUT_DIR="/N/u/ezattara/Quartz/scratch/otau_mp_rnaseq/star_mapping"
+mkdir -p "$OUT_DIR"
+
+# Loop over all R1 FASTQ files
+for R1 in "$READS_DIR"/*_R1.fastq; do
+    sample=$(basename "$R1" _R1.fastq)
+    R2="$READS_DIR/${sample}_R2.fastq"
+
+    if [ ! -f "$R2" ]; then
+        echo "Warning: missing R2 for $sample, skipping"
+        continue
+    fi
+
+    echo "Mapping sample: $sample"
+
+    STAR \
+        --runThreadN 16 \
+        --genomeDir "$GENOME_DIR" \
+        --readFilesIn "$R1" "$R2" \
+        --sjdbGTFfile "$GTF_FILE" \
+        --outFileNamePrefix "$OUT_DIR/${sample}_" \
+        --outSAMtype BAM SortedByCoordinate \
+        --quantMode GeneCounts
+done
+
+```
+
+After the script finishes running, another script is used to merge all counts into a single matrix.
+
+```{bash star output merge}
+
+# Directory containing STAR outputs
+STAR_OUT="/N/u/ezattara/Quartz/scratch/otau_mp_rnaseq/star_mapping"
+
+# Output file
+OUT_MATRIX="$STAR_OUT/all_samples_gene_counts.tsv"
+
+# Column to extract from STAR count files:
+#   2 = unstranded
+#   3 = stranded forward
+#   4 = stranded reverse
+
+COLNUM=4
+
+# Get gene IDs from the first file
+first_file=$(ls "$STAR_OUT"/*_ReadsPerGene.out.tab | head -n 1)
+cut -f1 "$first_file" > "$OUT_MATRIX"
+
+# Loop over all samples and paste counts
+for file in "$STAR_OUT"/*_ReadsPerGene.out.tab; do
+    sample=$(basename "$file" _ReadsPerGene.out.tab)
+    echo "Processing $sample"
+    cut -f"$COLNUM" "$file" > "${file}.col"
+    paste "$OUT_MATRIX" "${file}.col" > "${OUT_MATRIX}.tmp"
+    mv "${OUT_MATRIX}.tmp" "$OUT_MATRIX"
+    rm "${file}.col"
+done
+
+# Add header
+header="GeneID"
+for file in "$STAR_OUT"/*_ReadsPerGene.out.tab; do
+    sample=$(basename "$file" _ReadsPerGene.out.tab)
+    header="$header\t$sample"
+done
+sed -i "1i $header" "$OUT_MATRIX"
+
+```
+
+
+#### RNAseq counts to R
+
+```{r RNAseq data preparation}
+
+cnts =
+  read.table('./data/STAR_counts/all_samples_gene_counts_strR.tsv', 
+             header = T) %>% 
+  filter(!grepl('N_', GeneID)) %>% 
+  `colnames<-`(colnames(.) %>% gsub('Sample_', '', .)) %>% 
+  `rownames<-`(.$GeneID) %>% 
+  select(-GeneID)
+
+##########3
+cnts %>% rowSums() %>% 
+  data.frame(x=.) %>% 
+  ggplot()+
+  geom_histogram(aes(x), bins=200)+
+  xlim(0, 20)
+  scale_x_continuous(trans = 'log10')
+
+cnts %>% rowSums() %>% 
+  data.frame(x=.) %>% 
+  filter(x>=30) %>% 
+  nrow()
+############3
+
+cnts = cnts[(cnts %>% rowSums())>=15,]
+
+rna_metadata=
+  cnts %>% 
+  colnames() %>% 
+  str_split('_', simplify = T) %>% 
+  as.data.frame() %>% 
+  `names<-`(c('pop', 'stage', 'sex_id')) %>% 
+  mutate(sex=ifelse(grepl('M', sex_id), 'M', 
+                    ifelse(grepl('F', sex_id), 'F', 'NA')) %>% 
+           as.factor(), 
+         stage=as.factor(stage)) %>% 
+  select(-sex_id) %>% 
+  `rownames<-`(cnts %>% colnames())
+
+
+all(colnames(cnts) == rownames(rna_metadata))
+
+total_cnts_sample =
+  cnts %>% 
+  colSums() %>%
+    data.frame(ind_cnt_sum = ., 
+                  ind_id=names(.))
+
+
+# rna_metadata %>% 
+#   count(pop, sex, stage)
+
+```
+
+#### raw counts Plotting
+
+```{r}
+
+cnt_plot_df=
+  cnts[cherryPicked_genes$id %>% gsub('.t1', '', .),] %>% 
+  mutate(id=rownames(.)) %>% 
+  pivot_longer(-id) %>% 
+  separate(name, into=c('pop', 'stage', 'sex'), sep = '_') %>% 
+  mutate(sex=sex %>% 
+           gsub('F', 'F_', .) %>% 
+           gsub('M', 'M_', .)) %>%
+  separate(sex, into=c('sex', 'ind'), sep = '_') %>% 
+  mutate(stage=factor(stage, levels=c('L3L', 'PP1', 'PD1', 'AD4')))  %>% 
+  # filter(id%in%c("jg15121", "jg12789")) %>% 
+  filter(id%in%c("jg11131", "jg11129", #'jg9014',#'jg5813',
+                 "jg12780")) %>% 
+  left_join(best_hits %>% mutate(id=gsub('.t1', '', id))) %>% 
+#   mutate(name=paste0('-> ', ecdy_description, '
+# -> ', OT2_description)) %>% 
+  mutate(name=paste0(OT2_description, '
+', id) %>% gsub('cid ', 'cid
+', .)%>% gsub('tol ', 'tol
+', .)%>% gsub(' MSX', '
+MSX', .)) %>% 
+  mutate(ind_id=paste0(paste(pop, stage, sex, sep = '_'), ind)) %>% 
+  left_join(total_cnts_sample) %>% 
+  mutate(value=value/ind_cnt_sum*1e6)
+
+
+cnt_plot_df%>% 
+  ggplot()+
+  theme_classic()+
+  geom_line(aes(x=stage, y=av_exp, color=pop, group=pop),
+            linewidth=4, alpha=0.2, lineend='round',
+            data=cnt_plot_df %>% 
+              group_by(name, sex, 
+                       stage, pop) %>%
+              summarise(av_exp=mean(value)))+
+  geom_boxplot(aes(stage, value, fill=pop, col=pop), 
+               alpha=0.7,
+               position = position_dodge(width = 0.7))+
+  geom_point(aes(stage, value, fill=pop), 
+             position = position_dodge(width = 0.7),
+             pch=21, alpha=1, size=1.5)+
+  # geom_boxplot(position = position_dodge(width = 0.5))+
+  # geom_line(aes(group=paste(sex, pop)))+
+  # scale_y_continuous(trans='log10')+
+  # facet_grid(sex~stage)+
+  theme(strip.text.y = element_text(size=7), 
+        legend.position = 'top', 
+        axis.text.x = element_text(angle=90, hjust=1, vjust=0.5))+
+  labs(fill='Population', col='Population', 
+       x='Stage',
+       y='Read count / (Sample total count / 1e6)')+
+  scale_fill_manual(values=c("#008B00", "#9A32CD"))+
+  scale_color_manual(values=c("#008B00", "#9A32CD"))+
+  ggh4x::facet_nested(name~sex, scales = 'free')
+  # ggh4x::facet_nested_wrap(sex~name, scales = 'free')
+
+
+ggsave(file='../manuscript/Submission/assets/DE_plot_JHAMT.PTPRQlike.pdf', 
+       # DE_facetted_plot, 
+       device='pdf',# bg='white', dpi=300, 
+       units='cm', width=8, height = 14)
+
+
+ggsave(file='../manuscript/Submission/assets/DE_plot_JHAMT.PTPRQlike.svg', 
+       # DE_facetted_plot, 
+       device='svg',# bg='white', dpi=300, 
+       units='cm', width=8, height = 17)
+
+
+
+```
+
+#### DESeq
+
+##### Saturated pop \* sex \* stage
+
+```{r DEseq run}
+
+library(DESeq2)
+
+dds <- DESeqDataSetFromMatrix(
+  countData = cnts[rownames(cnts)%in%gsub('.t1', '', cherryPicked_genes$id),],
+  colData   = rna_metadata,
+  design    = ~ pop * sex * stage
+)
+
+dds <- DESeq(dds)
+
+# resultsNames(dds)
+
+
+```
+
+```{r interaction disaggregation mio}
+
+# --------------------------------------------------------------------------------
+# Construcción automática de contrastes pop (WA vs NC) por combinación stage x sex
+# --------------------------------------------------------------------------------
+
+# comprobar resultsNames disponibles
+rn <- resultsNames(dds)
+print(rn)
+
+# helper que arma el vector de coeficientes (según nomenclatura en resultsNames)
+get_pop_contrast_terms <- function(rn, sex_level, stage_level) {
+  # base
+  
+  terms <- c("pop_WA_vs_NC")
+  
+  # prefijos según nomenclatura observada en resultsNames
+  sex_pref   <- paste0("sex", sex_level)     # e.g. "sexM"
+  stage_pref <- paste0("stage", stage_level)  # e.g. "stageL3L" 
+  
+  pop.sex <- paste0("popWA.", sex_pref)
+  if (pop.sex %in% rn) terms <- c(terms, pop.sex)
+  
+  pop.stage <- paste0( "popWA.", stage_pref)
+  if (pop.stage %in% rn) terms <- c(terms, pop.stage)
+  
+  pop.sex.stage <- paste0("popWA.", sex_pref, ".", stage_pref)
+  if (pop.sex.stage %in% rn) terms <- c(terms, pop.sex.stage)
+  
+  return(terms)
+}
+
+# función que ejecuta results() dado sex y stage
+get_pop_contrast <- function(dds, sex_level, stage_level) {
+  rn <- resultsNames(dds)
+  terms <- get_pop_contrast_terms(rn, sex_level, stage_level)
+  message("Construyendo contraste para: sex=", sex_level, " stage=", stage_level, 
+          "  -> terms: ", paste(terms, collapse=", "))
+  # devuelve WA vs NC (por convención de resultsNames)
+  res_wa_vs_nc <- results(dds, contrast = list(terms))
+  # crear versión NC vs WA invirtiendo signo (lfc, stat)
+  res_nc_vs_wa <- res_wa_vs_nc
+  # invertir lfc y stat (p-values y padj no cambian)
+  if ("log2FoldChange" %in% colnames(res_nc_vs_wa)) {
+    res_nc_vs_wa$log2FoldChange <- -res_nc_vs_wa$log2FoldChange
+  }
+  if ("stat" %in% colnames(res_nc_vs_wa)) {
+    res_nc_vs_wa$stat <- -res_nc_vs_wa$stat
+  }
+  list(WA_vs_NC = res_wa_vs_nc, NC_vs_WA = res_nc_vs_wa, terms_used = terms)
+}
+
+# iterar sobre niveles reales de tu metadata
+sex_levels   <- levels(rna_metadata$sex)
+stage_levels <- levels(rna_metadata$stage)
+
+all_contrasts <- list()
+
+for (s in sex_levels) {
+  for (st in stage_levels) {
+    cname <- paste("pop", s, st, sep = "_")   # ej: pop_F_AD4
+    all_contrasts[[cname]] <- get_pop_contrast(dds, s, st)
+  }
+}
+
+# ahora all_contrasts contiene para cada combinacion:
+# $<name>$WA_vs_NC  -> DESeqResults (WA / NC)
+# $<name>$NC_vs_WA  -> DESeqResults (NC / WA) (invirtiendo signo)
+# $<name>$terms_used -> character vector con los coeficientes que se sumaron
+
+# ejemplo: acceder al resultado WA_vs_NC para "F AD4"
+# all_contrasts[["pop_F_AD4"]]$WA_vs_NC
+
+# (opcional) guardar cada contraste como CSV
+outdir <- "results/RNAseq_DE"
+
+NCvsWA_stack=data.frame()
+
+if (!dir.exists(outdir)) dir.create(outdir)
+for (nm in names(all_contrasts)) {
+  print(nm)
+  resw <- all_contrasts[[nm]]$WA_vs_NC
+  resn <- all_contrasts[[nm]]$NC_vs_WA
+  
+  # write.csv(as.data.frame(resw), file = file.path(outdir, paste0(nm, "_WA_vs_NC.csv")))
+  # write.csv(as.data.frame(resn), file = file.path(outdir, paste0(nm, "_NC_vs_WA.csv")))
+  
+  
+  NCvsWA_stack=
+    resn %>% 
+    as.data.frame() %>% 
+    mutate(sex_stage=gsub('pop_', '', nm), 
+           id=rownames(.)) %>% 
+    `rownames<-`(paste0(rownames(.), '_', gsub('pop_', '', nm))) %>% 
+    bind_rows(NCvsWA_stack)
+  
+}
+
+message("Hecho. Resultados escritos en: ", normalizePath(outdir))
+
+
+```
+
+###### Plot saturated
+
+```{r plot fst-l2fc}
+
+
+NCvsWA_stack %>% 
+  mutate(id=paste0(id, '.t1'))  %>% 
+  left_join(models) %>% 
+  left_join(best_hits) %>% 
+  left_join(gene_pbs) %>% 
+  filter(id%in%cherryPicked_genes$id) %>% View
+
+
+
+options(scipen = 100)
+
+plot_df= NCvsWA_stack %>%
+  separate(sex_stage, into = c("sex", "stage"), sep = "_", remove = F)  %>%
+  mutate(id=paste0(id, '.t1'),
+         log2FoldChange_abs=abs(log2FoldChange),
+         negLogPadj=-log10(padj))  %>%
+  left_join(gene_pbs %>%
+              unique()) %>%
+  left_join(gene_fst %>%
+              unique()) %>%
+  left_join(models) %>%
+  left_join(best_hits) %>%
+  group_by(chr) %>%
+  mutate(Fst_Usa_Aus_scaled=scale(Fst_Usa_Aus))
+
+########  RUN THIS AFTER RUNNING DESEQ2 WITH THE CHERRYPICKED GENE SUBSET
+plot_df2= NCvsWA_stack %>%
+  separate(sex_stage, into = c("sex", "stage"), sep = "_", remove = F)  %>%
+  mutate(id=paste0(id, '.t1'),
+         log2FoldChange_abs=abs(log2FoldChange),
+         negLogPadj=-log10(padj))  %>%
+  left_join(gene_pbs %>%
+              unique()) %>%
+  left_join(gene_fst %>%
+              unique()) %>%
+  left_join(models) %>%
+  left_join(best_hits) %>%
+  left_join(cherryPicked_genes %>% select(id, plot_label)) %>% 
+  group_by(chr) %>%
+  mutate(Fst_Usa_Aus_scaled=scale(Fst_Usa_Aus))%>%
+               filter(id %in% cherryPicked_genes$id)
+#############################################3
+
+DE_facetted_plot=
+plot_df %>% 
+  # filter(pvalue>=0.01) %>% 
+  ggplot(aes(#-log10(pvalue), 
+    log2FoldChange, 
+    # pvalue,
+    Fst_Usa_Aus, 
+    # col=padj, 
+    # col=Fst_Usa_Aus, size=baseMean
+  ))+
+  theme_bw()+
+  geom_point(alpha=1,
+             col='grey',
+             size=0.9
+             )+
+  geom_vline(xintercept = 0)+
+  geom_point(data=plot_df2 %>% 
+               mutate(lfc_sign=ifelse(log2FoldChange>0, '+', '-')), 
+             mapping=aes(label1=chr, label2=start, label3=id, 
+                         label4=ecdy_description, label5=OT2_description, 
+                         label6=padj, label7=pvalue,
+                         fill=pvalue,
+                         # fill=log2FoldChange,
+                         # col=lfc_sign
+                         ),
+             # col='red',
+             size=3,
+             pch=21,
+             alpha=1)+
+  
+  geom_text_repel(aes(label=plot_label), 
+                  col='red', size=4,
+                  # nudge_x = -5,
+                  # nudge_y=0.05,
+                  # # xlim = c(10, 40),
+                  min.segment.length = 0.05,
+                  data=plot_df2 %>% filter(pvalue<=0.1))+
+  xlim(-5, 5)+
+  # geom_hline(yintercept = 0)+
+  # scale_color_manual(values = c('firebrick2', "#3A5FCD")[2:1])+
+  # scale_fill_distiller(palette = 'RdBu', 
+  #                      limits=c(-max(plot_df2$log2FoldChange_abs),
+  #                               max(plot_df2$log2FoldChange_abs))
+  #                      )+
+  scale_fill_viridis_c(#trans='log10', 
+                       option = 'D', direction = -1)+
+  # scale_x_continuous(trans = 'log10', limits = c(0.0001, 1))+
+  labs(y="PBS_NorthAmerica", 
+       x='Log2FoldChange (NorthAmerica / Australia)',
+       fill='L2FC value')+
+  facet_grid(sex~stage)+
+  theme(legend.position = 'top', 
+        legend.direction = 'horizontal', 
+        axis.text.x = element_text(angle=90, hjust = 1, vjust = 0.5))
+
+# DE_facetted_plot
+# 
+# plotly::ggplotly(DE_facetted_plot)
+
+ggsave(file='results/RNAseq_DE/DE_plot_picked_p1_Fst.Usa.Aus.png', 
+       DE_facetted_plot, 
+       device='png', bg='white', dpi=300, 
+       units='cm', width=20, height = 16)
+
+
+```
+
+###### Export saturated results table
+
+```{r}
+
+plot_df2 %>% names
+
+DE_Fst_table=
+plot_df2 %>% 
+  ungroup() %>% 
+  select(label=plot_label, 10, chr, Fst_Usa_Aus, 
+         baseMean, sex, stage, log2FoldChange, 
+         pvalue, padj, ecdy_description, OT2_description) %>% 
+  # filter(pvalue<=0.15) %>%
+  arrange(label)
+
+DE_Fst_table %>% 
+  write.table('results/RNAseq_DE/DE_Fst_table_no filter.csv', quote = F, 
+              sep='\t', row.names = F)
+
+
+
+library(gt)
+
+gt_table <-
+  DE_Fst_table %>%
+  gt() %>%
+  # Format numbers
+  # fmt_integer(columns = c("N", "Seg. Sites", "Private")) %>%
+  # fmt_number(columns = c("He", "Pi", "Fis", "Tajima's D"), decimals = 3) %>%
+  # fmt_number(columns = "Richness", decimals = 2) %>%
+  # fmt_number(columns = 10:14, decimals = 3#, na_symbol = "-"
+  #            ) %>%
+  # Apply grayscale to summary columns (per-column scaling)
+  data_color(
+    columns = c(5:11),
+    colors = scales::col_numeric(
+      palette = c("white", "gray40"),
+      domain = NULL
+    )
+  ) %>%
+  
+  tab_style(
+    style = cell_text(weight = "bold"),
+    locations = cells_column_labels()
+  ) %>%
+  tab_options(
+    table.font.size = 12,
+    table.width = "95%"
+  )
+
+# 5. Export to file
+# gtsave(gt_table, "results/Global_summstats_table_maf01.html")  # HTML format
+gtsave(gt_table, "results/RNAseq_DE/DE_Fst_table.png", expand=10) # PNG format
+# gtsave(gt_table, "results/Global_summstats_table_maf01.pdf") # pdf format
+gtsave(gt_table, "results/RNAseq_DE/DE_Fst_table.docx") # docx format
+
+
+```
+
+```{r}
+
+NCvsWA_stack %>% 
+  mutate(id=paste0(id, '.t1'))  %>% 
+  left_join(models) %>% 
+  left_join(best_hits) %>% 
+  left_join(gene_pbs) %>% 
+  filter(id%in%cherryPicked_genes$id) %>% View
+
+
+
+options(scipen = 100)
+
+plot_df= NCvsWA_stack %>%
+  separate(sex_stage, into = c("sex", "stage"), sep = "_", remove = F)  %>%
+  mutate(id=paste0(id, '.t1'),
+         log2FoldChange_abs=abs(log2FoldChange),
+         negLogPadj=-log10(padj)) %>%
+  left_join(gene_fst %>%
+              unique()) %>%
+  left_join(models) %>%
+  left_join(best_hits) %>%
+  group_by(chr) %>%
+  mutate(Fst_Usa_Aus_scaled=scale(Fst_Usa_Aus))
+
+########  RUN THIS AFTER RUNNING DESEQ2 WITH THE CHERRYPICKED GENE SUBSET
+plot_df2= NCvsWA_stack %>%
+  separate(sex_stage, into = c("sex", "stage"), sep = "_", remove = F)  %>%
+  mutate(id=paste0(id, '.t1'),
+         log2FoldChange_abs=abs(log2FoldChange),
+         negLogPadj=-log10(padj)) %>%
+  left_join(gene_fst %>%
+              unique()) %>%
+  left_join(models) %>%
+  left_join(best_hits) %>%
+  left_join(cherryPicked_genes %>% select(id, plot_label)) %>% 
+  group_by(chr) %>%
+  mutate(Fst_Usa_Aus_scaled=scale(Fst_Usa_Aus))%>%
+               filter(id %in% cherryPicked_genes$id)
+
+# DE_facetted_plot=
+plot_df %>% 
+  filter(padj<=0.5) %>% 
+  ggplot(aes(log2FoldChange, -log(padj), 
+             # col=padj, 
+             col=Fst_Usa_Aus, #size=baseMean
+  ))+
+  theme_classic()+
+  geom_point(alpha=0.5, 
+             col='black',
+             # size=0.9
+             )+
+  # geom_point(data=plot_df%>%
+  #              filter(padj<=0.2,
+  #                     baseMean>=10,
+  #                     # Fst_Usa_Aus>=0.08
+  #                     ), 
+  #            col='red', pch=8,
+  #            alpha=0.7)+
+# geom_point(data=res_pop_stack[grepl(gsub('\\.t1', '', cherryPicked_genes$id),
+  #                                     rownames(res_pop_stack))
+  #                               ,],
+  #            color='red', size=2)+
+  scale_size_continuous(trans = 'log10')+
+  scale_y_continuous(trans = 'log10')+
+    # ylim(0, 0.2)+
+    scale_color_viridis_c(#trans='log10', 
+      direction=-1,
+      option='B')+
+  labs(subtitle = paste0('Red: P_adj<=0.2; baseMean>=10'))+
+    # facet_wrap(~stage_sex, ncol=4)+
+    facet_grid(sex~stage)
+
+ggsave(file='results/RNAseq_DE/DE_facetted_plot.png', 
+       DE_facetted_plot, 
+       device='png', bg='white', dpi=300, 
+       units='cm', width=30, height = 15)
+
+  
+
+DE_facetted_plot=
+plot_df %>% 
+  # filter(pvalue>=0.01) %>% 
+  ggplot(aes(#-log10(pvalue), 
+    log2FoldChange, 
+    # pvalue,
+    Fst_Usa_Aus, 
+    # col=padj, 
+    # col=Fst_Usa_Aus, size=baseMean
+  ))+
+  theme_bw()+
+  geom_point(alpha=1,
+             col='grey',
+             size=0.9
+             )+
+  geom_vline(xintercept = 0)+
+  geom_point(data=plot_df2 %>% 
+               mutate(lfc_sign=ifelse(log2FoldChange>0, '+', '-')), 
+             mapping=aes(label1=chr, label2=start, label3=id, 
+                         label4=ecdy_description, label5=OT2_description, 
+                         label6=padj, label7=pvalue,
+                         fill=pvalue,
+                         # fill=log2FoldChange,
+                         # col=lfc_sign
+                         ),
+             # col='red',
+             size=3,
+             pch=21,
+             alpha=1)+
+  
+  geom_text_repel(aes(label=plot_label), 
+                  col='red', size=4,
+                  # nudge_x = -5,
+                  # nudge_y=0.05,
+                  # # xlim = c(10, 40),
+                  min.segment.length = 0.01,
+                  data=plot_df2)+
+  xlim(-5, 5)+
+  # geom_hline(yintercept = 0)+
+  # scale_color_manual(values = c('firebrick2', "#3A5FCD")[2:1])+
+  # scale_fill_distiller(palette = 'RdBu', 
+  #                      limits=c(-max(plot_df2$log2FoldChange_abs),
+  #                               max(plot_df2$log2FoldChange_abs))
+  #                      )+
+  scale_fill_viridis_c(#trans='log10', 
+                       option = 'D', direction = -1)+
+  # scale_x_continuous(trans = 'log10', limits = c(0.0001, 1))+
+  labs(y="Fst(Usa-Aus)", 
+       x='Log2FoldChange (NorthAmerica / Australia)',
+       fill='L2FC value')+
+  facet_grid(sex~stage)+
+  theme(legend.position = 'top', 
+        legend.direction = 'horizontal', 
+        axis.text.x = element_text(angle=90, hjust = 1, vjust = 0.5))
+
+# DE_facetted_plot
+# 
+# plotly::ggplotly(DE_facetted_plot)
+
+ggsave(file='results/RNAseq_DE/DE_plot_picked.png', 
+       DE_facetted_plot, 
+       device='png', bg='white', dpi=300, 
+       units='cm', width=20, height = 16)
+
+plot_df2%>%
+  filter(pvalue<=0.1,
+         baseMean>=10,
+         id %in% cherryPicked_genes$id,
+         Fst_Usa_Aus>=0.02
+  ) %>% View
+
+plot_df_long=
+  plot_df%>% 
+  mutate(log2FoldChange_abs=abs(log2FoldChange), 
+         negLogPadj=-log10(padj))%>% 
+  pivot_longer(c('Fst_Usa_Aus', 'log2FoldChange', 
+                 'negLogPadj', 'log2FoldChange_abs')) 
+
+plot_df_long_strict=
+  plot_df %>% 
+  filter(padj<=0.2, log2FoldChange_abs>=1, Fst_Usa_Aus>=0.1) %>% 
+  pivot_longer(c('Fst_Usa_Aus', 'log2FoldChange', 
+                 'negLogPadj', 'log2FoldChange_abs'))
+
+plot_df_long_p=
+  plot_df_long%>% 
+  ggplot(aes(start, value,
+             # col= start, 
+             # col=baseMean, #size=baseMean
+  ))+
+  theme_classic()+
+  geom_point(col='grey40', alpha=1, size=0.8)+
+  geom_point(aes(lab1=uniref, lab2=ecdy_description , lab3=OT2_description, 
+                 lab4=sex_stage),
+             col='red', alpha=1, 
+             data=plot_df_long_strict)+
+  facet_grid(name~chr, scales = 'free', space = 'free_x')
+
+ggplotly(plot_df_long_p)
+
+plot_df %>% 
+  filter(padj<=0.2, log2FoldChange_abs>=1, Fst_Usa_Aus>=0.1) %>% 
+  left_join(best_hits) %>% View
+
+
+
+
+```
+
+
