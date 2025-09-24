@@ -692,17 +692,66 @@ hex_points = hex_points_ls %&gt;%
 dropping or trimming was performed.</p>
 <div id="reads-mapping" class="section level3">
 <h3>Reads Mapping</h3>
-<pre class="bash"><code></code></pre>
+<pre class="bash"><code>
+WORKDIR=/N/u/ezattara/Carbonate/slate/otau_radseq
+NCORES=8
+SAMPLEDATA=/N/u/ezattara/Carbonate/slate/otau_radseq/CGRADSS220809-01/allsamples
+GENOME=/N/u/ezattara/Carbonate/slate/otau_radseq/Otau3.fasta
+BWALIGNMENTS=BWA_alignments
+STACKSOUT=stacks
+SAMPLEMAP=allpops.tsv
+POPOUT=populations
+
+######  Job commands go below this line #####
+
+## STEP 1 - INDEX REFERENCE GENOME
+cd $WORKDIR
+bwa index $GENOME # index reference genome
+
+## STEP2 - MAP DATA TO REFERENCE GENOME
+
+cd $WORKDIR
+mkdir $BWALIGNMENTS
+
+cd $SAMPLEDATA
+
+for i in $(ls -1 *_1.fq.gz | sed &#39;s/\_1.fq.gz//&#39;)
+  do bwa mem \
+    -t $NCORES \
+    $GENOME \
+    $i\_1.fq.gz \
+    $i\_2.fq.gz | samtools view -b &gt; $WORKDIR/$BWALIGNMENTS/$i\_algn.bam
+done
+
+## STEP3 -
+
+#sort and index bam files
+cd $WORKDIR/$BWALIGNMENTS
+for i in $(ls -1 *_algn.bam | sed &#39;s/_algn.bam//&#39;)
+  do
+    samtools sort $i\_algn.bam &gt; $i\_sorted_algn.bam
+    samtools index $i\_sorted_algn.bam
+done
+
+# move sorted bams to new folder
+mkdir sorted
+mv *sorted* ./sorted
+</code></pre>
 </div>
 <div id="variant-calling" class="section level3">
 <h3>Variant calling</h3>
 <pre class="bash"><code>
-N/u/ezattara/Carbonate/bin/stacks-2.64/gstacks \
-  -I /N/u/ezattara/Carbonate/slate/otau_radseq/BWA_alignments/sorted \
-  -O gstacks \
-  -M allpops.tsv \
-  -t 8
-</code></pre>
+
+cd $WORKDIR
+mkdir $STACKSOUT
+
+# variant calling
+/N/u/ezattara/Carbonate/bin/stacks-2.64/gstacks \
+  -I $WORKDIR/$BWALIGNMENTS/sorted \
+  -O $STACKSOUT \
+  -M $SAMPLEMAP \
+  -t $NCORES
+  </code></pre>
 </div>
 </div>
 <div id="neutral-variation-analysis" class="section level2">
