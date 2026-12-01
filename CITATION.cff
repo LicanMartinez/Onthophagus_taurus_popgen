@@ -20,6 +20,7 @@ authors:
     email: "ezattara@comahue-conicet.gob.ar"
     affiliation: "Instituto de Investigaciones en Biodiversidad y Medioambiente (INIBIOMA), CONICET–Universidad Nacional del Comahue, Bariloche, Argentina; Department of Biology, Indiana University, Bloomington, IN, USA"
 repository-code: "https://github.com/LicanMartinez/Onthophagus_taurus_popgen"
+doi: "10.5281/zenodo.24729874"
 keywords:
   - "Onthophagus taurus"
   - "population genomics"

@@ -1,9 +1,11 @@
 # *Onthophagus taurus* Population Genomics
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24729874.svg)](https://doi.org/10.5281/zenodo.24729874)
+
 Reproducible analysis code, sample metadata, and publication figures and tables for:
 
-> **Divergent Genomic Paths to Rapid Adaptation in Parallel Invasions of the Bull-Headed Dung Beetle, *Onthophagus taurus***  
-> Lican E. Martinez, Anna L. M. Macagno, Armin P. Moczek, and Eduardo E. Zattara  
+> **Migration History and Genomic Signals of Adaptation in Two Serial Invasions of the Bull-Headed Dung Beetle, *Onthophagus taurus***  
+> Lican E. Martínez, Anna L. M. Macagno, Armin P. Moczek, and Eduardo E. Zattara  
 > *Molecular Ecology* (revised manuscript)
 
 ---
@@ -136,4 +138,4 @@ This work was supported by National Science Foundation (NSF) grants **IOS 125668
 
 ## Citation
 
-If you use code or data from this repository, please cite the accompanying *Molecular Ecology* paper and the Zenodo software archive (DOI to be added upon release).
+If you use code or data from this repository, please cite the accompanying *Molecular Ecology* paper and the Zenodo software archive: https://doi.org/10.5281/zenodo.24729874.
