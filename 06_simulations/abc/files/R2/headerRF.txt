@@ -1,0 +1,119 @@
+R2.snp
+16 parameters and 118 summary statistics
+
+6 scenarios: 9 9 10 9 10 11
+scenario 1 [0.1667] (10)
+N1 N2 N3 N4
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+tb varNe 4 Nb
+ti merge 3 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+scenario 2 [0.1667] (10)
+N1 N2 N3 N4
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+tb varNe 4 Nb
+ti merge 1 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+scenario 3 [0.1667] (12)
+N1 N2 N3 N4 Ng
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+tb varNe 4 Nb
+ti merge 5 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+tg merge 1 5
+scenario 4 [0.1667] (11)
+N1 N2 N3 N4
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+tb varNe 4 Nb
+ti split 4 3 1 ra
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+scenario 5 [0.1667] (13)
+N1 N2 N3 N4 Ng
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+tb varNe 4 Nb
+ti split 4 3 5 ra
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+tg merge 1 5
+scenario 6 [0.1667] (16)
+N1 N2 N3 N4 Ng Np
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+tb varNe 4 Nb
+ti split 4 3 6 ra
+ti2 split 6 1 5 rb
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+tg merge 1 5
+
+historical parameters priors (16,6)
+N1 N LU[100.0,100000.0,0.0,0.0]
+N2 N LU[100.0,100000.0,0.0,0.0]
+N3 N LU[100.0,100000.0,0.0,0.0]
+N4 N LU[100.0,100000.0,0.0,0.0]
+tb T UN[1.0,50.0,0.0,0.0]
+Nb N LU[2.0,2000.0,0.0,0.0]
+ti T UN[45.0,150.0,0.0,0.0]
+tm1 T LU[517.0,2449.0,0.0,0.0]
+rs A UN[0.2650,0.9710,0.0,0.0]
+tm2 T LU[1252.0,29375.0,0.0,0.0]
+Ng N LU[100.0,100000.0,0.0,0.0]
+tg T LU[1000.0,400000.0,0.0,0.0]
+ra A UN[0.0500,0.9500,0.0,0.0]
+Np N LU[100.0,100000.0,0.0,0.0]
+ti2 T UN[45.0,150.0,0.0,0.0]
+rb A UN[0.0500,0.9500,0.0,0.0]
+ti>tb
+tm1>ti
+tm2>tm1
+tg>tm2
+ti2>ti
+tg>ti2
+DRAW UNTIL
+
+loci description (1)
+8534 <A> G1 from 1
+
+group summary statistics (118)
+group G1 (118)
+ML1p 1 2 3 4
+ML2p 1.2 1.3 1.4 2.3 2.4 3.4
+HWm 1 2 3 4
+HWv 1 2 3 4
+HBm 1.2 1.3 1.4 2.3 2.4 3.4
+HBv 1.2 1.3 1.4 2.3 2.4 3.4
+FST1m 1 2 3 4
+FST1v 1 2 3 4
+FST2m 1.2 1.3 1.4 2.3 2.4 3.4
+FST2v 1.2 1.3 1.4 2.3 2.4 3.4
+NEIm 1.2 1.3 1.4 2.3 2.4 3.4
+NEIv 1.2 1.3 1.4 2.3 2.4 3.4
+AMLm 1.2.3 1.2.4 1.3.4 2.1.3 2.1.4 2.3.4 3.1.2 3.1.4 3.2.4 4.1.2 4.1.3 4.2.3
+AMLv 1.2.3 1.2.4 1.3.4 2.1.3 2.1.4 2.3.4 3.1.2 3.1.4 3.2.4 4.1.2 4.1.3 4.2.3
+FST3m 1.2.3 1.2.4 1.3.4 2.3.4
+FST3v 1.2.3 1.2.4 1.3.4 2.3.4
+F3m 1.2.3 1.2.4 1.3.4 2.1.3 2.1.4 2.3.4 3.1.2 3.1.4 3.2.4 4.1.2 4.1.3 4.2.3
+F3v 1.2.3 1.2.4 1.3.4 2.1.3 2.1.4 2.3.4 3.1.2 3.1.4 3.2.4 4.1.2 4.1.3 4.2.3
+
+scenario N1 N2 N3 N4 tb Nb ti tm1 rs tm2 Ng tg ra Np ti2 rb ML1p_1 ML1p_2 ML1p_3 ML1p_4 ML2p_1.2 ML2p_1.3 ML2p_1.4 ML2p_2.3 ML2p_2.4 ML2p_3.4 HWm_1 HWm_2 HWm_3 HWm_4 HWv_1 HWv_2 HWv_3 HWv_4 HBm_1.2 HBm_1.3 HBm_1.4 HBm_2.3 HBm_2.4 HBm_3.4 HBv_1.2 HBv_1.3 HBv_1.4 HBv_2.3 HBv_2.4 HBv_3.4 FST1m_1 FST1m_2 FST1m_3 FST1m_4 FST1v_1 FST1v_2 FST1v_3 FST1v_4 FST2m_1.2 FST2m_1.3 FST2m_1.4 FST2m_2.3 FST2m_2.4 FST2m_3.4 FST2v_1.2 FST2v_1.3 FST2v_1.4 FST2v_2.3 FST2v_2.4 FST2v_3.4 NEIm_1.2 NEIm_1.3 NEIm_1.4 NEIm_2.3 NEIm_2.4 NEIm_3.4 NEIv_1.2 NEIv_1.3 NEIv_1.4 NEIv_2.3 NEIv_2.4 NEIv_3.4 AMLm_1.2.3 AMLm_1.2.4 AMLm_1.3.4 AMLm_2.1.3 AMLm_2.1.4 AMLm_2.3.4 AMLm_3.1.2 AMLm_3.1.4 AMLm_3.2.4 AMLm_4.1.2 AMLm_4.1.3 AMLm_4.2.3 AMLv_1.2.3 AMLv_1.2.4 AMLv_1.3.4 AMLv_2.1.3 AMLv_2.1.4 AMLv_2.3.4 AMLv_3.1.2 AMLv_3.1.4 AMLv_3.2.4 AMLv_4.1.2 AMLv_4.1.3 AMLv_4.2.3 FST3m_1.2.3 FST3m_1.2.4 FST3m_1.3.4 FST3m_2.3.4 FST3v_1.2.3 FST3v_1.2.4 FST3v_1.3.4 FST3v_2.3.4 F3m_1.2.3 F3m_1.2.4 F3m_1.3.4 F3m_2.1.3 F3m_2.1.4 F3m_2.3.4 F3m_3.1.2 F3m_3.1.4 F3m_3.2.4 F3m_4.1.2 F3m_4.1.3 F3m_4.2.3 F3v_1.2.3 F3v_1.2.4 F3v_1.3.4 F3v_2.1.3 F3v_2.1.4 F3v_2.3.4 F3v_3.1.2 F3v_3.1.4 F3v_3.2.4 F3v_4.1.2 F3v_4.1.3 F3v_4.2.3

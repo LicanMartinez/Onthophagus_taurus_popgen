@@ -1,0 +1,447 @@
+{
+  "project": "Onthophagus taurus - WP3 (G2.3/G2.4)",
+  "built": "2026-09-30 11:56:50",
+  "mu": 2.8e-09,
+  "gen_time": 1,
+  "maf": 0.01,
+  "priors": {
+    "N1": [
+      "N",
+      100,
+      100000,
+      "LU"
+    ],
+    "N2": [
+      "N",
+      100,
+      100000,
+      "LU"
+    ],
+    "N3": [
+      "N",
+      100,
+      100000,
+      "LU"
+    ],
+    "N4": [
+      "N",
+      100,
+      100000,
+      "LU"
+    ],
+    "N5": [
+      "N",
+      100,
+      100000,
+      "LU"
+    ],
+    "Ng": [
+      "N",
+      100,
+      100000,
+      "LU"
+    ],
+    "Np": [
+      "N",
+      100,
+      100000,
+      "LU"
+    ],
+    "Nd2": [
+      "N",
+      50,
+      10000,
+      "LU"
+    ],
+    "Nd3": [
+      "N",
+      50,
+      10000,
+      "LU"
+    ],
+    "Nd4": [
+      "N",
+      50,
+      10000,
+      "LU"
+    ],
+    "Na1": [
+      "N",
+      100,
+      100000,
+      "LU"
+    ],
+    "Na2": [
+      "N",
+      100,
+      100000,
+      "LU"
+    ],
+    "Na3": [
+      "N",
+      100,
+      100000,
+      "LU"
+    ],
+    "Nanc": [
+      "N",
+      100,
+      200000,
+      "LU"
+    ],
+    "Nb": [
+      "N",
+      2,
+      2000,
+      "LU"
+    ],
+    "NbA": [
+      "N",
+      2,
+      2000,
+      "LU"
+    ],
+    "NbU": [
+      "N",
+      2,
+      2000,
+      "LU"
+    ],
+    "Nb2": [
+      "N",
+      2,
+      2000,
+      "LU"
+    ],
+    "Nb3": [
+      "N",
+      2,
+      2000,
+      "LU"
+    ],
+    "Nb4": [
+      "N",
+      2,
+      2000,
+      "LU"
+    ],
+    "tm1": [
+      "T",
+      500,
+      250000,
+      "LU"
+    ],
+    "tm2": [
+      "T",
+      500,
+      250000,
+      "LU"
+    ],
+    "tv1": [
+      "T",
+      500,
+      50000,
+      "LU"
+    ],
+    "tanc": [
+      "T",
+      1000,
+      400000,
+      "LU"
+    ],
+    "tg": [
+      "T",
+      1000,
+      400000,
+      "LU"
+    ],
+    "ti": [
+      "T",
+      45,
+      150,
+      "UN"
+    ],
+    "tiA": [
+      "T",
+      45,
+      150,
+      "UN"
+    ],
+    "tiU": [
+      "T",
+      40,
+      145,
+      "UN"
+    ],
+    "ti2": [
+      "T",
+      45,
+      150,
+      "UN"
+    ],
+    "tiO": [
+      "T",
+      45,
+      150,
+      "UN"
+    ],
+    "tt": [
+      "T",
+      5,
+      45,
+      "UN"
+    ],
+    "tm": [
+      "T",
+      500,
+      250000,
+      "LU"
+    ],
+    "tiU2": [
+      "T",
+      40,
+      145,
+      "UN"
+    ],
+    "tiM": [
+      "T",
+      40,
+      145,
+      "UN"
+    ],
+    "ta": [
+      "T",
+      2,
+      140,
+      "UN"
+    ],
+    "tb": [
+      "T",
+      1,
+      50,
+      "UN"
+    ],
+    "tbA": [
+      "T",
+      1,
+      50,
+      "UN"
+    ],
+    "tbU": [
+      "T",
+      1,
+      50,
+      "UN"
+    ],
+    "tb2": [
+      "T",
+      1,
+      50,
+      "UN"
+    ],
+    "tb3": [
+      "T",
+      1,
+      50,
+      "UN"
+    ],
+    "tb4": [
+      "T",
+      1,
+      50,
+      "UN"
+    ],
+    "tiW": [
+      "T",
+      45,
+      150,
+      "UN"
+    ],
+    "tiE": [
+      "T",
+      45,
+      150,
+      "UN"
+    ],
+    "tiC": [
+      "T",
+      45,
+      150,
+      "UN"
+    ],
+    "tWE": [
+      "T",
+      2,
+      140,
+      "UN"
+    ],
+    "tWC": [
+      "T",
+      2,
+      140,
+      "UN"
+    ],
+    "tEW": [
+      "T",
+      2,
+      140,
+      "UN"
+    ],
+    "tEC": [
+      "T",
+      2,
+      140,
+      "UN"
+    ],
+    "tCW": [
+      "T",
+      2,
+      140,
+      "UN"
+    ],
+    "tCE": [
+      "T",
+      2,
+      140,
+      "UN"
+    ],
+    "ts1": [
+      "T",
+      2,
+      140,
+      "UN"
+    ],
+    "ts2": [
+      "T",
+      2,
+      140,
+      "UN"
+    ],
+    "rs": [
+      "A",
+      0.01,
+      0.99,
+      "UN"
+    ],
+    "ra": [
+      "A",
+      0.05,
+      0.95,
+      "UN"
+    ],
+    "ru": [
+      "A",
+      0.05,
+      0.95,
+      "UN"
+    ],
+    "rb": [
+      "A",
+      0.05,
+      0.95,
+      "UN"
+    ]
+  },
+  "stages": {
+    "R1": {
+      "snp_basename": "R1.snp",
+      "level": "country",
+      "label": "native-range topology",
+      "populations": ["Spain", "France", "Italy"],
+      "n_sampled": 3,
+      "sample_sizes": [10, 11, 30],
+      "sample_sizes_genes": [20, 22, 60],
+      "n_loci": 7081
+    },
+    "R2": {
+      "snp_basename": "R2.snp",
+      "level": "country",
+      "label": "source of the Australian invasion",
+      "populations": ["Spain", "France", "Italy", "Australia"],
+      "n_sampled": 4,
+      "sample_sizes": [10, 11, 30, 38],
+      "sample_sizes_genes": [20, 22, 60, 76],
+      "n_loci": 8534
+    },
+    "R3": {
+      "snp_basename": "R3.snp",
+      "level": "country",
+      "label": "source of the North American invasion",
+      "populations": ["Spain", "France", "Italy", "Australia", "USA"],
+      "n_sampled": 5,
+      "sample_sizes": [10, 11, 30, 38, 103],
+      "sample_sizes_genes": [20, 22, 60, 76, 206],
+      "n_loci": 9735
+    },
+    "R4w": {
+      "snp_basename": "R4w.snp",
+      "level": "metapop",
+      "label": "source of Australia_West",
+      "populations": ["Italy", "Spain", "Australia_West", "Australia_East", "Australia_Canberra"],
+      "n_sampled": 5,
+      "sample_sizes": [30, 10, 10, 18, 10],
+      "sample_sizes_genes": [60, 20, 20, 36, 20],
+      "n_loci": 8396
+    },
+    "R4e": {
+      "snp_basename": "R4e.snp",
+      "level": "metapop",
+      "label": "source of Australia_East",
+      "populations": ["Italy", "Spain", "Australia_West", "Australia_East", "Australia_Canberra"],
+      "n_sampled": 5,
+      "sample_sizes": [30, 10, 10, 18, 10],
+      "sample_sizes_genes": [60, 20, 20, 36, 20],
+      "n_loci": 8396
+    },
+    "R4c": {
+      "snp_basename": "R4c.snp",
+      "level": "metapop",
+      "label": "source of Australia_Canberra",
+      "populations": ["Italy", "Spain", "Australia_West", "Australia_East", "Australia_Canberra"],
+      "n_sampled": 5,
+      "sample_sizes": [30, 10, 10, 18, 10],
+      "sample_sizes_genes": [60, 20, 20, 36, 20],
+      "n_loci": 8396
+    },
+    "R4j": {
+      "snp_basename": "R4j.snp",
+      "level": "metapop",
+      "label": "joint topology of the three Australian demes",
+      "populations": ["Italy", "Australia_West", "Australia_East", "Australia_Canberra"],
+      "n_sampled": 4,
+      "sample_sizes": [30, 10, 18, 10],
+      "sample_sizes_genes": [60, 20, 36, 20],
+      "n_loci": 7083
+    },
+    "R4.1": {
+      "snp_basename": "R4.1.snp",
+      "level": "metapop",
+      "label": "joint Australian topology (canonical)",
+      "populations": ["Italy", "Spain", "Australia_West", "Australia_East", "Australia_Canberra"],
+      "n_sampled": 5,
+      "sample_sizes": [30, 10, 10, 18, 10],
+      "sample_sizes_genes": [60, 20, 20, 36, 20],
+      "n_loci": 8396
+    },
+    "R4b": {
+      "snp_basename": "R4b.snp",
+      "level": "metapop",
+      "label": "introductions within North America",
+      "populations": ["Italy", "USA_Florida", "USA_east", "USA_midWest"],
+      "n_sampled": 4,
+      "sample_sizes": [30, 10, 43, 50],
+      "sample_sizes_genes": [60, 20, 86, 100],
+      "n_loci": 6559
+    },
+    "R5": {
+      "snp_basename": "R5.snp",
+      "level": "metapop",
+      "label": "internal structure of the North American invasion",
+      "populations": ["Australia", "USA_Florida", "USA_east", "USA_midWest"],
+      "n_sampled": 4,
+      "sample_sizes": [38, 10, 43, 50],
+      "sample_sizes_genes": [76, 20, 86, 100],
+      "n_loci": 6610
+    }
+  }
+}

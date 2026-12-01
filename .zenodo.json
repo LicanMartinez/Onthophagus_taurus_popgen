@@ -1,0 +1,42 @@
+{
+  "title": "Migration History and Genomic Signals of Adaptation in Two Serial Invasions of the Bull-Headed Dung Beetle, Onthophagus taurus — Analysis Code",
+  "upload_type": "software",
+  "access_right": "open",
+  "description": "Analysis scripts, population maps, figure/table renderers, and summary outputs for the population genomics study of Onthophagus taurus invasions in Australia and eastern North America. Raw ddRAD-seq reads are deposited in NCBI SRA under BioProject PRJNA1337670.",
+  "creators": [
+    {
+      "name": "Martínez, Lican E.",
+      "affiliation": "Instituto de Investigaciones en Biodiversidad y Medioambiente (INIBIOMA), CONICET–Universidad Nacional del Comahue, Bariloche, Argentina"
+    },
+    {
+      "name": "Macagno, Anna L. M.",
+      "affiliation": "Biostatistics Consulting Center, School of Public Health & Department of Biology, Indiana University, Bloomington, IN, USA"
+    },
+    {
+      "name": "Moczek, Armin P.",
+      "affiliation": "Department of Biology, Indiana University, Bloomington, IN, USA"
+    },
+    {
+      "name": "Zattara, Eduardo E.",
+      "affiliation": "Instituto de Investigaciones en Biodiversidad y Medioambiente (INIBIOMA), CONICET–Universidad Nacional del Comahue, Bariloche, Argentina; Department of Biology, Indiana University, Bloomington, IN, USA"
+    }
+  ],
+  "keywords": [
+    "Onthophagus taurus",
+    "population genomics",
+    "biological invasions",
+    "bridgehead effect",
+    "ddRAD-seq",
+    "approximate Bayesian computation",
+    "BayPass",
+    "GONE",
+    "fastsimcoal2"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1337670",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+Analysis	Filters	Loci	SNPs
+Haplotype co-ancestry, RADpainter / fineRADstructure (Figure 1)	all 192 beetles; R ≥ 0.95; MAF ≥ 0.05; all SNPs of each locus (haplotypes)	15,773	43,527
+Chromosome 5 inversion (Figures S4–S6)	as above	15,773; 767 on chromosome 5	43,527; 2,080 on chromosome 5
+Global PCA (Figure 2A) and ADMIXTURE (Figure 1, Figure S1)	all 192 beetles; R ≥ 0.95; MAF ≥ 0.05; one SNP per locus; LD-pruned at r² ≤ 0.2	12,412	12,412
+Diversity and differentiation (Tables 1–2)	all 192 beetles; R ≥ 0.95; MAF ≥ 0.01; autosomes	21,718	92,313
+Within-range PCA (Figure 3)	samples of one range; R ≥ 0.90 within the range; MAC ≥ 2; one SNP per locus	Australia 26,794; North America 28,469	Australia 26,794; North America 28,469
+Within-range ADMIXTURE (Figure S3)	as above; LD-pruned at r² ≤ 0.2	Australia 12,990; North America 16,049	Australia 12,990; North America 16,049
+ABC-RF (Figure 2B, Figure S2, Figure S7, Table S4)	samples of the round; R = 1.0; MAF ≥ 0.01 within the round	R1 4,440; R2 5,117; R3 5,698	R1 7,081; R2 8,534; R3 9,735
+Recent Ne, GONE (Figure 4, Figure S8)	all 192 beetles; R ≥ 0.95; MAC ≥ 1; autosomes; outside gene models; polymorphic within the range	–	Australia 26,424; North America 20,729
+Selection scans, BayPass and local score (Figure 5, Figure S9, Figure S10, Tables 3, S5 and S6)	all 192 beetles; R ≥ 0.95; MAC ≥ 2 over the 192 beetles; low-complexity sequence masked; X chromosome (4,527 SNPs) as its own compartment, males haploid	24,257	121,281

@@ -1,0 +1,23 @@
+{
+  "built": "2026-08-30 23:32:29",
+  "arenas": {
+    "A0": ["Italy", "Australia", "USA"],
+    "A1": ["Spain", "France", "Italy", "Australia", "USA"],
+    "A2": ["Italy", "Australia_West", "Australia_East", "Australia_Canberra"],
+    "A3": ["Italy", "USA_Florida", "USA_east", "USA_midWest"]
+  },
+  "n_by_group": {
+    "Spain": 10,
+    "France": 11,
+    "Italy": 30,
+    "Australia": 38,
+    "USA": 103,
+    "Australia_West": 10,
+    "Australia_East": 18,
+    "Australia_Canberra": 10,
+    "USA_Florida": 10,
+    "USA_east": 43,
+    "USA_midWest": 50
+  },
+  "reused_from_module_16": ["Italy", "Australia", "USA"]
+}

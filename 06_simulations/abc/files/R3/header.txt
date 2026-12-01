@@ -1,0 +1,154 @@
+R3.snp
+20 parameters and 1 summary statistics
+
+8 scenarios: 12 12 13 12 12 13 13 14
+scenario 1 [0.125] (14)
+N1 N2 N3 N4 N5
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+0 sample 5
+tbU varNe 5 NbU
+tbA varNe 4 NbA
+tiU merge 3 5
+tiA merge 3 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+scenario 2 [0.125] (14)
+N1 N2 N3 N4 N5
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+0 sample 5
+tbU varNe 5 NbU
+tbA varNe 4 NbA
+tiU merge 1 5
+tiA merge 3 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+scenario 3 [0.125] (16)
+N1 N2 N3 N4 N5 Ng
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+0 sample 5
+tbU varNe 5 NbU
+tbA varNe 4 NbA
+tiU merge 6 5
+tiA merge 3 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+tg merge 1 6
+scenario 4 [0.125] (14)
+N1 N2 N3 N4 N5
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+0 sample 5
+tbU varNe 5 NbU
+tbA varNe 4 NbA
+tiU merge 4 5
+tiA merge 3 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+scenario 5 [0.125] (15)
+N1 N2 N3 N4 N5
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+0 sample 5
+tbU varNe 5 NbU
+tbA varNe 4 NbA
+tiU split 5 3 1 ru
+tiA merge 3 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+scenario 6 [0.125] (17)
+N1 N2 N3 N4 N5 Ng
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+0 sample 5
+tbU varNe 5 NbU
+tbA varNe 4 NbA
+tiU split 5 3 6 ru
+tiA merge 3 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+tg merge 1 6
+scenario 7 [0.125] (17)
+N1 N2 N3 N4 N5 Ng
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+0 sample 5
+tbU varNe 5 NbU
+tbA varNe 4 NbA
+tiU split 5 1 6 ru
+tiA merge 3 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+tg merge 1 6
+scenario 8 [0.125] (20)
+N1 N2 N3 N4 N5 Ng Np
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+0 sample 5
+tbU varNe 5 NbU
+tbA varNe 4 NbA
+tiU split 5 3 7 ru
+tiU2 split 7 1 6 rb
+tiA merge 3 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+tg merge 1 6
+
+historical parameters priors (20,9)
+N1 N LU[5128.8,61822.7,0.0,0.0]
+N2 N LU[4834.0,86497.7,0.0,0.0]
+N3 N LU[23967.5,97630.8,0.0,0.0]
+N4 N LU[100.0,100000.0,0.0,0.0]
+N5 N LU[100.0,100000.0,0.0,0.0]
+tbU T UN[1.0,50.0,0.0,0.0]
+NbU N LU[2.0,2000.0,0.0,0.0]
+tbA T UN[1.0,50.0,0.0,0.0]
+NbA N LU[114.0,1731.0,0.0,0.0]
+tiU T UN[40.0,145.0,0.0,0.0]
+tiA T UN[45.0,150.0,0.0,0.0]
+tm1 T LU[517.0,2449.0,0.0,0.0]
+rs A UN[0.4939,0.9584,0.0,0.0]
+tm2 T LU[1252.0,29375.0,0.0,0.0]
+Ng N LU[100.0,100000.0,0.0,0.0]
+tg T LU[1000.0,400000.0,0.0,0.0]
+ru A UN[0.0500,0.9500,0.0,0.0]
+Np N LU[100.0,100000.0,0.0,0.0]
+tiU2 T UN[40.0,145.0,0.0,0.0]
+rb A UN[0.0500,0.9500,0.0,0.0]
+tiU>tbU
+tiA>tbA
+tiA>tiU
+tm1>tiA
+tm2>tm1
+tg>tm2
+tg>tiU
+tiU2>tiU
+tg>tiU2
+DRAW UNTIL
+
+loci description (1)
+9735 <A> G1 from 1
+
+group summary statistics (1)
+group G1 (1)
+HWm 1
+
+scenario N1 N2 N3 N4 N5 tbU NbU tbA NbA tiU tiA tm1 rs tm2 Ng tg ru Np tiU2 rb HWm_1

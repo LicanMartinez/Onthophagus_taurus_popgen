@@ -1,0 +1,13 @@
+{
+  "stage": "R2",
+  "winners_used": {
+    "R1": 4
+  },
+  "only_scenario": null,
+  "prior_overrides": [],
+  "n_scenarios": 6,
+  "n_params": 16,
+  "n_sumstats": 118,
+  "n_loci": 8534,
+  "snp": "R2.snp"
+}

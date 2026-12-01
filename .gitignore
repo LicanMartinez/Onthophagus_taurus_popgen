@@ -1,0 +1,75 @@
+# =============================================================================
+# .gitignore — Onthophagus_taurus_popgen (public codebase)
+# =============================================================================
+
+# Heavy / regenerable genomic data
+*.vcf
+*.vcf.gz
+*.bam
+*.bai
+*.sam
+*.cram
+*.fasta
+*.fa
+*.fna
+*.fastq
+*.fq
+*.gz
+*.bz2
+*.gff
+*.gff3
+*.gtf
+*.calls
+*.radpainter
+*.ped
+*.bed
+*.bim
+*.snp
+*.bin
+
+# R session / serialized objects
+.RData
+.RDataTmp
+*.RData
+*.RDataTmp
+*.rds
+.Rhistory
+.Rproj.user/
+Rplots.pdf
+
+# Large intermediate directories
+00_shared_preProcessingAndAnalysis/00_preCalling/gstacks/
+00_shared_preProcessingAndAnalysis/00_preCalling/stacks/files/
+00_shared_preProcessingAndAnalysis/02_populations/populations_*/
+00_shared_preProcessingAndAnalysis/03_furtherProcessing/allele_counts*/
+00_shared_preProcessingAndAnalysis/03_furtherProcessing/snpR_objects/
+00_shared_preProcessingAndAnalysis/03_furtherProcessing/gene_models/
+
+# External software / large outputs
+02_structure/admixture/files/*_R95_*/
+02_structure/radpainter/files/*_R95_*/
+05_selection/scans/baypass/**/files/geno_*.txt
+05_selection/scans/baypass/**/files/snps.tsv
+05_selection/scans/baypass/**/files/out/
+05_selection/scans/baypass/**/files/pods/
+06_simulations/**/pcaloc1_ACP*.txt
+06_simulations/**/modelchoice_out.lda
+06_simulations/**/refstats_S*.txt
+06_simulations/**/reftable.bin
+06_simulations/**/RNG_state_*.bin
+06_simulations/**/first_records_of_the_reference_table_*
+
+# Large vector / interactive / archive outputs
+*.svg
+*.zip
+*.log
+
+# Python / OS / Office temp files
+__pycache__/
+*.pyc
+~$*
+.~lock.*
+*.tmp
+desktop.ini
+Desktop.ini
+.DS_Store

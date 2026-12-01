@@ -1,0 +1,1096 @@
+lineage	peak	set	d13	chr	start	end	gene	dist_peak_kb	OT2_description	ecdy_description	uniref	te_like	lit_family
+Australia	CA01	stack only	A01 (C2 only)	chr1	25940778	25944977	jg6454.t1	85	uncharacterized protein LOC111422344	Uncharacterized protein	UniRef90_H9IUQ1	FALSE	
+Australia	CA01	stack only	A01 (C2 only)	chr1	25973195	25974135	jg6455.t1	55	uncharacterized protein LOC111421818	Uncharacterized protein	UniRef90_A0A1Y1MM80	FALSE	
+Australia	CA01	stack only	A01 (C2 only)	chr1	25985983	25986270	jg6456.t1	43	NA	NA	NA	FALSE	
+Australia	CA01	stack only	A01 (C2 only)	chr1	25997676	25998512	jg6457.t1	31	uncharacterized protein LOC111425884	SFRICE_011313	UniRef90_A0A2H1VRL1	FALSE	
+Australia	CA01	stack only	A01 (C2 only)	chr1	26003213	26006587	jg6458.t1	23	protein ALP1-like	Putative nuclease harbi1 (Fragment)	UniRef90_A0A6M2DTU6	FALSE	
+Australia	CA01	stack only	A01 (C2 only)	chr1	26025399	26033161	jg6459.t1	0	zinc finger BED domain-containing protein 4-like	BED-type domain-containing protein	UniRef90_A0A1E1WN08	FALSE	
+Australia	CA02	stack only	A07b (C2 only)	chr3	18808888	19015303	jg8563.t1	39	NA	NA	NA	FALSE	
+Australia	CA02	stack only	A07b (C2 only)	chr3	19054894	19055163	jg8564.t1	1	NA	NA	NA	FALSE	
+Australia	CA02	stack only	A07b (C2 only)	chr3	19073541	19074658	jg8565.t1	19	NA	NA	NA	FALSE	
+Australia	CA02	stack only	A07b (C2 only)	chr3	19088677	19088913	jg8566.t1	34	NA	NA	NA	FALSE	
+Australia	CA03	stack only		Schr6	8216512	8315319	jg3653.t1	90	tensin-like isoform X4	C2 tensin-type domain-containing protein (Fragment)	UniRef90_A0A0T6AVK0	FALSE	
+Australia	CA03	stack only		Schr6	8289165	8315319	jg3653.t3	90	tensin-like isoform X4	C2 tensin-type domain-containing protein (Fragment)	UniRef90_A0A0T6AVK0	FALSE	
+Australia	CA03	stack only		Schr6	8316924	8318603	jg3655.t1	87	uncharacterized protein LOC111424805	Uncharacterized protein	UniRef90_A0A7J7AX20	FALSE	
+Australia	CA03	stack only		Schr6	8319308	8320864	jg3656.t1	85	NA	NA	NA	FALSE	
+Australia	CA03	stack only		Schr6	8321789	8323345	jg3657.t1	82	NA	NA	NA	FALSE	
+Australia	CA03	stack only		Schr6	8325247	8326664	jg3658.t1	79	neuropeptide CCHamide-2 receptor-like	G_PROTEIN_RECEP_F1_2 domain-containing protein	UniRef90_A0A5N4A6M5	FALSE	
+Australia	CA03	stack only		Schr6	8337698	8343175	jg3659.t1	62	multidrug resistance-associated protein 4-like	Multidrug resistance-associated protein (Fragment)	UniRef90_A0A482VTR1	FALSE	
+Australia	CA03	stack only		Schr6	8344687	8349393	jg3660.t1	56	NA	NA	NA	FALSE	
+Australia	CA03	stack only		Schr6	8353130	8360925	jg3661.t1	45	NA	NA	NA	FALSE	
+Australia	CA03	stack only		Schr6	8362370	8370891	jg3662.t1	35	NA	NA	NA	FALSE	
+Australia	CA03	stack only		Schr6	8375009	8381941	jg3663.t1	24	NA	NA	NA	FALSE	
+Australia	CA03	stack only		Schr6	8385522	8390484	jg3664.t1	15	NA	NA	NA	FALSE	
+Australia	CA03	stack only		Schr6	8393542	8396399	jg3665.t1	9	tripartite motif-containing protein 45-like	Uncharacterized protein	UniRef90_A0A139WGX8	FALSE	
+Australia	CA03	stack only		Schr6	8396484	8406854	jg3666.t1	0	NA	NA	NA	FALSE	
+Australia	CA03	stack only		Schr6	8429065	8433071	jg3667.t1	23	MFS-type transporter SLC18B1-like	Membrane transporter	UniRef90_A0A0T6BG49	FALSE	
+Australia	CA03	stack only		Schr6	8434468	8439280	jg3668.t1	29	NA	NA	NA	FALSE	
+Australia	CA03	stack only		Schr6	8441802	8443075	jg3669.t1	36	NA	NA	NA	FALSE	
+Australia	CA03	stack only		Schr6	8445149	8448578	jg3670.t1	39	uncharacterized protein LOC111427784	Circadian clock-controlled protein-like Protein	UniRef90_D6WLR2	FALSE	
+Australia	CA03	stack only		Schr6	8449030	8452514	jg3671.t1	43	uncharacterized protein LOC111427957	Protein takeout-like Protein	UniRef90_D6WLR1	FALSE	
+Australia	CA03	stack only		Schr6	8453218	8454253	jg3672.t1	47	uncharacterized protein LOC111427958	Hemolymph juvenile hormone-binding protein	UniRef90_A0A0T6B9L6	FALSE	
+Australia	CA03	stack only		Schr6	8456464	8457544	jg3673.t1	51	uncharacterized protein LOC111427832	Uncharacterized protein	UniRef90_A0A1Y1MWF7	FALSE	
+Australia	CA03	stack only		Schr6	8458276	8459272	jg3674.t1	52	protein takeout-like isoform X2	Uncharacterized protein	UniRef90_A0A7J6ZS73	FALSE	
+Australia	CA03	stack only		Schr6	8460884	8461924	jg3675.t1	55	serine protease Hayan-like	Tryptase	UniRef90_S4PBS4	FALSE	
+Australia	CA03	stack only		Schr6	8463941	8464973	jg3676.t1	58	serine protease persephone-like	Putative serine protease	UniRef90_A0A2M4BQW4	FALSE	
+Australia	CA03	stack only		Schr6	8466136	8470273	jg3677.t1	60	uncharacterized protein LOC111427833	Serine protease snake	UniRef90_A0A194PXG1	FALSE	
+Australia	CA03	stack only		Schr6	8474382	8482716	jg3678.t1	68	serine protease inhibitor 3/4-like isoform X5	SERPIN domain-containing protein	UniRef90_A0A653BE19	FALSE	
+Australia	CA03	stack only		Schr6	8497585	8502617	jg3679.t1	92	NA	NA	NA	FALSE	
+Australia	CA03	stack only		Schr6	8503216	8504244	jg3680.t1	97	NA	NA	NA	FALSE	
+Australia	CA03	stack only		Schr6	8504442	8505821	jg3681.t1	99	GPALPP motifs-containing protein 1	Uncharacterized protein	UniRef90_A0A653BV39	FALSE	
+Australia	CA03	stack only		Schr6	8505902	8506155	jg3682.t1	100	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3173656	3176935	jg15114.t1	100	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3178678	3193429	jg15115.t1	84	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3196108	3203683	jg15116.t1	73	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3204458	3211903	jg15117.t1	65	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3213800	3220501	jg15118.t1	56	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3230046	3252843	jg15119.t1	24	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3257873	3262953	jg15120.t1	14	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3263481	3273058	jg15121.t1	4	protein timeless homolog	TIMELESS_C domain-containing protein (Fragment)	UniRef90_A0A0T6B8W9	FALSE	clock genes (timeless, period, clock, CK2)
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3275571	3277640	jg15122.t1	0	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3282229	3283983	jg15123.t1	2	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3284007	3288965	jg15124.t1	4	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3302663	3305306	jg15125.t1	23	uncharacterized protein LOC111428217	EGF-like domain containing protein (Fragment)	UniRef90_A0A0T6AZG6	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3312714	3313340	jg15126.t1	33	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3318676	3331303	jg15127.t1	39	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3332771	3333904	jg15128.t1	53	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3338225	3349823	jg15129.t1	58	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3351485	3352742	jg15130.t1	72	dnaJ homolog subfamily A member 1	Chaperone	UniRef90_A0A0T6AZJ5	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3353517	3354715	jg15131.t1	74	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3359927	3362640	jg15132.t1	80	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3366185	3367028	jg15133.t1	86	uncharacterized protein LOC111428520	Uncharacterized protein	UniRef90_D6WAF8	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3367684	3377381	jg15134.t1	88	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3377834	3378543	jg15135.t1	98	NA	NA	NA	FALSE	
+Australia	CA04	suggestive (local score 95 %)	A14 (C2 only)	chr10	3379850	3380621	jg15136.t1	100	NA	NA	NA	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11698350	11755650	jg15748.t1	43	NA	NA	NA	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11777753	11778085	jg15749.t1	21	dynein heavy chain 7, axonemal	Uncharacterized protein	UniRef90_A0A5N4AC13	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11782008	11785373	jg15750.t1	13	membrane-associated protein Hem isoform X1	Uncharacterized protein	UniRef90_A0A0T6BES9	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11789157	11790907	jg15751.t1	8	membrane-associated protein Hem-like	Uncharacterized protein	UniRef90_A0A0T6BES9	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11798934	11799369	jg15752.t1	0	waprin-Phi1-like	WAP four-disulfide core domain-like protein	UniRef90_D6X3Z5	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11799727	11808458	jg15753.t1	0	heat shock protein 67B2-like	Heat shock protein 67B2-like Protein	UniRef90_D6WIZ1	FALSE	heat-shock proteins (Hsp70/90, sHSP, Grp94)
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11808692	11809132	jg15754.t1	0	putative thiosulfate sulfurtransferase, mitochondrial	AGAP007534-PD-like protein	UniRef90_A0A084WNG1	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11822423	11823602	jg15755.t1	0	NA	NA	NA	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11840766	11850384	jg15756.t1	0	NA	NA	NA	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11862349	11862600	jg15757.t1	0	NA	NA	NA	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11879216	11879877	jg15758.t1	0	NA	NA	NA	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11893933	11894459	jg15759.t1	0	NA	NA	NA	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11900300	11902180	jg15760.t1	0	NA	NA	NA	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11907186	11907881	jg15761.t1	0	NA	NA	NA	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11914251	11933294	jg15762.t1	0	NA	NA	NA	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11945321	11981015	jg15763.t1	0	gamma-tubulin complex component 6-like isoform X2	Uncharacterized protein	UniRef90_A0A5N4AQI9	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	11984218	12039057	jg15764.t1	0	uncharacterized protein LOC111416042 isoform X1	Uncharacterized protein	UniRef90_D6W8Z5	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	12051974	12052595	jg15765.t1	59	NA	NA	NA	FALSE	
+Australia	CA05	suggestive (local score 95 %)	A15b (C2 only)	chr10	12066024	12066698	jg15766.t1	73	NA	NA	NA	FALSE	
+Australia	CA06	stack only		chr11	5271909	5272211	jg902.t1	93	NA	NA	NA	FALSE	
+Australia	CA06	stack only		chr11	5282902	5283852	jg903.t1	81	uncharacterized protein LOC111429325	uncharacterized protein LOC114343187	UniRef90_A0A6P7GJH1	FALSE	
+Australia	CA06	stack only		chr11	5289428	5291404	jg904.t1	74	uncharacterized protein LOC111422678	DUF1758 domain-containing protein (Fragment)	UniRef90_V5H2Y3	FALSE	
+Australia	CA06	stack only		chr11	5327981	5431425	jg905.t1	0	NA	NA	NA	FALSE	
+Australia	CA07	suggestive (local score 95 %)	A20 (C2 only)	chr11	14665691	14666025	jg1525.t1	89	NA	NA	NA	FALSE	
+Australia	CA07	suggestive (local score 95 %)	A20 (C2 only)	chr11	14677467	14677827	jg1526.t1	77	NA	NA	NA	FALSE	
+Australia	CA07	suggestive (local score 95 %)	A20 (C2 only)	chr11	14685296	14685572	jg1527.t1	69	NA	NA	NA	FALSE	
+Australia	CA07	suggestive (local score 95 %)	A20 (C2 only)	chr11	14702845	14703406	jg1528.t1	51	NA	NA	NA	FALSE	
+Australia	CA07	suggestive (local score 95 %)	A20 (C2 only)	chr11	14721902	14722159	jg1529.t1	33	NA	NA	NA	FALSE	
+Australia	CA07	suggestive (local score 95 %)	A20 (C2 only)	chr11	14722379	14759174	jg1530.t1	0	NA	NA	NA	FALSE	
+Australia	CA07	suggestive (local score 95 %)	A20 (C2 only)	chr11	14768495	14771851	jg1531.t1	0	NA	NA	NA	FALSE	
+Australia	CA07	suggestive (local score 95 %)	A20 (C2 only)	chr11	14797672	14798547	jg1532.t1	0	trypsin-3-like	Serine protease	UniRef90_A0A482W574	FALSE	digestive serine proteases (trypsin, chymotrypsin)
+Australia	CA07	suggestive (local score 95 %)	A20 (C2 only)	chr11	14809893	14810765	jg1533.t1	13	trypsin-7-like	Putative trypsin-like serine protease	UniRef90_A0A5C0C9M4	FALSE	digestive serine proteases (trypsin, chymotrypsin)
+Australia	CA07	suggestive (local score 95 %)	A20 (C2 only)	chr11	14817641	14818645	jg1534.t1	20	NA	NA	NA	FALSE	
+Australia	CA07	suggestive (local score 95 %)	A20 (C2 only)	chr11	14834025	14834279	jg1535.t1	37	NA	NA	NA	FALSE	
+Australia	CA07	suggestive (local score 95 %)	A20 (C2 only)	chr11	14869352	14869690	jg1536.t1	72	NA	NA	NA	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8457575	8478953	jg5684.t1	85	glutamate receptor ionotropic, NMDA 2B isoform X5	Uncharacterized protein	UniRef90_A0A834IMP1	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8508732	8509115	jg5685.t1	55	NA	NA	NA	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8515873	8516133	jg5686.t1	48	NA	NA	NA	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8524417	8524899	jg5687.t1	39	NA	NA	NA	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8526103	8530273	jg5688.t1	33	glutamate receptor ionotropic, NMDA 2B isoform X2	Uncharacterized protein	UniRef90_U4UQH9	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8529797	8530273	jg5688.t2	33	glutamate receptor ionotropic, NMDA 2B isoform X2	Uncharacterized protein	UniRef90_U4UQH9	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8541629	8543246	jg5689.t1	21	NA	NA	NA	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8548798	8549579	jg5690.t1	14	NA	NA	NA	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8555827	8556237	jg5692.t1	8	NA	TTF-type domain-containing protein	UniRef90_A0A2A4JN11	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8554326	8605235	jg5691.t1	0	GTP-binding protein Rhes isoform X2	Ras-like protein 3	UniRef90_D6WGV4	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8615563	8615919	jg5693.t1	52	histone-lysine N-methyltransferase SETMAR-like	DDE_3 domain-containing protein	UniRef90_A0A4Y2Q093	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8626344	8636657	jg5694.t1	62	kinesin-like protein KIF12	Kinesin-like protein	UniRef90_A0A7J6ZYH9	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8636679	8640009	jg5695.t1	73	NA	NA	NA	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8642206	8643935	jg5696.t1	78	U4/U6.U5 tri-snRNP-associated protein 2	Uncharacterized protein	UniRef90_A0A7J7AVH7	FALSE	
+North America	CN01	stack only	N01 (C2 only)	chr1	8650722	8651786	jg5697.t1	87	casein kinase II subunit alpha-like	Protein kinase domain-containing protein	UniRef90_A0A7J7A0D6	FALSE	clock genes (timeless, period, clock, CK2)
+North America	CN01	stack only	N01 (C2 only)	chr1	8659801	8661174	jg5698.t1	96	odorant receptor 49b-like	Odorant receptor	UniRef90_A0A411HR50	FALSE	odorant receptors
+North America	CN01	stack only	N01 (C2 only)	chr1	8661402	8662454	jg5699.t1	97	NA	NA	NA	FALSE	
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14673403	14682573	jg17093.t1	86	receptor-type guanylate cyclase Gyc76C-like	Guanylate cyclase	UniRef90_D6X177	FALSE	
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14683456	14689962	jg17094.t1	78	GATOR complex protein WDR24 isoform X2	GATOR complex protein WDR24	UniRef90_A0A7J7ABK7	FALSE	TOR pathway (TORC1 regulators: GATOR2, KICSTOR)
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14693634	14697218	jg17095.t1	71	somatostatin receptor type 2-like isoform X1	G protein-coupled receptor (Fragment)	UniRef90_A0A0T6B1W5	FALSE	
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14709341	14714448	jg17096.t1	54	uncharacterized protein LOC111426974	7tm 1 domain containing protein	UniRef90_A0A482VDT2	FALSE	
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14785671	14786665	jg17097.t1	3	NA	NA	NA	FALSE	
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14788419	14789438	jg17098.t1	6	pancreatic triacylglycerol lipase-like	Venom lipase	UniRef90_A0A2K8JR95	FALSE	lipase
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14804250	14807191	jg17099.t1	22	NA	NA	NA	FALSE	
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14808898	14809268	jg17100.t1	26	NA	NA	NA	FALSE	
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14812134	14818210	jg17101.t1	30	ras-related protein Ral-a	Ras-related protein Ral-a-like Protein	UniRef90_D6X054	FALSE	
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14819654	14823094	jg17102.t1	37	GATOR complex protein MIOS-A isoform X1	zinc_ribbon_16 domain-containing protein	UniRef90_A0A7J7AT03	FALSE	TOR pathway (TORC1 regulators: GATOR2, KICSTOR)
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14825029	14825798	jg17103.t1	42	ras-related protein M-Ras-like	Ras-like protein 2	UniRef90_D6WZJ0	FALSE	
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14830761	14836275	jg17104.t1	48	uncharacterized protein LOC111426975	Uncharacterized protein	UniRef90_A0A0T6BDR9	FALSE	
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14842678	14843495	jg17105.t1	60	snake venom serine protease HS112-like	seminase	UniRef90_A0A6P8WY37	FALSE	
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14865173	14887100	jg17106.t3	83	calcitonin gene-related peptide type 1 receptor isoform X2	Uncharacterized protein	UniRef90_A0A1Y1M8Y7	FALSE	
+North America	CN02	canonical (local score 99 %)	N04 (C2 only)	chr2	14865257	14887100	jg17106.t1	83	calcitonin gene-related peptide type 1 receptor isoform X4	Uncharacterized protein	UniRef90_A0A7J7A0L6	FALSE	
+North America	CN03	stack only	N05a (C2 only)	chr3	5700583	5701152	jg7916.t1	99	nucleoside diphosphate kinase B-like	Nucleoside diphosphate kinase	UniRef90_A0A085NSC3	FALSE	
+North America	CN03	stack only	N05a (C2 only)	chr3	5721167	5727739	jg7917.t1	72	NA	NA	NA	FALSE	
+North America	CN03	stack only	N05a (C2 only)	chr3	5760320	5779823	jg7918.t1	20	SWI5-dependent HO expression protein 3-like isoform X2	Uncharacterized protein	UniRef90_D6WA74	FALSE	
+North America	CN03	stack only	N05a (C2 only)	chr3	5760320	5780130	jg7918.t2	20	SWI5-dependent HO expression protein 3-like isoform X2	Uncharacterized protein	UniRef90_D6WA74	FALSE	
+North America	CN03	stack only	N05a (C2 only)	chr3	5788471	5808133	jg7919.t1	0	cathepsin L1-like	CAL11	UniRef90_A0A286MG48	FALSE	digestive cysteine proteases (cathepsin L)
+North America	CN03	stack only	N05a (C2 only)	chr3	5809528	5810960	jg7920.t1	9	cathepsin L-like	Cathepsin L3	UniRef90_A0A7U3NJE8	FALSE	digestive cysteine proteases (cathepsin L)
+North America	CN03	stack only	N05a (C2 only)	chr3	5822926	5834521	jg7921.t1	23	NA	NA	NA	FALSE	
+North America	CN03	stack only	N05a (C2 only)	chr3	5844433	5846211	jg7922.t1	44	fatty-acid amide hydrolase 2-B-like	fatty-acid amide hydrolase 2 isoform X1	UniRef90_A0A1W4XPZ4	FALSE	
+North America	CN03	stack only	N05a (C2 only)	chr3	5857285	5863957	jg7923.t1	57	uncharacterized protein LOC111416801	WS_DGAT_C domain-containing protein	UniRef90_A0A653BJM1	FALSE	
+North America	CN03	stack only	N05a (C2 only)	chr3	5864506	5866383	jg7924.t1	64	NA	NA	NA	FALSE	
+North America	CN03	stack only	N05a (C2 only)	chr3	5873297	5881331	jg7925.t1	73	NA	NA	NA	FALSE	
+North America	CN03	stack only	N05a (C2 only)	chr3	5881867	5882622	jg7926.t1	82	NA	NA	NA	FALSE	
+North America	CN03	stack only	N05a (C2 only)	chr3	5888056	5889744	jg7927.t1	88	NA	NA	NA	FALSE	
+North America	CN03	stack only	N05a (C2 only)	chr3	5890315	5897235	jg7928.t1	90	NA	NA	NA	FALSE	
+North America	CN04	stack only	N06 (C2 only)	chr3	7486265	7541277	jg8022.t1	44	protein groucho-like isoform X3	Groucho-like protein	UniRef90_A0A139WM63	FALSE	groucho (developmental co-repressor)
+North America	CN04	stack only	N06 (C2 only)	chr3	7554313	7586920	jg8023.t1	0	NA	NA	NA	FALSE	
+North America	CN04	stack only	N06 (C2 only)	chr3	7554313	7587016	jg8023.t2	0	NA	NA	NA	FALSE	
+North America	CN04	stack only	N06 (C2 only)	chr3	7589620	7590117	jg8024.t1	4	histone-lysine N-methyltransferase SETMAR-like	Transposable element Tcb1 transposase	UniRef90_A0A4C1SMI9	TRUE	
+North America	CN04	stack only	N06 (C2 only)	chr3	7610857	7611405	jg8025.t1	26	uncharacterized protein LOC111419342	PHD-type domain-containing protein	UniRef90_A0A6A4J417	FALSE	
+North America	CN04	stack only	N06 (C2 only)	chr3	7626864	7630744	jg8026.t1	42	NA	NA	NA	FALSE	
+North America	CN04	stack only	N06 (C2 only)	chr3	7631025	7631397	jg8027.t1	46	NA	NA	NA	FALSE	
+North America	CN04	stack only	N06 (C2 only)	chr3	7635036	7637491	jg8028.t1	50	uncharacterized protein LOC111419170	Alpha-mannosidase	UniRef90_A0A653BJ80	FALSE	
+North America	CN04	stack only	N06 (C2 only)	chr3	7638420	7638872	jg8029.t1	53	uncharacterized protein LOC111415230 isoform X1	Uncharacterized protein	UniRef90_A0A5N4AWC3	FALSE	
+North America	CN04	stack only	N06 (C2 only)	chr3	7649140	7674945	jg8030.t1	64	NA	NA	NA	FALSE	
+North America	CN04	stack only	N06 (C2 only)	chr3	7677281	7686927	jg8031.t1	92	NA	NA	NA	FALSE	
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24598277	24610647	jg11129.t1	84	juvenile hormone acid O-methyltransferase-like	Uncharacterized protein	UniRef90_A0A139WJN5	FALSE	JH acid O-methyltransferase (JHAMT)
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24617449	24618373	jg11130.t1	76	NA	NA	NA	FALSE	
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24621936	24622891	jg11131.t1	71	juvenile hormone acid O-methyltransferase-like	Methyltransf_11 domain-containing protein	UniRef90_A0A5N4AQV0	FALSE	JH acid O-methyltransferase (JHAMT)
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24628269	24630160	jg11132.t1	64	esterase B1-like	esterase FE4-like isoform X2	UniRef90_A0A7F5RKR5	FALSE	JH esterase / carboxylesterase
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24630455	24638956	jg11133.t1	55	esterase B1-like	Acetylcholinesterase	UniRef90_A0A0K1YWC6	FALSE	JH esterase / carboxylesterase
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24646131	24646442	jg11134.t1	48	NA	NA	NA	FALSE	
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24647239	24649549	jg11135.t1	45	esterase B1-like	esterase FE4-like isoform X2	UniRef90_A0A7F5RKR5	FALSE	JH esterase / carboxylesterase
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24655768	24665903	jg11136.t1	28	transmembrane protein 209 isoform X2	Uncharacterized protein	UniRef90_A0A0T6B9S8	FALSE	
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24666334	24666687	jg11137.t1	28	coiled-coil-helix-coiled-coil-helix domain-containing protein 1	coiled-coil-helix-coiled-coil-helix domain-containing protein 1	UniRef90_A0A6P7GWR8	FALSE	
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24684593	24685885	jg11138.t1	8	uncharacterized protein LOC111422910	THAP domain-containing protein 9 (Fragment)	UniRef90_A0A2S2P405	FALSE	
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24685955	24687046	jg11139.t1	7	THAP domain-containing protein 1-like	THAP domain-containing protein 9	UniRef90_A0A2S2NZV2	FALSE	
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24687535	24693904	jg11140.t1	0	uncharacterized protein LOC111418214	Endonuclease	UniRef90_A0A5N4A6A8	FALSE	
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24696264	24698230	jg11141.t1	0	NA	NA	NA	FALSE	
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24712005	24714022	jg11142.t1	0	NA	NA	NA	FALSE	
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24716421	24721708	jg11143.t1	0	NA	NA	NA	FALSE	
+North America	CN05	canonical (local score 99 %)	N14 (C2 only)	chr7	24751862	24753608	jg11144.t1	31	uncharacterized protein LOC111422056	uncharacterized protein LOC114345213	UniRef90_A0A6P7H083	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26479318	26479923	jg11148.t1	94	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26484602	26485079	jg11149.t1	89	fatty acyl-CoA reductase 1-like	Fatty acyl-CoA reductase	UniRef90_A0A195CPE7	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26485136	26486396	jg11150.t1	88	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26487496	26493367	jg11151.t1	81	uncharacterized protein K02A2.6-like	Uncharacterized protein (Fragment)	UniRef90_A0A1B6GW72	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26510682	26512751	jg11152.t1	61	uncharacterized protein LOC111423076, partial	DUF5641 domain-containing protein	UniRef90_A0A5N4AEA2	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26531415	26532257	jg11153.t1	42	uncharacterized protein K02A2.6-like	Retrovirus-related Pol polyprotein from transposon opus (Fragment)	UniRef90_A0A4Y2EHB4	TRUE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26537742	26538182	jg11154.t1	36	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26538296	26538763	jg11155.t1	35	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26541515	26541976	jg11156.t1	32	uncharacterized protein LOC111426083	Uncharacterized protein	UniRef90_A0A139W942	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26559462	26561682	jg11157.t1	12	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26565186	26565488	jg11158.t1	9	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26570773	26589402	jg11159.t1	0	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26588846	26589402	jg11159.t2	0	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26595375	26608320	jg11160.t1	0	KICSTOR complex protein kaptin-like isoform X2	Uncharacterized protein	UniRef90_A0A7J7A619	FALSE	TOR pathway (TORC1 regulators: GATOR2, KICSTOR)
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26608563	26610799	jg11161.t1	7	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26619365	26637343	jg11162.t1	18	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26635461	26635811	jg11163.t1	34	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26637874	26638481	jg11164.t1	36	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26653481	26656316	jg11165.t1	52	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26657296	26657614	jg11166.t1	56	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26659609	26672882	jg11167.t1	58	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26678960	26679655	jg11168.t1	77	NA	NA	NA	FALSE	
+North America	CN06	suggestive (local score 95 %)	N15 (C2 only)	chr7	26683661	26700210	jg11169.t1	82	52 kDa repressor of the inhibitor of the protein kinase-like	52 kDa repressor of the inhibitor of the protein kinase	UniRef90_F4WE41	FALSE	
+North America	CN07	stack only	N18 (C2 only)	chr11	14768495	14771851	jg1531.t1	99	NA	NA	NA	FALSE	
+North America	CN07	stack only	N18 (C2 only)	chr11	14797672	14798547	jg1532.t1	73	trypsin-3-like	Serine protease	UniRef90_A0A482W574	FALSE	digestive serine proteases (trypsin, chymotrypsin)
+North America	CN07	stack only	N18 (C2 only)	chr11	14809893	14810765	jg1533.t1	61	trypsin-7-like	Putative trypsin-like serine protease	UniRef90_A0A5C0C9M4	FALSE	digestive serine proteases (trypsin, chymotrypsin)
+North America	CN07	stack only	N18 (C2 only)	chr11	14817641	14818645	jg1534.t1	53	NA	NA	NA	FALSE	
+North America	CN07	stack only	N18 (C2 only)	chr11	14834025	14834279	jg1535.t1	37	NA	NA	NA	FALSE	
+North America	CN07	stack only	N18 (C2 only)	chr11	14869352	14869690	jg1536.t1	2	NA	NA	NA	FALSE	
+North America	CN07	stack only	N18 (C2 only)	chr11	14903377	14911129	jg1537.t1	32	NA	NA	NA	FALSE	
+North America	CN07	stack only	N18 (C2 only)	chr11	14920889	14921182	jg1538.t1	49	NA	NA	NA	FALSE	
+North America	CN07	stack only	N18 (C2 only)	chr11	14920889	14939409	jg1538.t2	49	NA	NA	NA	FALSE	
+North America	CN07	stack only	N18 (C2 only)	chr11	14939458	14943699	jg1539.t1	68	NA	NA	NA	FALSE	
+zca_aus	CX1_01	stack only		chr1	32133345	32134155	jg6725.t1	80	cytochrome b-c1 complex subunit Rieske, mitochondrial-like	Cytochrome b-c1 complex subunit Rieske, mitochondrial	UniRef90_A0A7M7KHB5	FALSE	
+zca_aus	CX1_01	stack only		chr1	32134623	32135309	jg6726.t1	78	cytochrome b-c1 complex subunit Rieske, mitochondrial-like	Cytochrome b-c1 complex subunit Rieske, mitochondrial	UniRef90_A0A482VLL7	FALSE	
+zca_aus	CX1_01	stack only		chr1	32253808	32254353	jg6727.t1	40	uncharacterized protein LOC111415886	Complex I-B14.7	UniRef90_A0A653CW69	FALSE	
+zca_aus	CX1_01	stack only		chr1	32266386	32310913	jg6728.t1	52	NA	NA	NA	FALSE	
+zca_aus	CX1_02	stack only		chr2	8182356	8187356	jg16584.t1	96	DNA-directed RNA polymerase II subunit RPB2	DNA-directed RNA polymerase subunit beta (Fragment)	UniRef90_N6SS28	FALSE	
+zca_aus	CX1_02	stack only		chr2	8188180	8189796	jg16585.t1	93	NA	NA	NA	FALSE	
+zca_aus	CX1_02	stack only		chr2	8191393	8200947	jg16586.t1	82	uncharacterized protein LOC111427532 isoform X2	Uncharacterized protein	UniRef90_D7EI91	FALSE	
+zca_aus	CX1_02	stack only		chr2	8212137	8213891	jg16587.t1	69	uncharacterized protein LOC111427534	Allantoinase	UniRef90_A0A5N4B7U5	FALSE	
+zca_aus	CX1_02	stack only		chr2	8216435	8219129	jg16588.t1	64	cyclic AMP-responsive element-binding protein 1 isoform X1	cyclic AMP-responsive element-binding protein 1 isoform X2	UniRef90_A0A6P7GED1	FALSE	
+zca_aus	CX1_02	stack only		chr2	8225259	8244674	jg16589.t1	39	regulator of G-protein signaling 11 isoform X2	Regulator of G-protein signaling 7-like Protein	UniRef90_D6X312	FALSE	
+zca_aus	CX1_02	stack only		chr2	8253084	8259170	jg16590.t1	24	uncharacterized protein LOC111427493	BTB domain-containing protein	UniRef90_A0A139WBH9	FALSE	
+zca_aus	CX1_02	stack only		chr2	8263453	8270000	jg16591.t1	13	protein Skeletor, isoforms B/C isoform X1	Uncharacterized protein (Fragment)	UniRef90_A0A0T6AYH2	FALSE	
+zca_aus	CX1_02	stack only		chr2	8275414	8276175	jg16592.t1	7	uncharacterized protein LOC111427501	Uncharacterized protein	UniRef90_A0A834IUJ6	FALSE	
+zca_aus	CX1_02	stack only		chr2	8279872	8280993	jg16593.t1	2	clarin-3-like	Uncharacterized protein	UniRef90_A0A7J7BDI7	FALSE	
+zca_aus	CX1_02	stack only		chr2	8283710	8285485	jg16594.t1	0	facilitated trehalose transporter Tret1-like isoform X1	Membrane transporter	UniRef90_A0A0T6ATG8	FALSE	trehalose transporter
+zca_aus	CX1_02	stack only		chr2	8286204	8287137	jg16595.t1	0	lys-63-specific deubiquitinase BRCC36-like	lys-63-specific deubiquitinase BRCC36-like	UniRef90_A0A6J2XH15	FALSE	
+zca_aus	CX1_02	stack only		chr2	8287203	8288263	jg16596.t1	0	solute carrier family 25 member 35-like	Uncharacterized protein	UniRef90_A0A653BXU9	FALSE	
+zca_aus	CX1_02	stack only		chr2	8289280	8290444	jg16597.t1	0	solute carrier family 25 member 35-like	Solute carrier family 25 member 35	UniRef90_A0A482WDM5	FALSE	
+zca_aus	CX1_02	stack only		chr2	8291638	8297068	jg16598.t1	0	protein melted	PH domain-containing protein	UniRef90_A0A7J7AHS8	FALSE	
+zca_aus	CX1_02	stack only		chr2	8298397	8302732	jg16599.t1	0	transmembrane GTPase Marf isoform X2	Transmembrane GTPase Marf-like Protein	UniRef90_D6X0Y4	FALSE	
+zca_aus	CX1_02	stack only		chr2	8305079	8307781	jg16600.t1	0	facilitated trehalose transporter Tret1-2 homolog	Membrane transporter	UniRef90_A0A0T6ATG8	FALSE	trehalose transporter
+zca_aus	CX1_02	stack only		chr2	8312372	8313757	jg16601.t1	0	radical S-adenosyl methionine domain-containing protein 2-like	radical S-adenosyl methionine domain-containing protein 2-like	UniRef90_A0A6P7FWY8	FALSE	
+zca_aus	CX1_02	stack only		chr2	8314304	8316417	jg16602.t1	0	coiled-coil domain-containing protein 93 isoform X1	Coiled-coil domain-containing protein 93	UniRef90_A0A7J6ZDC7	FALSE	
+zca_aus	CX1_02	stack only		chr2	8322366	8326487	jg16603.t1	0	facilitated trehalose transporter Tret1-2 homolog	Membrane transporter	UniRef90_A0A0T6ATG8	FALSE	trehalose transporter
+zca_aus	CX1_02	stack only		chr2	8331732	8333527	jg16604.t1	0	UDP-glucuronosyltransferase 2B15-like	UDP-glucuronosyltransferase	UniRef90_V5GU86	FALSE	
+zca_aus	CX1_02	stack only		chr2	8333983	8336621	jg16605.t1	1	UDP-glucuronosyltransferase 2C1-like	UDP-glucuronosyltransferase (Fragment)	UniRef90_A0A482VA89	FALSE	
+zca_aus	CX1_02	stack only		chr2	8336987	8339259	jg16606.t1	4	facilitated trehalose transporter Tret1-like	Membrane transporter	UniRef90_A0A0T6ATG8	FALSE	trehalose transporter
+zca_aus	CX1_02	stack only		chr2	8340064	8345707	jg16607.t1	7	RING finger protein nhl-1	RING finger protein nhl-1-like Protein	UniRef90_A0A139WBE6	FALSE	
+zca_aus	CX1_02	stack only		chr2	8396897	8400904	jg16608.t2	64	cytochrome P450 4C1-like	Cytochrome P450 monooxygenase CYP4M72	UniRef90_A0A7S9CEG8	FALSE	
+zca_aus	CX1_02	stack only		chr2	8396897	8403844	jg16608.t1	64	cytochrome P450 4C1-like	Uncharacterized protein	UniRef90_A0A1Y1M0Y8	FALSE	
+zca_aus	CX1_02	stack only		chr2	8402250	8403844	jg16608.t3	69	cytochrome P450 4C1-like	Uncharacterized protein	UniRef90_A0A1Y1M0Y8	FALSE	
+zca_aus	CX1_02	stack only		chr2	8424290	8440464	jg16609.t1	91	5-hydroxytryptamine receptor-like isoform X2	5-hydroxytryptamine receptor 2A-like Protein	UniRef90_D6X301	FALSE	serotonin (TPH, 5-HTR)
+zca_aus	CX1_03	stack only		chr2	14010941	14011711	jg17058.t1	100	ubiquitin-conjugating enzyme E2 S	UBC core domain-containing protein	UniRef90_A0A1Y1L1N8	FALSE	
+zca_aus	CX1_03	stack only		chr2	14012605	14016240	jg17059.t1	95	ADP-ribosylation factor-like protein 6-interacting protein 1	Uncharacterized protein	UniRef90_A0A0T6B2N5	FALSE	
+zca_aus	CX1_03	stack only		chr2	14016940	14018442	jg17060.t1	93	IQ domain-containing protein E-like isoform X2	Calponin-homology (CH) domain-containing protein	UniRef90_A0A7J7B5B8	FALSE	
+zca_aus	CX1_03	stack only		chr2	14021809	14023273	jg17061.t1	88	COP9 signalosome complex subunit 7b isoform X2	PCI domain-containing protein	UniRef90_A0A1Y1LJZ2	FALSE	
+zca_aus	CX1_03	stack only		chr2	14047795	14048540	jg17062.t1	63	desumoylating isopeptidase 2-like	PPPDE domain-containing protein	UniRef90_A0A653C9X1	FALSE	
+zca_aus	CX1_03	stack only		chr2	14073371	14095778	jg17063.t1	16	metabotropic glutamate receptor 2-like isoform X1	G_PROTEIN_RECEP_F3_4 domain-containing protein	UniRef90_A0A7J7A6S6	FALSE	
+zca_aus	CX1_03	stack only		chr2	14097958	14098224	jg17064.t1	13	NA	NA	NA	FALSE	
+zca_aus	CX1_03	stack only		chr2	14128832	14129514	jg17065.t1	10	metabotropic glutamate receptor 2-like isoform X2	ANF_receptor domain-containing protein	UniRef90_A0A482W688	FALSE	
+zca_aus	CX1_03	stack only		chr2	14144129	14154736	jg17066.t1	26	metabotropic glutamate receptor 2-like isoform X1	Uncharacterized protein	UniRef90_A0A834MJE9	FALSE	
+zca_aus	CX1_03	stack only		chr2	14204924	14215605	jg17067.t1	87	UNC93-like protein isoform X1	Uncharacterized protein	UniRef90_A0A7J7A4B3	FALSE	
+zca_aus	CX1_04	stack only		chr2	14673403	14682573	jg17093.t1	89	receptor-type guanylate cyclase Gyc76C-like	Guanylate cyclase	UniRef90_D6X177	FALSE	
+zca_aus	CX1_04	stack only		chr2	14683456	14689962	jg17094.t1	82	GATOR complex protein WDR24 isoform X2	GATOR complex protein WDR24	UniRef90_A0A7J7ABK7	FALSE	TOR pathway (TORC1 regulators: GATOR2, KICSTOR)
+zca_aus	CX1_04	stack only		chr2	14693634	14697218	jg17095.t1	74	somatostatin receptor type 2-like isoform X1	G protein-coupled receptor (Fragment)	UniRef90_A0A0T6B1W5	FALSE	
+zca_aus	CX1_04	stack only		chr2	14709341	14714448	jg17096.t1	57	uncharacterized protein LOC111426974	7tm 1 domain containing protein	UniRef90_A0A482VDT2	FALSE	
+zca_aus	CX1_04	stack only		chr2	14785671	14786665	jg17097.t1	14	NA	NA	NA	FALSE	
+zca_aus	CX1_04	stack only		chr2	14788419	14789438	jg17098.t1	17	pancreatic triacylglycerol lipase-like	Venom lipase	UniRef90_A0A2K8JR95	FALSE	lipase
+zca_aus	CX1_04	stack only		chr2	14804250	14807191	jg17099.t1	32	NA	NA	NA	FALSE	
+zca_aus	CX1_04	stack only		chr2	14808898	14809268	jg17100.t1	37	NA	NA	NA	FALSE	
+zca_aus	CX1_04	stack only		chr2	14812134	14818210	jg17101.t1	40	ras-related protein Ral-a	Ras-related protein Ral-a-like Protein	UniRef90_D6X054	FALSE	
+zca_aus	CX1_04	stack only		chr2	14819654	14823094	jg17102.t1	48	GATOR complex protein MIOS-A isoform X1	zinc_ribbon_16 domain-containing protein	UniRef90_A0A7J7AT03	FALSE	TOR pathway (TORC1 regulators: GATOR2, KICSTOR)
+zca_aus	CX1_04	stack only		chr2	14825029	14825798	jg17103.t1	53	ras-related protein M-Ras-like	Ras-like protein 2	UniRef90_D6WZJ0	FALSE	
+zca_aus	CX1_04	stack only		chr2	14830761	14836275	jg17104.t1	59	uncharacterized protein LOC111426975	Uncharacterized protein	UniRef90_A0A0T6BDR9	FALSE	
+zca_aus	CX1_04	stack only		chr2	14842678	14843495	jg17105.t1	71	snake venom serine protease HS112-like	seminase	UniRef90_A0A6P8WY37	FALSE	
+zca_aus	CX1_04	stack only		chr2	14865173	14887100	jg17106.t3	93	calcitonin gene-related peptide type 1 receptor isoform X2	Uncharacterized protein	UniRef90_A0A1Y1M8Y7	FALSE	
+zca_aus	CX1_04	stack only		chr2	14865257	14887100	jg17106.t1	93	calcitonin gene-related peptide type 1 receptor isoform X4	Uncharacterized protein	UniRef90_A0A7J7A0L6	FALSE	
+zca_aus	CX1_05	stack only		chr2	24506391	24515289	jg17557.t1	91	piggyBac transposable element-derived protein 4-like	DDE_Tnp_1_7 domain-containing protein	UniRef90_A0A0L7RH31	TRUE	
+zca_aus	CX1_05	stack only		chr2	24514969	24515289	jg17557.t2	91	piggyBac transposable element-derived protein 4-like	DDE_Tnp_1_7 domain-containing protein	UniRef90_A0A1B0BR31	TRUE	
+zca_aus	CX1_05	stack only		chr2	24517243	24520928	jg17558.t1	86	NA	Putative pogo transposable element (Fragment)	UniRef90_A0A0V0GDS2	TRUE	
+zca_aus	CX1_05	stack only		chr2	24532132	24569263	jg17559.t1	37	patched domain-containing protein 3	Hedgehog receptor (Fragment)	UniRef90_A0A0T6AWY4	FALSE	Hedgehog pathway (hh, smo, ptc)
+zca_aus	CX1_05	stack only		chr2	24574575	24597773	jg17560.t1	9	telomere-associated protein RIF1-like isoform X3	telomere-associated protein RIF1-like	UniRef90_A0A6P7GCB3	FALSE	
+zca_aus	CX1_05	stack only		chr2	24598208	24606482	jg17561.t1	0	uncharacterized protein LOC111419123	Uncharacterized protein (Fragment)	UniRef90_A0A0T6B5F2	FALSE	
+zca_aus	CX1_05	stack only		chr2	24615435	24616724	jg17562.t1	9	hsc70-interacting protein-like	Anaphase-promoting complex subunit 3 protein	UniRef90_A0A0T6AY21	FALSE	heat-shock proteins (Hsp70/90, sHSP, Grp94)
+zca_aus	CX1_05	stack only		chr2	24617168	24648319	jg17563.t1	10	ATP-dependent RNA helicase abstrakt	RNA helicase	UniRef90_A0A0T6AYJ4	FALSE	
+zca_aus	CX1_05	stack only		chr2	24648636	24649368	jg17564.t1	42	NA	NA	NA	FALSE	
+zca_aus	CX1_05	stack only		chr2	24660968	24661590	jg17565.t2	54	uncharacterized protein LOC111422062 isoform X2	uncharacterized protein LOC107218705	UniRef90_A0A6J0BB48	FALSE	
+zca_aus	CX1_05	stack only		chr2	24660968	24661885	jg17565.t1	54	uncharacterized protein LOC111422062 isoform X1	uncharacterized protein LOC107218705	UniRef90_A0A6J0BB48	FALSE	
+zca_aus	CX1_05	stack only		chr2	24663331	24665228	jg17566.t1	57	zinc finger MYM-type protein 1-like	zinc finger MYM-type protein 1-like isoform X1	UniRef90_A0A6J2YBP0	FALSE	
+zca_aus	CX1_05	stack only		chr2	24668866	24669255	jg17567.t1	62	zinc finger MYM-type protein 5-like	Zinc finger MYM-type protein 1-like (Fragment)	UniRef90_A0A6G0W3H7	FALSE	
+zca_aus	CX1_05	stack only		chr2	24673833	24682696	jg17568.t1	67	endoplasmin-like	Heat shock protein 83	UniRef90_A0A0T6BAV2	FALSE	heat-shock proteins (Hsp70/90, sHSP, Grp94)
+zca_aus	CX1_05	stack only		chr2	24690041	24701659	jg17569.t1	83	ruvB-like helicase 1	RuvB-like helicase	UniRef90_A0A1W4X1Z7	FALSE	
+zca_aus	CX1_05	stack only		chr2	24702455	24711643	jg17570.t1	96	ATP-binding cassette sub-family D member 3	ABC transporter ATP-binding protein	UniRef90_A0A0T6AZH3	FALSE	
+zca_aus	CX1_06	stack only		chr3	5700583	5701152	jg7916.t1	99	nucleoside diphosphate kinase B-like	Nucleoside diphosphate kinase	UniRef90_A0A085NSC3	FALSE	
+zca_aus	CX1_06	stack only		chr3	5721167	5727739	jg7917.t1	72	NA	NA	NA	FALSE	
+zca_aus	CX1_06	stack only		chr3	5760320	5779823	jg7918.t1	20	SWI5-dependent HO expression protein 3-like isoform X2	Uncharacterized protein	UniRef90_D6WA74	FALSE	
+zca_aus	CX1_06	stack only		chr3	5760320	5780130	jg7918.t2	20	SWI5-dependent HO expression protein 3-like isoform X2	Uncharacterized protein	UniRef90_D6WA74	FALSE	
+zca_aus	CX1_06	stack only		chr3	5788471	5808133	jg7919.t1	0	cathepsin L1-like	CAL11	UniRef90_A0A286MG48	FALSE	digestive cysteine proteases (cathepsin L)
+zca_aus	CX1_06	stack only		chr3	5809528	5810960	jg7920.t1	9	cathepsin L-like	Cathepsin L3	UniRef90_A0A7U3NJE8	FALSE	digestive cysteine proteases (cathepsin L)
+zca_aus	CX1_06	stack only		chr3	5822926	5834521	jg7921.t1	23	NA	NA	NA	FALSE	
+zca_aus	CX1_06	stack only		chr3	5844433	5846211	jg7922.t1	44	fatty-acid amide hydrolase 2-B-like	fatty-acid amide hydrolase 2 isoform X1	UniRef90_A0A1W4XPZ4	FALSE	
+zca_aus	CX1_06	stack only		chr3	5857285	5863957	jg7923.t1	57	uncharacterized protein LOC111416801	WS_DGAT_C domain-containing protein	UniRef90_A0A653BJM1	FALSE	
+zca_aus	CX1_06	stack only		chr3	5864506	5866383	jg7924.t1	64	NA	NA	NA	FALSE	
+zca_aus	CX1_06	stack only		chr3	5873297	5881331	jg7925.t1	73	NA	NA	NA	FALSE	
+zca_aus	CX1_06	stack only		chr3	5881867	5882622	jg7926.t1	82	NA	NA	NA	FALSE	
+zca_aus	CX1_06	stack only		chr3	5888056	5889744	jg7927.t1	88	NA	NA	NA	FALSE	
+zca_aus	CX1_06	stack only		chr3	5890315	5897235	jg7928.t1	90	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2098483	2113630	jg12085.t2	87	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2098538	2113630	jg12085.t1	87	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2113647	2114108	jg12086.t1	87	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2119072	2121253	jg12087.t1	79	uncharacterized protein LOC111419392 isoform X2	Uncharacterized protein	UniRef90_A0A1Y1NB04	FALSE	
+zca_aus	CX1_07	stack only		chr5	2121351	2126970	jg12088.t1	74	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2127475	2128644	jg12089.t1	72	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2128925	2130185	jg12090.t1	70	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2132788	2134751	jg12091.t1	66	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2136074	2178422	jg12092.t1	22	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2178643	2179263	jg12093.t1	21	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2179604	2180260	jg12094.t1	20	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2180562	2182111	jg12095.t1	19	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2185564	2193956	jg12096.t1	7	telomerase Cajal body protein 1	Uncharacterized protein	UniRef90_A0A834IN22	FALSE	
+zca_aus	CX1_07	stack only		chr5	2195591	2211120	jg12097.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2212690	2215369	jg12098.t1	12	gastrula zinc finger protein XlCGF49.1-like isoform X2	Protein krueppel	UniRef90_A0A2P8ZNU0	FALSE	
+zca_aus	CX1_07	stack only		chr5	2217769	2218370	jg12099.t1	17	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2223766	2226057	jg12100.t1	23	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2230255	2239628	jg12101.t1	30	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2230255	2258590	jg12101.t2	30	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2239885	2258590	jg12101.t3	39	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2258990	2259484	jg12102.t1	58	isthmin-2-like	Uncharacterized protein	UniRef90_A0A7J6ZIG0	FALSE	
+zca_aus	CX1_07	stack only		chr5	2273488	2274248	jg12103.t1	73	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2281123	2284171	jg12104.t1	80	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2286824	2292159	jg12105.t1	86	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2293822	2299273	jg12106.t1	93	NA	NA	NA	FALSE	
+zca_aus	CX1_07	stack only		chr5	2300242	2300607	jg12107.t1	100	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2348492	2391213	jg12110.t1	76	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2393105	2397579	jg12111.t1	69	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2393105	2400688	jg12111.t2	66	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2401272	2402564	jg12112.t1	64	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2404739	2411397	jg12113.t1	56	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2415023	2415550	jg12114.t1	51	atypical protein kinase C isoform X1	Uncharacterized protein	UniRef90_A0A482VCF2	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2418322	2418663	jg12115.t1	48	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2419285	2419812	jg12117.t1	47	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2418711	2420756	jg12116.t1	46	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2423540	2423992	jg12118.t1	43	cGMP-dependent protein kinase, isozyme 2 forms cD4/T1/T3A/T3B isoform X2	PKcGMP_CC domain-containing protein	UniRef90_A0A0T6BC73	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2430643	2436681	jg12119.t1	30	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2440128	2440847	jg12121.t1	26	ER membrane protein complex subunit 3	ER membrane protein complex subunit 3	UniRef90_A0A158NNE1	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2438746	2443483	jg12120.t1	24	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2445439	2451386	jg12122.t1	16	ubiquitin carboxyl-terminal hydrolase 16-like	Ubiquitin carboxyl-terminal hydrolase (Fragment)	UniRef90_A0A0T6B0K4	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2453586	2455321	jg12123.t1	12	ubiquitin carboxyl-terminal hydrolase 16-like	Uncharacterized protein (Fragment)	UniRef90_A0A0T6AWB8	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2462208	2462594	jg12124.t1	4	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2464190	2466294	jg12125.t1	1	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2466699	2477017	jg12126.t2	0	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2466699	2478418	jg12126.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2480826	2491515	jg12127.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2497113	2510315	jg12128.t1	0	multidrug resistance protein 1-like isoform X1	Multidrug resistance protein homolog 65-like Protein	UniRef90_D6WG66	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2513642	2514795	jg12129.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2514947	2515967	jg12130.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2516091	2516584	jg12131.t1	0	uncharacterized protein LOC111426510	uncharacterized protein LOC108743388	UniRef90_A0A7F5RCX5	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2516927	2520017	jg12132.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2521090	2521567	jg12133.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2521874	2522662	jg12134.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2522719	2522982	jg12135.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2523326	2529281	jg12136.t1	0	protein CLEC16A homolog isoform X2	FPL domain-containing protein	UniRef90_A0A0T6B982	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2530576	2551638	jg12137.t1	0	myosin heavy chain, non-muscle isoform X3	Myosin heavy chain, non-muscle (Fragment)	UniRef90_A0A482VLY6	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2540092	2551638	jg12137.t2	0	myosin heavy chain, non-muscle isoform X1	Myosin heavy chain, non-muscle (Fragment)	UniRef90_A0A482VLY6	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2559051	2563175	jg12138.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2628219	2628761	jg12139.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2680257	2681896	jg12140.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2683163	2700844	jg12141.t1	1	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2704303	2707085	jg12142.t1	22	RNA-binding protein lark-like	Uncharacterized protein	UniRef90_A0A5N4A8V5	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2709215	2712573	jg12143.t1	27	RNA-binding protein lark	RNA binding protein	UniRef90_A0A0T6B432	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2713151	2713922	jg12144.t1	31	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2716824	2718855	jg12145.t1	35	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2728943	2729551	jg12146.t1	47	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2729692	2730226	jg12147.t1	48	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2731928	2740034	jg12148.t1	50	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2740912	2742461	jg12149.t2	59	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2741436	2742461	jg12149.t1	60	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2743790	2746918	jg12150.t1	62	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2748179	2748769	jg12151.t1	66	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2749034	2749663	jg12152.t1	67	nucleoside diphosphate kinase 6-like	NDK domain-containing protein (Fragment)	UniRef90_A0A0T6AZY1	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2749769	2750904	jg12153.t1	68	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2752018	2752609	jg12154.t1	70	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2752635	2753679	jg12155.t1	71	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2755893	2756183	jg12156.t1	74	NA	NA	NA	FALSE	
+zca_aus	CX1_08	suggestive (local score 95 %)		chr5	2766926	2767582	jg12157.t1	85	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3366113	3366712	jg12194.t2	99	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3366199	3366712	jg12194.t1	99	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3375976	3396416	jg12195.t1	70	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3397887	3409101	jg12196.t1	57	uncharacterized protein LOC111426744	AAA protein (Fragment)	UniRef90_A0A0T6AV79	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3409311	3410466	jg12197.t1	56	GTPase Era, mitochondrial	GTPase Era, mitochondrial	UniRef90_A0A482VJD5	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3410739	3412355	jg12198.t1	54	cell cycle checkpoint protein RAD17	Uncharacterized protein	UniRef90_A0A5N4A9E3	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3412678	3416238	jg12199.t1	50	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3417608	3421187	jg12200.t1	45	sarcoplasmic calcium-binding protein 1 isoform X2	sarcoplasmic calcium-binding protein 1 isoform X2	UniRef90_A0A6P7F7V2	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3421974	3433999	jg12201.t1	32	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3435554	3437011	jg12202.t1	29	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3437874	3439047	jg12203.t1	27	glyoxylate reductase/hydroxypyruvate reductase-like	Uncharacterized protein (Fragment)	UniRef90_A0A0T6AVE0	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3439198	3440330	jg12204.t1	26	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3441261	3444607	jg12205.t1	21	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3445947	3449005	jg12206.t1	17	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3449110	3449772	jg12207.t1	16	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3454247	3462843	jg12208.t1	3	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3463203	3465977	jg12209.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3466158	3470099	jg12210.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3470336	3471890	jg12211.t1	0	sialin-like	Hypothetical protein	UniRef90_A0A821WSC8	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3473163	3475412	jg12212.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3476477	3480252	jg12213.t1	0	THO complex subunit 1	Death domain-containing protein	UniRef90_A0A0T6BD55	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3480258	3482403	jg12214.t1	0	zinc finger CCHC domain-containing protein 4	Uncharacterized protein	UniRef90_A0A0T6B1S7	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3485393	3487218	jg12215.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3499054	3500427	jg12216.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3501948	3502244	jg12217.t1	0	facilitated trehalose transporter Tret1-like	Uncharacterized protein	UniRef90_A0A834I090	FALSE	trehalose transporter
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3502371	3503391	jg12218.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3505260	3507004	jg12219.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3507526	3508259	jg12220.t1	0	SUMO-conjugating enzyme UBC9-B	SUMO-conjugating enzyme UBC9-B	UniRef90_A0A1W4WGU3	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3508701	3515883	jg12221.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3531430	3533014	jg12222.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3535337	3546182	jg12223.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3547155	3549144	jg12224.t1	0	2-hydroxyacyl-CoA lyase 1	2-hydroxyacyl-CoA lyase 1 (Fragment)	UniRef90_A0A482VHW4	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3549960	3550446	jg12225.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3552595	3557761	jg12226.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3557793	3560605	jg12227.t1	0	uncharacterized protein LOC111426137	Uncharacterized protein (Fragment)	UniRef90_A0A0T6B2C0	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3561880	3564184	jg12228.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3566217	3573366	jg12229.t1	4	protein gustavus isoform X1	Uncharacterized protein	UniRef90_A0A0T6AVZ6	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3580056	3581016	jg12230.t1	18	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3582095	3585090	jg12231.t1	20	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3585210	3586332	jg12232.t1	23	chymotrypsin-like elastase family member 2A	Chymotrypsin-like proteinase 6A	UniRef90_D0R8R1	FALSE	digestive serine proteases (trypsin, chymotrypsin)
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3587136	3594248	jg12233.t1	25	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3595011	3595862	jg12234.t1	33	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3595886	3597148	jg12235.t1	34	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3598044	3599473	jg12236.t1	36	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3599737	3601806	jg12237.t1	37	centrosomal protein of 162 kDa	Centrosomal protein of 162 kDa	UniRef90_A0A139WE94	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3602965	3606237	jg12238.t2	41	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3605769	3606237	jg12238.t1	43	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3606792	3607983	jg12239.t1	45	trypsin alpha-3-like isoform X1	AGAP004570-PA	UniRef90_F7IUA2	FALSE	digestive serine proteases (trypsin, chymotrypsin)
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3609092	3614367	jg12240.t1	47	protein xmas-2	Uncharacterized protein	UniRef90_A0A7J7AUC3	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3615424	3621301	jg12241.t1	53	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3623943	3626057	jg12242.t1	62	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3629855	3634233	jg12243.t1	68	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3642193	3643128	jg12244.t1	80	NA	NA	NA	FALSE	
+zca_aus	CX1_09	suggestive (local score 95 %)		chr5	3645365	3660178	jg12245.t1	83	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9119303	9119813	jg12915.t1	94	NA	uncharacterized protein LOC114341346 isoform X2	UniRef90_A0A6P7GED7	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9153643	9160695	jg12916.t1	53	uncharacterized protein LOC111414763	uncharacterized protein LOC115890777	UniRef90_A0A6J2YUV8	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9179174	9180415	jg12917.t2	34	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9179174	9180630	jg12917.t1	33	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9192532	9193685	jg12918.t1	20	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9211945	9213165	jg12919.t1	1	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9213780	9215264	jg12920.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9223532	9240715	jg12922.t1	0	uncharacterized protein LOC111421425	Uncharacterized protein	UniRef90_A0A7J7A8V7	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9223532	9244279	jg12922.t2	0	uncharacterized protein LOC111421425	Uncharacterized protein	UniRef90_A0A139WDV1	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9240967	9241524	jg12921.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9253535	9254437	jg12923.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9254545	9254867	jg12924.t1	0	60S ribosomal protein L38	60S ribosomal protein L38	UniRef90_Q4GX87	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9255351	9262227	jg12925.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9269203	9271092	jg12926.t1	0	heat shock protein 70 B2-like	Heat shock protein 68-like Protein	UniRef90_A0A139WDJ1	FALSE	heat-shock proteins (Hsp70/90, sHSP, Grp94)
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9280836	9307225	jg12927.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9310642	9316472	jg12928.t1	0	tight junction protein ZO-1 isoform X1	Uncharacterized protein	UniRef90_D6WYN9	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9310642	9338064	jg12928.t2	0	tight junction protein ZO-1 isoform X1	Uncharacterized protein	UniRef90_A0A5N4AA88	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9329358	9338064	jg12928.t3	0	tight junction protein ZO-1 isoform X2	Uncharacterized protein (Fragment)	UniRef90_N6TQM9	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9343359	9376891	jg12929.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9380893	9381495	jg12930.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9381719	9383903	jg12931.t1	0	LOW QUALITY PROTEIN: O-acetyl-ADP-ribose deacetylase 1-like, partial	Integrase_H2C2 domain-containing protein (Fragment)	UniRef90_D2A2Q2	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9390625	9399474	jg12932.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9400337	9401179	jg12933.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9403806	9405248	jg12934.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9406121	9409791	jg12935.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9412615	9413397	jg12936.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9414244	9415471	jg12937.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9418404	9419488	jg12938.t1	0	heparan sulfate glucosamine 3-O-sulfotransferase 3B1	Sulfotransfer_1 domain-containing protein	UniRef90_A0A0T6AU35	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9422492	9433689	jg12939.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9434156	9434771	jg12940.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9445375	9446653	jg12941.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9447281	9449311	jg12942.t1	0	uncharacterized protein LOC111418362	Uncharacterized protein	UniRef90_A0A7J7BCB8	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9450619	9452145	jg12943.t1	0	uridine 5-monophosphate synthase	UniRef90_A0A1W4WG07	57.447	0	Orotate phosphoribosyltransferase
+jg12976.t1	XP_022905069.1	100	1.35e-115	uncharacterized protein LOC111417109	UniRef90_A0A1W4XEL9	56.364	6.35e-49	uncharacterized protein LOC108743392
+jg12843.t1	XP_022903437.1	85.813	2.51e-130	spindle assembly checkpoint component MAD1-like	UniRef90_A0A482W1G3	40	1.62e-20	Centromere protein F-like (Fragment)
+jg12570.t1	XP_022916456.1	99.834	0	actin-interacting protein 1	UniRef90_A0A0T6AV18	87.854	0	Translation initiation factor eIF2A
+jg13029.t1	NA	NA	NA	NA	NA	NA	NA	NA
+jg12840.t1	XP_022903484.1	99.178	0	LOW QUALITY PROTEIN: uncharacterized protein LOC111415832	UniRef90_A0A482VIA7	59.162	0	Mucin-17 (Fragment)
+jg12755.t1	XP_022916242.1	100	0	protein singed	UniRef90_A0A0T6BFA3	91.085	0	Uncharacterized protein
+jg12270.t1	XP_022916351.1	100	0	trypsin delta/gamma-like protein CG30031	UniRef90_X5MPI4	37.692	1.42e-45	Chymotrypsin 12
+jg11979.t1	XP_022900341.1	99.835	0	Ig-like and fibronectin type-III domain-containing protein 2	UniRef90_D6WUX6	69.019	0	Uncharacterized protein
+jg12756.t1	XP_022917228.1	99.782	0	facilitated trehalose transporter Tret1-like	UniRef90_A0A834MCX9	39.683	3.4e-112	Uncharacterized protein
+jg12194.t1	XP_022900428.1	27.907	4.9e-09	venom allergen 5-like	NA	NA	NA	NA
+jg12194.t2	XP_022910070.1	25.153	5.21e-11	venom allergen 5-like	UniRef90_A0A6P7FTJ7	28.378	1.04e-06	venom allergen 5-like
+jg12741.t1	XP_022916968.1	98.876	7.57e-59	voltage-dependent T-type calcium channel subunit alpha-1G-like isoform X3	UniRef90_A0A7J6ZQP0	72.826	6.76e-41	Uncharacterized protein
+jg12904.t1	XP_022900136.1	100	0	bone morphogenetic protein receptor type-1B isoform X3	UniRef90_A0A0T6B5T3	71.026	0	Receptor protein serine/threonine kinase (Fragment)
+jg12904.t2	XP_022900135.1	100	0	bone morphogenetic protein receptor type-1B isoform X2	UniRef90_A0A0T6B5T3	71.026	0	Receptor protein serine/threonine kinase (Fragment)
+jg12095.t1	XP_022906555.1	100	0	ubiquitin carboxyl-terminal hydrolase 30 homolog	UniRef90_A0A0T6B413	79.139	0	Peptidase
+jg12533.t1	XP_022917208.1	99.275	0	protein cortex-like	UniRef90_A0A6J2YHP9	26.849	1.71e-28	protein cortex-like
+jg12085.t1	XP_022907951.1	99.849	0	E3 ubiquitin-protein ligase Ubr3	UniRef90_A0A5N4A8E6	68.248	0	E3 ubiquitin-protein ligase
+jg12085.t2	XP_022907951.1	99.849	0	E3 ubiquitin-protein ligase Ubr3	UniRef90_A0A5N4A8E6	68.248	0	E3 ubiquitin-protein ligase
+jg12020.t1	XP_022900377.1	100	2.08e-104	protein BUD31 homolog	UniRef90_A0A2P8ZL39	93.151	3.51e-94	Protein BUD31 homolog
+jg12817.t1	XP_022905140.1	100	0	TBC1 domain family member 16	UniRef90_D6WYD1	81.805	0	TBC1 domain family member 16-like Protein
+jg12161.t1	NA	NA	NA	NA	NA	NA	NA	NA
+jg12306.t1	XP_022914038.1	100	1.1e-26	uncharacterized protein LOC111424651	NA	NA	NA	NA
+jg12509.t1	XP_022916561.1	99.5	1.8e-143	transmembrane protein 186	UniRef90_A0A0T6B0Q0	42.593	8.8e-38	Transmembrane protein 186 (Fragment)
+jg12573.t1	XP_022916508.1	98.951	0	voltage-dependent anion-selective channel-like isoform X1	UniRef90_A0A7D9D323	81.754	1.81e-171	Voltage-dependent anion-selective channel (Fragment)
+jg11954.t1	XP_022900383.1	99.7	0	meiosis regulator and mRNA stability factor 1 isoform X2	UniRef90_A0A7F5RKE3	45.279	0	Limkain-b1
+jg12368.t1	XP_022901694.1	41.057	2.28e-61	odorant receptor 4-like	UniRef90_A0A0E3Y607	36.702	3.88e-74	Odorant receptor
+jg12854.t1	XP_022903473.1	100	5.4e-118	zinc finger HIT domain-containing protein 1	UniRef90_A0A1Y1MG43	64.968	1.49e-73	HIT-type domain-containing protein
+jg12784.t1	XP_022905177.1	99.735	0	uncharacterized protein LOC111417194	NA	NA	NA	NA
+jg12745.t1	XP_022916641.1	99.729	0	alpha-N-acetylglucosaminidase	UniRef90_A0A653DUM8	55.42	0	Uncharacterized protein
+jg13024.t1	NA	NA	NA	NA	NA	NA	NA	NA
+jg12599.t1	XP_022916578.1	100	6.27e-92	ubiquitin-like protein 4A	UniRef90_A0A0T6B7A1	74.809	8.87e-67	Ubiquitin
+jg12162.t1	XP_022917018.1	100	0	aldose reductase-like	UniRef90_A0A0T6BDD3	59.248	1.92e-123	Aldo_ket_red domain-containing protein
+jg12424.t1	NA	NA	NA	NA	UniRef90_A0A6L2QBA7	30.808	7.39e-20	Uncharacterized protein
+jg12877.t1	XP_022901804.1	100	2.98e-58	probable G-protein coupled receptor CG31760	UniRef90_A0A482VPC0	64.384	8.77e-27	Uncharacterized protein
+jg13020.t1	NA	NA	NA	NA	NA	NA	NA	NA
+jg13086.t1	NA	NA	NA	NA	UniRef90_A0A2H1WRW0	52.459	6.16e-10	SFRICE_023051
+jg12467.t1	XP_022916835.1	99.366	0	zinc finger protein 98-like	UniRef90_A0A6P7GHL0	31.831	1.65e-44	zinc finger protein 782-like
+jg12600.t1	XP_022916552.1	100	3e-174	rRNA methyltransferase 2, mitochondrial	UniRef90_A0A6P7FAY7	60.851	6.62e-101	rRNA methyltransferase 2, mitochondrial
+jg12043.t1	XP_022906206.1	100	0	forkhead box protein K1	UniRef90_D6WY20	65.646	0	Forkhead box protein K1-like Protein
+jg12751.t1	XP_022916243.1	100	0	probable medium-chain specific acyl-CoA dehydrogenase, mitochondrial	UniRef90_A0A182WIG5	70.983	0	Medium-chain acyl-CoA dehydrogenase
+jg12805.t1	XP_022905138.1	94.393	2.57e-139	uncharacterized protein LOC111417167 isoform X1	UniRef90_A0A7J6ZYX5	44.019	3.35e-42	GBD/FH3 domain-containing protein
+jg12245.t1	XP_022916710.1	99.733	0	uncharacterized protein LOC111426429 isoform X2	UniRef90_A0A139WCH3	61.497	8.5e-147	SAM domain-containing protein
+jg12216.t1	XP_022917029.1	99.752	0	odorant receptor 4-like	UniRef90_D6WZK0	34.826	2.61e-77	Odorant receptor
+jg13005.t1	XP_022910619.1	99.302	0	protein 5NUC-like	UniRef90_A0A0T6BCZ4	27.947	1.42e-62	Calcineurin-like phosphoesterase
+jg13167.t1	NA	NA	NA	NA	UniRef90_V5FZZ1	45.607	1.16e-63	Uncharacterized protein
+jg12936.t1	XP_022906670.1	98.462	1.12e-178	GPI mannosyltransferase 4	UniRef90_A0A0T6AUX7	41.154	6.23e-63	Mannosyltransferase
+jg13003.t1	NA	NA	NA	NA	NA	NA	NA	NA
+jg12810.t1	XP_022905137.1	99.695	0	probable chitinase 10	UniRef90_A0A482VCG6	79.715	0	Chitinase (Fragment)
+jg12025.t1	XP_022900327.1	50.355	5.67e-43	uncharacterized protein LOC111413547	NA	NA	NA	NA
+jg12181.t1	XP_022910834.1	28.814	4.44e-10	uncharacterized protein LOC111421868	UniRef90_A0A5N4AHT8	31.169	5.47e-48	Uncharacterized protein
+jg12385.t1	XP_022916662.1	100	0	U5 small nuclear ribonucleoprotein 40 kDa protein	UniRef90_A0A0T6AWX1	79.811	0	Translation initiation factor eIF2A (Fragment)
+jg12415.t1	NA	NA	NA	NA	NA	NA	NA	NA
+jg12491.t1	XP_022916692.1	100	0	nucleolar complex protein 2 homolog	UniRef90_A0A0T6AYN1	63.808	0	Nucleolar complex protein 2 homolog (Fragment)
+jg12234.t1	XP_022916948.1	96.35	2.89e-175	centrosomal protein of 162 kDa	UniRef90_A0A482VX57	36.111	2.4e-40	Uncharacterized protein
+jg12414.t1	XP_022917157.1	100	1.43e-130	B9 domain-containing protein 1	UniRef90_A0A482VUB5	58.791	6.58e-80	B9 domain-containing protein 1
+jg12895.t1	XP_022900106.1	98.601	1e-97	uncharacterized protein LOC111413382, partial	UniRef90_A0A7J7A4P6	70.423	1.94e-57	Uncharacterized protein
+jg12474.t1	XP_022916893.1	100	0	26S proteasome non-ATPase regulatory subunit 6	UniRef90_A0A0T6AXR3	85.326	0	26S proteasome non-ATPase regulatory subunit 6 (Fragment)
+jg12556.t1	XP_022916521.1	100	0	septin-4	UniRef90_D6WXZ1	90.113	0	Septin-1-like Protein
+jg12221.t1	XP_022916625.1	99.504	0	nuclear RNA export factor 1-like	UniRef90_A0A0T6AVG7	62.852	0	Uncharacterized protein
+jg13144.t1	XP_022900836.1	46.237	2.54e-19	protein ALP1-like isoform X2	UniRef90_J9KHX0	54.167	3.96e-29	DDE Tnp4 domain-containing protein
+jg13079.t1	XP_022905995.1	87.906	0	uncharacterized protein LOC111417835	UniRef90_B7S8Q2	42.353	1.17e-83	Transposase-like protein
+jg12601.t1	XP_022916522.1	54.709	0	aldehyde dehydrogenase, dimeric NADP-preferring-like	UniRef90_A0A2J7RN02	59.259	0	Aldehyde dehydrogenase
+jg12643.t1	XP_022916990.1	99.419	0	soluble calcium-activated nucleotidase 1	UniRef90_A0A0T6AU84	67.826	1.86e-179	Uncharacterized protein
+jg11907.t1	XP_022908768.1	100	0	SUN domain-containing protein 1-like isoform X1	UniRef90_A0A7J6ZHC3	55.046	3.15e-70	SUN domain-containing protein
+jg12418.t1	XP_022916961.1	98.773	6.44e-99	nucleolar protein 12	UniRef90_A0A482VJX6	57.764	8.92e-45	Nucleolar protein 12
+jg12464.t1	XP_022916345.1	100	0	proton-coupled folate transporter	UniRef90_A0A0T6B3B9	73.684	0	Membrane transporter (Fragment)
+jg12348.t1	XP_022917092.1	97.856	0	putative polypeptide N-acetylgalactosaminyltransferase 9 isoform X1	UniRef90_D6WY29	71.669	0	Polypeptide N-acetylgalactosaminyltransferase
+jg12553.t1	XP_022916431.1	99.752	0	protein HID1	UniRef90_D6WWB7	83.623	0	Protein HID1-like Protein
+jg12934.t1	XP_022906671.1	99.727	0	uncharacterized protein LOC111418371	UniRef90_A0A482VF30	28	6.45e-45	EcKinase, DUF1679, and/or APH domain containing protein
+jg11928.t1	NA	NA	NA	NA	UniRef90_A0A2A4J157	32.967	1.6e-07	Endonuclease
+jg12380.t1	XP_022916605.1	100	0	isoaspartyl peptidase/L-asparaginase-like	UniRef90_A0A7F5R899	44.695	1.59e-90	isoaspartyl peptidase/L-asparaginase
+jg12463.t1	XP_022916347.1	100	8.28e-119	partner of Y14 and mago	UniRef90_A0A0T6B3D3	59.278	5.98e-71	Partner of Y14 and mago
+jg12786.t1	XP_022905133.1	100	0	acetyl-coenzyme A transporter 1	UniRef90_A0A0T6B7S0	78.736	0	Uncharacterized protein
+jg12937.t1	XP_022906672.1	100	0	uncharacterized protein LOC111418372	UniRef90_A0A482VF30	28.696	2.85e-46	EcKinase, DUF1679, and/or APH domain containing protein
+jg12534.t1	XP_022916551.1	99.2	9.46e-180	NFU1 iron-sulfur cluster scaffold homolog, mitochondrial-like	UniRef90_A0A5N4A6Z7	75.6	8.88e-129	NFU1 iron-sulfur cluster scaffold homolog, mitochondrial
+jg11944.t1	XP_022912856.1	99.585	1.62e-155	acanthoscurrin-2-like	UniRef90_A0A7F5R7C9	60.699	7.65e-59	acanthoscurrin-1-like isoform X1
+jg12267.t1	XP_022917190.1	99.935	0	probable ATP-dependent DNA helicase HFM1	UniRef90_A0A7J7BM62	51.852	0	Uncharacterized protein
+jg12267.t2	XP_022917190.1	99.908	0	probable ATP-dependent DNA helicase HFM1	UniRef90_A0A139WDG2	40.387	1.04e-134	SEC63 domain-containing protein
+jg12669.t1	XP_022916209.1	66.972	0	protein 5NUC-like isoform X2	UniRef90_A0A0T6BCZ4	37.477	9.24e-128	Calcineurin-like phosphoesterase
+jg13108.t1	NA	NA	NA	NA	UniRef90_A0A653DJ58	41.096	1.07e-27	Uncharacterized protein (Fragment)
+jg12914.t1	NA	NA	NA	NA	NA	NA	NA	NA
+jg12278.t1	XP_022916740.1	99.666	0	nudix hydrolase 8 isoform X1	UniRef90_A0A0T6AX11	61.728	5.72e-112	Nudix hydrolase domain-containing protein (Fragment)
+jg12154.t1	NA	NA	NA	NA	NA	NA	NA	NA
+jg12442.t1	XP_022916310.1	100	0	actin-5C	UniRef90_A0A1B0G1D5	100	0	Actin
+jg12821.t1	XP_022904039.1	100	0	dual 3,5-cyclic-AMP and -GMP phosphodiesterase 11-like isoform X5	UniRef90_D6WXS4	81.698	0	Phosphodiesterase
+jg12821.t2	XP_022904037.1	100	0	dual 3,5-cyclic-AMP and -GMP phosphodiesterase 11-like isoform X4	UniRef90_A0A7F5RM84	81.408	0	Phosphodiesterase
+jg12764.t1	XP_022917286.1	97.273	7.27e-73	uncharacterized protein LOC111426791	NA	NA	NA	NA
+jg12761.t1	XP_022916791.1	98.456	0	uncharacterized protein LOC111426488 isoform X3	UniRef90_A0A1W4WW41	44.84	8.32e-47	annexin A7
+jg13047.t1	XP_022912089.1	95.317	0	uncharacterized protein LOC111423068, partial	UniRef90_A0A139WE31	54.472	2.37e-130	Uncharacterized protein
+jg12517.t1	XP_022916441.1	99.767	0	uncharacterized protein LOC111426236 isoform X2	UniRef90_A0A0T6B409	45.047	1.93e-86	Uncharacterized protein
+jg12207.t1	XP_022916614.1	100	8.83e-166	autophagy-related protein 101	UniRef90_A0A1W4WIX0	78.125	2.65e-129	Autophagy-related protein 101
+jg11989.t1	XP_022900368.1	98.996	0	Golgi-specific brefeldin A-resistance guanine nucleotide exchange factor 1	UniRef90_D6WW16	65.498	0	Golgi-specific brefeldin A-resistance guanine nucleotide exchange factor 1-like Protein
+jg12611.t1	XP_022916439.1	100	0	uncharacterized protein LOC111426235 isoform X2	UniRef90_A0A0T6AUT3	75.895	0	CAP-Gly domain-containing protein
+jg12795.t1	XP_022905119.1	100	0	uncharacterized protein LOC111417151	NA	NA	NA	NA
+jg12885.t1	XP_022910193.1	96.552	1.93e-71	nucleosome assembly protein 1;3-like	NA	NA	NA	NA
+jg11915.t1	XP_022912226.1	100	0	uncharacterized protein LOC111423215	UniRef90_A0A7J7AGI2	26.99	1.79e-10	Uncharacterized protein
+jg13053.t1	XP_022910429.1	100	0	enkurin-like	UniRef90_A0A6P7FEG9	42.553	1.01e-64	enkurin
+jg13152.t1	XP_022903869.1	100	9.89e-96	40S ribosomal protein S2, partial	UniRef90_N6TRM0	93.382	4.81e-85	40S ribosomal protein S2 (Fragment)
+jg12706.t1	XP_022916342.1	100	3.93e-171	protein lin-37 homolog	UniRef90_A0A0T6AYG6	75.536	1.88e-116	Uncharacterized protein
+jg12012.t1	NA	NA	NA	NA	NA	NA	NA	NA
+jg12070.t1	XP_022911271.1	98.864	0	synaptotagmin-15-like	UniRef90_D6WX68	73.226	9.42e-150	Fatty aldehyde dehydrogenase-like Protein
+jg12561.t1	XP_022916507.1	100	0	aspartate aminotransferase, mitochondrial-like	UniRef90_A0A6P7FD18	51.238	8.01e-158	Aspartate aminotransferase
+jg12482.t1	XP_022917164.1	100	2.48e-128	uncharacterized protein LOC111426730	UniRef90_A0A7J7AJZ3	45.294	5.34e-37	Uncharacterized protein
+jg12793.t1	XP_022905125.1	98.667	2.78e-49	uncharacterized protein LOC111417156	NA	NA	NA	NA
+jg13173.t1	XP_022910337.1	36.598	3.13e-26	uncharacterized protein LOC111421419	UniRef90_V5I8K9	33.894	1.24e-44	Uncharacterized protein
+jg12917.t1	XP_022910363.1	72.427	0	protein PELPK1-like	UniRef90_A0A1I8CZZ2	29.528	6.68e-11	G domain-containing protein
+jg12917.t2	XP_022910363.1	71.783	5.1e-155	protein PELPK1-like	NA	NA	NA	NA
+jg12586.t1	XP_022901158.1	52.147	8.95e-20	uncharacterized protein LOC111414167 isoform X1	UniRef90_A0A7R9NW80	36.929	7.49e-12	Hypothetical protein (Fragment)
+jg12055.t1	NA	NA	NA	NA	UniRef90_A0A6P7FAG9	52.308	1.48e-09	Anaphase-promoting complex subunit CDC26
+jg11969.t1	XP_022900316.1	98.165	2.56e-77	cytochrome c oxidase subunit 6A2, mitochondrial-like	UniRef90_D6WXC3	70.909	1.9e-52	Cytochrome c oxidase subunit
+jg12546.t1	XP_022916550.1	100	0	cell division cycle protein 123 homolog	UniRef90_A0A6P7FWW8	47.692	4.72e-87	Cell division cycle protein 123 homolog
+jg12851.t1	XP_022903474.1	94.118	4.31e-87	uncharacterized protein LOC111415824	UniRef90_A0A653BYL0	30	7.06e-07	Uncharacterized protein
+jg13163.t1	XP_022909676.1	32.867	9.81e-06	uncharacterized protein DDB_G0284459-like	UniRef90_V5GS86	52.542	2.61e-10	Endonuclease (Fragment)
+jg12243.t1	XP_022916974.1	99.254	3.89e-97	uncharacterized protein LOC111426599	UniRef90_A0A5N4AA78	58.824	1.14e-44	Uncharacterized protein
+jg12361.t1	XP_022917081.1	99.669	0	probable 3-hydroxyacyl-CoA dehydrogenase B0272.3 isoform X1	UniRef90_A0A0T6AXY5	78.176	1.43e-175	FAD dependent oxidoreductase (Fragment)
+jg12961.t1	XP_022906749.1	99.429	0	zinc finger protein 622-like	UniRef90_D2A0Y5	66.193	9.33e-180	Zinc finger protein 622-like Protein
+jg12626.t1	XP_022916731.1	100	2.3e-60	60S ribosomal protein L37a	UniRef90_A0A0P5VUK8	93.478	7.52e-56	60S ribosomal protein L37a
+jg12108.t1	XP_022910359.1	100	2.2e-59	cyclin-dependent kinase 2-associated protein 1	UniRef90_D6WZ31	88.889	3.84e-48	Cyclin-dependent kinase 2-associated protein 1-like Protein
+jg12465.t1	XP_022916804.1	99.927	0	uncharacterized protein LOC111426494	UniRef90_A0A6P7FKB1	69.625	0	chorion peroxidase
+jg12144.t1	XP_022917073.1	100	2.64e-87	uncharacterized protein LOC111426677	UniRef90_A0A1W4XS59	60	2.93e-49	uncharacterized protein LOC108744138
+jg12721.t1	XP_022917127.1	100	1.54e-172	UPF0472 protein C16orf72 homolog	UniRef90_A0A7J7BAR6	66.379	5.96e-101	Uncharacterized protein
+jg12138.t1	XP_022916962.1	99.667	0	protein jim lovell isoform X1	UniRef90_A0A1W4WUU9	66.121	0	protein jim lovell
+jg12183.t1	XP_022913398.1	30.072	0	uncharacterized protein LOC111424186	UniRef90_A0A7J7A4Q8	29.909	9.19e-142	Uncharacterized protein
+jg12262.t1	XP_022916215.1	100	0	glycoprotein-N-acetylgalactosamine 3-beta-galactosyltransferase 1-like isoform X1	UniRef90_A0A0T6BAN3	69.408	4.11e-162	N-acetylgalactosaminide beta-1,3-galactosyltransferase
+jg12111.t1	XP_022916863.1	100	0	NAD kinase-like isoform X3	UniRef90_V5G4S7	87.293	0	NAD(+) kinase
+jg12111.t2	XP_022916861.1	100	0	NAD kinase-like isoform X1	UniRef90_V5G4S7	87.949	0	NAD(+) kinase
+jg12320.t1	XP_022916396.1	100	1.11e-136	class A basic helix-loop-helix protein 15	UniRef90_A0A0T6AZM8	86.316	3.45e-95	HLH domain containing protein
+jg12313.t1	XP_022916660.1	100	0	60S ribosomal protein L3	UniRef90_Q4GXN6	96.585	0	Ribosomal protein L3e
+jg12120.t1	XP_022916903.1	99.882	0	cGMP-dependent protein kinase, isozyme 2 forms cD5/T2 isoform X1	UniRef90_V5GAA9	87.833	0	cGMP-dependent protein kinase
+jg13032.t1	XP_022902150.1	99.524	2.75e-153	uncharacterized protein LOC111414915	NA	NA	NA	NA
+jg12838.t1	XP_022903490.1	100	0	chloride intracellular channel exc-4	UniRef90_A0A1W4WIT9	84.825	3.7e-165	chloride intracellular channel exc-4
+jg12086.t1	XP_022907954.1	100	2.13e-102	uncharacterized protein LOC111419392 isoform X1	UniRef90_A0A1W4WDX2	30.597	3.2e-14	uncharacterized protein LOC108734901 isoform X1
+jg12609.t1	XP_022916583.1	100	9.31e-81	40S ribosomal protein S26	UniRef90_Q4LAZ7	94.828	4.8e-74	40S ribosomal protein S26
+jg12714.t1	XP_022916775.1	100	8.27e-80	protein aveugle	UniRef90_A0A0T6AX06	71.698	4.67e-49	Sterile alpha motif containing protein
+jg11925.t1	XP_022912423.1	99.465	1.06e-126	proteoglycan 4-like	NA	NA	NA	NA
+jg13092.t1	XP_022911119.1	98.131	1.09e-152	uncharacterized protein LOC111422125	UniRef90_A0A653BN12	43.871	2.79e-35	Uncharacterized protein (Fragment)
+jg13148.t1	XP_022899813.1	92	2.71e-58	uncharacterized protein LOC111413165	UniRef90_A0A6J2XFM0	57.143	1.77e-31	uncharacterized protein LOC115877772
+jg12006.t1	XP_022900360.1	98.528	0	uncharacterized protein LOC111413568	UniRef90_A0A6P7G6E8	43.662	5.99e-90	uncharacterized protein LOC114334576
+jg12672.t1	XP_022916757.1	100	0	protein rhomboid isoform X2	UniRef90_A0A139WD92	84.858	0	Rhomboid protease
+jg13147.t1	XP_022903948.1	89.252	6.72e-139	uncharacterized protein LOC111416214	UniRef90_A0A6J2XNR9	65.5	2.08e-99	uncharacterized protein LOC115880172
+jg12971.t1	XP_022906742.1	99.721	0	ankyrin repeat and MYND domain-containing protein 1-like, partial	UniRef90_D6WY96	31.395	4.76e-15	Uncharacterized protein
+jg13138.t1	XP_022903873.1	96.389	0	E3 SUMO-protein ligase KIAA1586-like	UniRef90_A0A1B6IN57	92.547	1.87e-100	DUF4371 domain-containing protein (Fragment)
+jg12743.t1	XP_022916707.1	99.734	0	luc7-like protein 3	UniRef90_A0A0T6AV19	71.123	1.28e-171	Uncharacterized protein
+jg12879.t1	XP_022901816.1	99.289	0	uncharacterized protein LOC111414653 isoform X1	NA	NA	NA	NA
+jg12092.t1	XP_022906553.1	99.238	0	ankyrin repeat and zinc finger domain-containing protein 1-like	UniRef90_A0A6P7FJM3	51.94	0	ankyrin repeat and zinc finger domain-containing protein 1-like
+jg12490.t1	XP_022916693.1	100	0	N-sulphoglucosamine sulphohydrolase isoform X1	UniRef90_A0A482WF22	75.42	0	N-sulfoglucosamine sulfohydrolase (Fragment)
+jg11978.t1	XP_022900345.1	99.065	0	protein msta	UniRef90_A0A0T6B9M4	65.239	0	SET domain-containing protein (Fragment)
+jg12884.t1	XP_022901833.1	100	0	uncharacterized protein LOC111414667	UniRef90_D6WWE0	56.25	6.68e-107	Uncharacterized protein
+jg11967.t1	XP_022900330.1	98.517	0	leucine-rich repeat transmembrane neuronal protein 3	UniRef90_A0A7F5RKE7	46.062	1.17e-121	leucine-rich repeat neuronal protein 3-like
+jg12722.t1	XP_022917128.1	98.876	1.38e-121	39S ribosomal protein L12, mitochondrial	UniRef90_A0A834IEE8	60.541	9.4e-67	Uncharacterized protein
+jg12733.t1	XP_022916746.1	99.355	0	uncharacterized protein LOC111426454 isoform X2	UniRef90_A0A482W829	52.8	0	Chitin deacetylase
+jg12776.t1	XP_022905136.1	100	0	uncharacterized protein LOC111417165	UniRef90_A0A1Y1JRL0	40.705	5.88e-53	Fibroblast growth factor
+jg12017.t1	XP_022900304.1	99.369	0	coiled-coil domain-containing protein 40	UniRef90_A0A0T6B7V4	53.191	0	Uncharacterized protein
+jg12298.t1	XP_022917057.1	99.835	0	uncharacterized protein LOC111426660	NA	NA	NA	NA
+jg12249.t1	XP_022917017.1	100	0	general transcription factor 3C polypeptide 3	UniRef90_A0A7J7AC12	40.8	0	Uncharacterized protein
+jg12147.t1	XP_022917185.1	100	1.54e-116	uncharacterized protein LOC111426742	NA	NA	NA	NA
+jg12863.t1	XP_022903460.1	99.005	7.49e-149	39S ribosomal protein L50, mitochondrial	UniRef90_A0A1W4W4B3	63.366	3.05e-87	39S ribosomal protein L50, mitochondrial
+jg11932.t1	XP_022911636.1	98.763	0	trehalase-like	UniRef90_A0A834IQW0	35.976	1.67e-104	Uncharacterized protein
+jg12146.t1	XP_022916970.1	99.39	7.5e-119	uncharacterized protein LOC111426595	UniRef90_A0A7J7ACY1	29.73	1.47e-15	Protein quiver
+jg12860.t1	XP_022903456.1	100	0	uncharacterized protein LOC111415809 isoform X2	UniRef90_A0A5N4A973	49.099	5.15e-137	Uncharacterized protein
+jg13107.t1	NA	NA	NA	NA	UniRef90_A0A653DJ58	51.293	4.1e-76	Uncharacterized protein (Fragment)
+jg12336.t1	XP_022916398.1	100	1.1e-108	troponin C-like	UniRef90_A0A6J2XJ22	77.931	1.27e-78	troponin C-like
+jg12588.t1	XP_022916546.1	100	0	uncharacterized protein LOC111426297 isoform X1	UniRef90_D7EKH3	68.939	2.37e-116	Uncharacterized protein
+jg12110.t1	XP_022916989.1	100	0	uncharacterized protein LOC111426613	UniRef90_D6WXX3	42.915	1.78e-70	Uncharacterized protein
+jg12857.t1	XP_022903491.1	99.659	0	uncharacterized protein LOC111415839	UniRef90_N6U885	49.062	2.01e-75	Uncharacterized protein (Fragment)
+jg12168.t1	NA	NA	NA	NA	UniRef90_A0A5N5T8L1	43.75	1.37e-09	Partner of Y14 and mago
+jg12639.t1	XP_022917217.1	100	0	cytohesin-1 isoform X2	UniRef90_A0A7F5RGT4	93.593	0	cytohesin-1 isoform X2
+jg11927.t1	XP_022910456.1	100	4.43e-104	extracellular serine/threonine protein CG31145	UniRef90_A0A139WD62	76.402	0	Extracellular serine/threonine protein kinase FAM20C-like Protein
+jg13000.t1	NA	NA	NA	NA	NA	NA	NA	NA
+jg13156.t1	XP_022911318.1	91.447	1.93e-89	uncharacterized protein LOC111422344	UniRef90_A0A2W1B5C9	44.845	3.18e-30	DDE-1 domain-containing protein
+jg12076.t1	XP_022907938.1	100	0	26S proteasome regulatory subunit 7	UniRef90_A0A1J1IF22	96.552	0	26S proteasome regulatory subunit 7
+jg12151.t1	XP_022916294.1	100	4e-108	uncharacterized protein LOC111426148	UniRef90_A0A7J7A0F8	50	2.27e-17	Uncharacterized protein
+jg13116.t1	XP_022905321.1	36	1.87e-09	uncharacterized protein LOC111417321	UniRef90_J9KCS2	33.333	2.15e-11	Endonuclease
+jg12695.t1	XP_022916297.1	99.769	0	double-stranded RNA-specific editase 1-like	UniRef90_A0A0T6AXP4	48.475	8.5e-83	Uncharacterized protein (Fragment)
+jg13126.t1	XP_022914038.1	100	1.1e-26	uncharacterized protein LOC111424651	NA	NA	NA	NA
+jg13124.t1	XP_022914035.1	100	0	beta-1,4-N-acetylgalactosaminyltransferase bre-4	UniRef90_D6WWI8	56.868	7.87e-144	Beta-1,4-N-acetylgalactosaminyltransferase bre-4-like Protein
+jg12254.t1	XP_022916325.1	97.936	0	protein spinster isoform X2	UniRef90_A0A7J7A8T3	61.553	0	MFS domain-containing protein
+jg12254.t2	XP_022916325.1	100	0	protein spinster isoform X2	UniRef90_A0A7J7A8T3	61.121	0	MFS domain-containing protein
+jg12254.t3	XP_022916326.1	89.982	0	protein spinster isoform X3	UniRef90_A0A7J7A8T3	57.624	0	MFS domain-containing protein
+jg12778.t1	XP_022905107.1	100	0	putative RNA-binding protein Luc7-like 1 isoform X1	UniRef90_A0A0T6AYW0	95.341	1.82e-178	Uncharacterized protein
+jg12579.t1	XP_022917209.1	99.76	0	facilitated trehalose transporter Tret1-like	UniRef90_A0A1Y1L2V6	45.098	1.46e-143	MFS domain-containing protein
+jg12371.t1	XP_022916269.1	98.734	0	5-nucleotidase-like	Calcineurin-like phosphoesterase	UniRef90_A0A0T6BCZ4	TRUE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9452282	9453162	jg12944.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9453603	9454694	jg12945.t1	0	zinc finger protein 510-like	Uncharacterized protein	UniRef90_D2A550	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9457949	9459838	jg12946.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9460345	9460697	jg12947.t1	0	NA	Uncharacterized protein	UniRef90_A0A482VTY9	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9466262	9474617	jg12948.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9477511	9488190	jg12949.t1	0	myosin-IA isoform X2	Uncharacterized protein	UniRef90_A0A1Y1LB74	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9492365	9499849	jg12950.t1	0	inositol-3-phosphate synthase	Inositol-3-phosphate synthase	UniRef90_A0A1W4X2G4	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9501517	9522077	jg12951.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9524875	9556379	jg12952.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9557928	9558986	jg12953.t1	0	uncharacterized protein LOC111420323	DDE_3 domain-containing protein	UniRef90_A0A6A7FWY1	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9565933	9566780	jg12954.t1	0	28S ribosomal protein S7, mitochondrial	28S ribosomal protein S7, mitochondrial isoform X2	UniRef90_A0A1W4WV03	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9567106	9600711	jg12955.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9603228	9603593	jg12956.t1	0	uncharacterized protein LOC111418431	SVWC domain-containing protein	UniRef90_A0A0T6BFX5	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9604333	9605144	jg12957.t1	0	fibroblast growth factor 1-like	FGF domain containing protein	UniRef90_A0A482VHW2	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9607614	9608629	jg12958.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9610122	9610477	jg12959.t1	0	U6 snRNA-associated Sm-like protein LSm3	U6 snRNA-associated Sm-like protein LSm3	UniRef90_D6WUX0	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9611793	9615701	jg12960.t1	0	wiskott-Aldrich syndrome protein family member 3	Wiskott-Aldrich syndrome protein family member	UniRef90_A0A7J7A6A7	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9619398	9620450	jg12961.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9620626	9621013	jg12962.t1	0	U6 snRNA-associated Sm-like protein LSm7	Putative small nuclear ribonucleoprotein G-like Protein	UniRef90_D6WYZ2	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9621159	9622463	jg12963.t1	0	serine/threonine-protein phosphatase 2A regulatory subunit B subunit gamma-like	Serine/threonine-protein phosphatase 2A regulatory subunit B subunit gamma (Fragment)	UniRef90_A0A0T6B6C7	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9624096	9630240	jg12964.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9635152	9637291	jg12965.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9640057	9641175	jg12966.t1	0	snRNA-activating protein complex subunit 3	Small nuclear RNA-activating complex polypeptide 3	UniRef90_A0A6P9ADL0	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9647335	9655021	jg12967.t1	0	V-type proton ATPase subunit H isoform X2	V-ATPase_H_C domain-containing protein (Fragment)	UniRef90_A0A0T6B1Y1	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9670661	9678850	jg12968.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9682738	9684191	jg12969.t1	0	tRNA (uracil-5-)-methyltransferase homolog A-like, partial	RRM domain-containing protein	UniRef90_A0A5N4A8V9	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9695017	9697506	jg12970.t1	0	ankyrin repeat and MYND domain-containing protein 1-like, partial	Uncharacterized protein	UniRef90_A0A7J7BAZ4	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9710139	9711218	jg12971.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9713760	9715310	jg12972.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9720050	9721233	jg12973.t1	0	tRNA (uracil-5-)-methyltransferase homolog A-like	Methyltransferase (Fragment)	UniRef90_A0A0T6AY94	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9721410	9721694	jg12974.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9725378	9726811	jg12975.t1	0	protein yellow-like isoform X4	Uncharacterized protein (Fragment)	UniRef90_A0A0T6BC76	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9729812	9730549	jg12976.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9742363	9758427	jg12977.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9758899	9759424	jg12978.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9759569	9760003	jg12979.t1	0	ragulator complex protein LAMTOR2	Robl_LC7 domain-containing protein	UniRef90_A0A0T6AYT4	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9761009	9764568	jg12980.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9783049	9838644	jg12981.t1	0	frizzled-4-like	Frizzled-4	UniRef90_D6WXE3	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9839987	9850291	jg12982.t1	0	slowpoke-binding protein isoform X1	Uncharacterized protein	UniRef90_A0A0T6BB48	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9854042	9861404	jg12983.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9867596	9868501	jg12984.t1	0	NA	Uncharacterized protein (Fragment)	UniRef90_A0A0T6B1T7	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9868554	9873973	jg12985.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9875924	9919297	jg12986.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9940231	9948606	jg12987.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9948758	9949881	jg12988.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9960872	9974415	jg12989.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	9982057	9990026	jg12990.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	10017070	10023008	jg12991.t1	0	citrate lyase subunit beta-like protein, mitochondrial	citramalyl-CoA lyase, mitochondrial-like isoform X1	UniRef90_A0A6J2YI49	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	10023069	10030945	jg12992.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	10039485	10040001	jg12993.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	10040519	10041462	jg12994.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	10044055	10065895	jg12995.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	10075072	10075732	jg12996.t1	19	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	10078098	10087352	jg12997.t1	22	putative odorant receptor 92a, partial	Odorant receptor	UniRef90_A0A2P9JY68	FALSE	odorant receptors
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	10096782	10119717	jg12998.t1	41	uncharacterized protein LOC111419015	Uncharacterized protein	UniRef90_A0A653CQ45	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	10122035	10132731	jg12999.t1	66	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	10138774	10142832	jg13000.t1	83	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	10153522	10153734	jg13001.t2	98	NA	NA	NA	FALSE	
+zca_aus	CX1_10	canonical (local score 99 %)		chr5	10153522	10155178	jg13001.t1	98	NA	NA	NA	FALSE	
+zca_aus	CX1_11	stack only		chr5	10199848	10201569	jg13005.t1	99	NA	NA	NA	FALSE	
+zca_aus	CX1_11	stack only		chr5	10211300	10225798	jg13006.t1	75	NA	NA	NA	FALSE	
+zca_aus	CX1_11	stack only		chr5	10262236	10269775	jg13007.t1	31	NA	NA	NA	FALSE	
+zca_aus	CX1_11	stack only		chr5	10274335	10274700	jg13008.t1	26	NA	NA	NA	FALSE	
+zca_aus	CX1_11	stack only		chr5	10276026	10277095	jg13009.t1	23	protein 5NUC-like, partial	protein 5NUC-like	UniRef90_A0A6P7GQG9	FALSE	
+zca_aus	CX1_11	stack only		chr5	10285882	10309455	jg13010.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_11	stack only		chr5	10309487	10311205	jg13011.t1	9	apyrase-like, partial	Calcineurin-like phosphoesterase	UniRef90_A0A0T6BCZ4	FALSE	
+zca_aus	CX1_11	stack only		chr5	10316618	10316971	jg13012.t1	16	NA	NA	NA	FALSE	
+zca_aus	CX1_11	stack only		chr5	10320112	10320867	jg13013.t1	20	NA	NA	NA	FALSE	
+zca_aus	CX1_11	stack only		chr5	10330196	10332661	jg13014.t1	30	NA	NA	NA	FALSE	
+zca_aus	CX1_11	stack only		chr5	10336750	10338276	jg13015.t1	36	NA	NA	NA	FALSE	
+zca_aus	CX1_11	stack only		chr5	10343297	10343692	jg13016.t1	43	NA	NA	NA	FALSE	
+zca_aus	CX1_11	stack only		chr5	10361167	10362225	jg13017.t1	61	NA	NA	NA	FALSE	
+zca_aus	CX1_11	stack only		chr5	10367985	10376412	jg13018.t1	67	NA	NA	NA	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11270475	11313607	jg13060.t1	96	NA	NA	NA	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11322790	11323229	jg13061.t1	86	uncharacterized protein LOC111416034	Integrase catalytic domain-containing protein	UniRef90_A0A5N3ZZ29	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11352640	11354004	jg13062.t1	55	uncharacterized protein LOC111420314	CUB domain-containing protein	UniRef90_D6WVQ4	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11357517	11368415	jg13063.t1	41	NA	NA	NA	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11379569	11380258	jg13064.t1	29	NA	NA	NA	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11393035	11431742	jg13065.t2	0	espin-like, partial	Uncharacterized protein	UniRef90_A0A139WDK3	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11393035	11492347	jg13065.t1	0	uncharacterized protein LOC111421262, partial	ankyrin repeat domain-containing protein 12-like	UniRef90_A0A6P7FHF1	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11514437	11523761	jg13066.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11524932	11536613	jg13067.t1	0	NA	Uncharacterized protein	UniRef90_A0A6G0YLT3	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11536910	11537772	jg13068.t1	0	uncharacterized protein LOC111421371	Uncharacterized protein	UniRef90_J9L402	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11551707	11563139	jg13069.t1	0	platelet-activating factor acetylhydrolase-like	1-alkyl-2-acetylglycerophosphocholine esterase	UniRef90_D6WVH4	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11571291	11586955	jg13070.t1	0	deoxynucleoside kinase-like isoform X1	dNK domain-containing protein	UniRef90_A0A0T6B011	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11593082	11593476	jg13071.t1	0	activated RNA polymerase II transcriptional coactivator p15	RNA polymerase II transcriptional coactivator-like Protein	UniRef90_D6WW15	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11593971	11596907	jg13072.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11600281	11607037	jg13073.t1	0	protein ALP1-like	protein ANTAGONIST OF LIKE HETEROCHROMATIN PROTEIN 1-like	UniRef90_A0A6J2YL45	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11622926	11623558	jg13075.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11612198	11653660	jg13074.t1	0	DIS3-like exonuclease 2	DIS3-like exonuclease 2	UniRef90_A0A139WCX3	FALSE	
+zca_aus	CX1_12	canonical (local score 99 %)		chr5	11654122	11672679	jg13076.t1	27	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12391827	12394086	jg13122.t1	93	E3 ubiquitin-protein ligase ZNF598	RING-type E3 ubiquitin transferase	UniRef90_A0A0L7R2U3	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12411569	12412520	jg13123.t1	75	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12412708	12425685	jg13124.t1	61	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12441463	12442256	jg13125.t1	45	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12443208	12444246	jg13126.t1	43	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12469798	12470154	jg13127.t1	17	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12471803	12472794	jg13128.t1	14	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12488402	12497458	jg13129.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12498633	12499622	jg13130.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12499801	12506446	jg13131.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12509643	12539999	jg13132.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12545266	12546354	jg13133.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12560327	12560785	jg13134.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12572730	12573035	jg13135.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12573285	12575142	jg13136.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12616807	12617550	jg13137.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12617787	12618893	jg13138.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12624046	12624533	jg13139.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12624601	12625080	jg13140.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12631271	12638180	jg13141.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12646054	12647013	jg13142.t1	0	piggyBac transposable element-derived protein 3-like	PiggyBac transposable element-derived protein 4 (Fragment)	UniRef90_A0A087UIR8	TRUE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12647301	12647591	jg13143.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12648935	12649281	jg13144.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12649726	12650315	jg13145.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12694501	12695172	jg13146.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12695210	12695857	jg13147.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12695906	12696265	jg13148.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12698051	12698891	jg13149.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12710378	12711506	jg13150.t1	0	homeobox protein unc-4-like	Homeobox domain-containing protein (Fragment)	UniRef90_A0A0T6BHK0	FALSE	homeobox / Hox genes
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12714774	12715199	jg13151.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12715851	12716264	jg13152.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12733594	12734894	jg13153.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12738831	12739148	jg13154.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12741726	12769493	jg13155.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12784545	12785000	jg13156.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12825243	12825737	jg13157.t1	0	uncharacterized protein K02A2.6-like	Uncharacterized protein	UniRef90_A0A1Y1MUW3	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12825841	12826206	jg13158.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12849680	12850363	jg13159.t1	24	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12885510	12886252	jg13160.t1	60	NA	NA	NA	FALSE	
+zca_aus	CX1_13	canonical (local score 99 %)		chr5	12917172	12917420	jg13161.t1	92	NA	NA	NA	FALSE	
+zca_aus	CX1_14	stack only		chr7	10067976	10092551	jg10248.t1	61	NA	NA	NA	FALSE	
+zca_aus	CX1_14	stack only		chr7	10094352	10095481	jg10249.t1	58	NA	NA	NA	FALSE	
+zca_aus	CX1_14	stack only		chr7	10099878	10101011	jg10250.t1	52	CDC42 small effector protein homolog	CRIB domain-containing protein	UniRef90_A0A653BWN4	FALSE	
+zca_aus	CX1_14	stack only		chr7	10102830	10104380	jg10251.t1	49	NA	NA	NA	FALSE	
+zca_aus	CX1_14	stack only		chr7	10105079	10106951	jg10252.t1	46	NA	NA	NA	FALSE	
+zca_aus	CX1_14	stack only		chr7	10108022	10109249	jg10253.t1	44	39S ribosomal protein L39, mitochondrial	39S ribosomal protein L39, mitochondrial	UniRef90_A0A482WBR5	FALSE	
+zca_aus	CX1_14	stack only		chr7	10109562	10110074	jg10254.t1	43	NA	NA	NA	FALSE	
+zca_aus	CX1_14	stack only		chr7	10110237	10111328	jg10255.t1	42	NA	NA	NA	FALSE	
+zca_aus	CX1_14	stack only		chr7	10111826	10119226	jg10256.t1	34	XK-related protein 6-like	XK-related protein (Fragment)	UniRef90_V5I9M3	FALSE	
+zca_aus	CX1_14	stack only		chr7	10120212	10126868	jg10257.t1	27	NA	NA	NA	FALSE	
+zca_aus	CX1_14	stack only		chr7	10127021	10127742	jg10258.t1	26	NA	NA	NA	FALSE	
+zca_aus	CX1_14	stack only		chr7	10128268	10129627	jg10259.t1	24	NA	NA	NA	FALSE	
+zca_aus	CX1_14	stack only		chr7	10133193	10134336	jg10260.t1	19	NA	NA	NA	FALSE	
+zca_aus	CX1_14	stack only		chr7	10134546	10135365	jg10261.t1	18	39S ribosomal protein L40, mitochondrial	39S ribosomal protein L40, mitochondrial	UniRef90_A0A6P7FU35	FALSE	
+zca_aus	CX1_14	stack only		chr7	10135675	10137759	jg10262.t1	16	probable ATP-dependent RNA helicase Dbp73D	Helicase (Fragment)	UniRef90_A0A0T6B0F9	FALSE	
+zca_aus	CX1_14	stack only		chr7	10140391	10176569	jg10263.t2	0	uncharacterized protein CG45076-like isoform X10	Uncharacterized protein	UniRef90_A0A139WFR1	FALSE	
+zca_aus	CX1_14	stack only		chr7	10140391	10182219	jg10263.t1	0	uncharacterized protein CG45076-like isoform X1	Uncharacterized protein	UniRef90_A0A139WFR1	FALSE	
+zca_aus	CX1_14	stack only		chr7	10203276	10209678	jg10264.t1	50	NA	NA	NA	FALSE	
+zca_aus	CX1_14	stack only		chr7	10214893	10223443	jg10265.t1	61	adenosine receptor A2b-like	G_PROTEIN_RECEP_F1_2 domain-containing protein	UniRef90_A0A5N4B3K9	FALSE	
+zca_aus	CX1_14	stack only		chr7	10249169	10250767	jg10266.t1	96	stress response protein nst1 isoform X1	Uncharacterized protein	UniRef90_A0A0T6BEP6	FALSE	
+zca_aus	CX1_15	stack only		chr7	20120181	20121202	jg10911.t1	27	uncharacterized protein LOC111420348	uncharacterized protein LOC115876514	UniRef90_A0A6J2XC98	FALSE	
+zca_aus	CX1_15	stack only		chr7	20123194	20127235	jg10912.t1	21	NA	NA	NA	FALSE	
+zca_aus	CX1_15	stack only		chr7	20128026	20129051	jg10913.t1	19	protein TsetseEP-like	(diamondback moth) hypothetical protein	UniRef90_A0A811WCR1	FALSE	
+zca_aus	CX1_15	stack only		chr7	20135921	20136628	jg10914.t1	11	protein TsetseEP-like	Putative latency-associated nuclear antigen (Fragment)	UniRef90_A0A1E1X381	FALSE	
+zca_aus	CX1_15	stack only		chr7	20143100	20144159	jg10915.t1	4	NA	NA	NA	FALSE	
+zca_aus	CX1_15	stack only		chr7	20145023	20145946	jg10916.t1	2	NA	NA	NA	FALSE	
+zca_aus	CX1_15	stack only		chr7	20148658	20160312	jg10917.t1	1	NA	NA	NA	FALSE	
+zca_aus	CX1_15	stack only		chr7	20165375	20166035	jg10918.t1	17	uncharacterized protein LOC111421956	Uncharacterized protein	UniRef90_A0A835G5B6	FALSE	
+zca_aus	CX1_15	stack only		chr7	20176139	20177092	jg10919.t1	28	protein TsetseEP-like	Uncharacterized protein	UniRef90_A0A833S4Q4	FALSE	
+zca_aus	CX1_15	stack only		chr7	20181416	20182185	jg10920.t1	33	28S ribosomal protein S11, mitochondrial	uncharacterized protein LOC108743801	UniRef90_A0A1W4XQY2	FALSE	
+zca_aus	CX1_15	stack only		chr7	20196993	20197496	jg10921.t1	49	NA	NA	NA	FALSE	
+zca_aus	CX1_15	stack only		chr7	20198773	20222968	jg10922.t1	51	focal adhesion kinase 1 isoform X5	focal adhesion kinase 1 isoform X6	UniRef90_A0A7F5R6P0	FALSE	
+zca_aus	CX1_15	stack only		chr7	20223573	20224322	jg10923.t1	75	NA	NA	NA	FALSE	
+zca_aus	CX1_15	stack only		chr7	20241763	20242002	jg10924.t1	94	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24468056	24483697	jg11116.t1	89	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24487756	24489487	jg11117.t1	84	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24500107	24504589	jg11118.t1	69	uncharacterized protein LOC111415239	RING-CH-type domain-containing protein	UniRef90_D6WSX5	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24509612	24510166	jg11119.t1	63	uncharacterized protein LOC111421956	Uncharacterized protein	UniRef90_A0A835G5B6	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24515884	24516220	jg11120.t1	57	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24516268	24526395	jg11121.t1	47	uncharacterized protein LOC111419452	RNA-directed DNA polymerase from mobile element jockey	UniRef90_A0A194R017	TRUE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24527216	24527719	jg11122.t1	45	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24534188	24534643	jg11123.t1	38	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24535190	24536995	jg11124.t1	36	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24551423	24552033	jg11125.t1	21	SAYSvFN domain-containing protein 1	SAYSvFN domain-containing protein 1-like Protein	UniRef90_A0A139WEA1	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24552412	24557648	jg11126.t1	15	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24562133	24567993	jg11127.t1	5	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24574592	24591786	jg11128.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24598277	24610647	jg11129.t1	0	juvenile hormone acid O-methyltransferase-like	Uncharacterized protein	UniRef90_A0A139WJN5	FALSE	JH acid O-methyltransferase (JHAMT)
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24617449	24618373	jg11130.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24621936	24622891	jg11131.t1	0	juvenile hormone acid O-methyltransferase-like	Methyltransf_11 domain-containing protein	UniRef90_A0A5N4AQV0	FALSE	JH acid O-methyltransferase (JHAMT)
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24628269	24630160	jg11132.t1	0	esterase B1-like	esterase FE4-like isoform X2	UniRef90_A0A7F5RKR5	FALSE	JH esterase / carboxylesterase
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24630455	24638956	jg11133.t1	0	esterase B1-like	Acetylcholinesterase	UniRef90_A0A0K1YWC6	FALSE	JH esterase / carboxylesterase
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24646131	24646442	jg11134.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24647239	24649549	jg11135.t1	0	esterase B1-like	esterase FE4-like isoform X2	UniRef90_A0A7F5RKR5	FALSE	JH esterase / carboxylesterase
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24655768	24665903	jg11136.t1	0	transmembrane protein 209 isoform X2	Uncharacterized protein	UniRef90_A0A0T6B9S8	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24666334	24666687	jg11137.t1	0	coiled-coil-helix-coiled-coil-helix domain-containing protein 1	coiled-coil-helix-coiled-coil-helix domain-containing protein 1	UniRef90_A0A6P7GWR8	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24684593	24685885	jg11138.t1	0	uncharacterized protein LOC111422910	THAP domain-containing protein 9 (Fragment)	UniRef90_A0A2S2P405	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24685955	24687046	jg11139.t1	0	THAP domain-containing protein 1-like	THAP domain-containing protein 9	UniRef90_A0A2S2NZV2	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24687535	24693904	jg11140.t1	0	uncharacterized protein LOC111418214	Endonuclease	UniRef90_A0A5N4A6A8	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24696264	24698230	jg11141.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24712005	24714022	jg11142.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24716421	24721708	jg11143.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24751862	24753608	jg11144.t1	0	uncharacterized protein LOC111422056	uncharacterized protein LOC114345213	UniRef90_A0A6P7H083	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	24847150	24852491	jg11145.t1	0	uncharacterized protein LOC111422946	Envelope fusion protein-like Protein	UniRef90_D6WF24	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	25111951	25113622	jg11146.t1	0	uncharacterized protein LOC111421702	Uncharacterized protein	UniRef90_A0A5E4MTQ6	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26378225	26379964	jg11147.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26479318	26479923	jg11148.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26484602	26485079	jg11149.t1	0	fatty acyl-CoA reductase 1-like	Fatty acyl-CoA reductase	UniRef90_A0A195CPE7	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26485136	26486396	jg11150.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26487496	26493367	jg11151.t1	0	uncharacterized protein K02A2.6-like	Uncharacterized protein (Fragment)	UniRef90_A0A1B6GW72	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26510682	26512751	jg11152.t1	0	uncharacterized protein LOC111423076, partial	DUF5641 domain-containing protein	UniRef90_A0A5N4AEA2	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26531415	26532257	jg11153.t1	0	uncharacterized protein K02A2.6-like	Retrovirus-related Pol polyprotein from transposon opus (Fragment)	UniRef90_A0A4Y2EHB4	TRUE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26537742	26538182	jg11154.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26538296	26538763	jg11155.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26541515	26541976	jg11156.t1	0	uncharacterized protein LOC111426083	Uncharacterized protein	UniRef90_A0A139W942	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26559462	26561682	jg11157.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26565186	26565488	jg11158.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26570773	26589402	jg11159.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26588846	26589402	jg11159.t2	0	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26595375	26608320	jg11160.t1	0	KICSTOR complex protein kaptin-like isoform X2	Uncharacterized protein	UniRef90_A0A7J7A619	FALSE	TOR pathway (TORC1 regulators: GATOR2, KICSTOR)
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26608563	26610799	jg11161.t1	7	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26619365	26637343	jg11162.t1	18	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26635461	26635811	jg11163.t1	34	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26637874	26638481	jg11164.t1	36	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26653481	26656316	jg11165.t1	52	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26657296	26657614	jg11166.t1	56	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26659609	26672882	jg11167.t1	58	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26678960	26679655	jg11168.t1	77	NA	NA	NA	FALSE	
+zca_aus	CX1_16	canonical (local score 99 %)		chr7	26683661	26700210	jg11169.t1	82	52 kDa repressor of the inhibitor of the protein kinase-like	52 kDa repressor of the inhibitor of the protein kinase	UniRef90_F4WE41	FALSE	
+zca_aus	CX1_17	stack only		chr8	5588831	5591079	jg13782.t1	97	uncharacterized protein LOC111425472	uncharacterized protein LOC108738182	UniRef90_A0A1W4X2F3	FALSE	
+zca_aus	CX1_17	stack only		chr8	5595651	5597156	jg13783.t1	91	uncharacterized protein LOC111425343	Uncharacterized protein	UniRef90_A0A0T6B653	FALSE	
+zca_aus	CX1_17	stack only		chr8	5600008	5602035	jg13784.t1	86	uncharacterized protein LOC111425472	Uncharacterized protein	UniRef90_A0A0T6B6A0	FALSE	
+zca_aus	CX1_17	stack only		chr8	5602900	5604636	jg13785.t1	84	probable hydroxyacid-oxoacid transhydrogenase, mitochondrial	Hydroxyacid-oxoacid transhydrogenase	UniRef90_D6W8A2	FALSE	
+zca_aus	CX1_17	stack only		chr8	5606035	5613171	jg13786.t1	75	arfGAP with SH3 domain, ANK repeat and PH domain-containing protein isoform X1	Uncharacterized protein	UniRef90_A0A7J7A3I7	FALSE	
+zca_aus	CX1_17	stack only		chr8	5613674	5616328	jg13787.t1	72	transmembrane protein 199-like isoform X1	Biogenesis of lysosome-related organelles complex 1 subunit 5	UniRef90_D6W8A4	FALSE	
+zca_aus	CX1_17	stack only		chr8	5620705	5625517	jg13788.t1	63	NA	NA	NA	FALSE	
+zca_aus	CX1_17	stack only		chr8	5632111	5634008	jg13789.t1	54	uncharacterized protein LOC111425341	uncharacterized protein LOC108743575	UniRef90_A0A7F5RFD4	FALSE	
+zca_aus	CX1_17	stack only		chr8	5635394	5642623	jg13790.t1	46	leucine-rich repeats and immunoglobulin-like domains protein 3	Immunoglobulin	UniRef90_A0A0T6BC00	FALSE	
+zca_aus	CX1_17	stack only		chr8	5643883	5645616	jg13791.t1	43	uncharacterized protein LOC111425344 isoform X1	Uncharacterized protein	UniRef90_A0A1Y1K5K4	FALSE	
+zca_aus	CX1_17	stack only		chr8	5647576	5649789	jg13792.t1	39	SKI family transcriptional corepressor 2 isoform X2	Ski Sno and/or c-SKI SMAD bind domain containing protein	UniRef90_A0A482WA92	FALSE	
+zca_aus	CX1_17	stack only		chr8	5660105	5668336	jg13793.t1	20	small conductance calcium-activated potassium channel protein isoform X2	Small conductance calcium-activated potassium channel protein-like Protein	UniRef90_D6W6Z2	FALSE	
+zca_aus	CX1_17	stack only		chr8	5668834	5671683	jg13794.t1	17	NA	NA	NA	FALSE	
+zca_aus	CX1_17	stack only		chr8	5672740	5673231	jg13795.t1	15	NA	NA	NA	FALSE	
+zca_aus	CX1_17	stack only		chr8	5680375	5683586	jg13796.t1	5	short stature homeobox protein-like	Uncharacterized protein	UniRef90_A0A834HWP9	FALSE	homeobox / Hox genes
+zca_aus	CX1_17	stack only		chr8	5684181	5684801	jg13797.t1	4	loricrin-like	(diamondback moth) hypothetical protein	UniRef90_A0A811W566	FALSE	
+zca_aus	CX1_17	stack only		chr8	5685874	5687162	jg13798.t1	1	electron transfer flavoprotein subunit alpha, mitochondrial	Electron transfer flavoprotein subunit alpha	UniRef90_D6W6F9	FALSE	
+zca_aus	CX1_17	stack only		chr8	5687895	5689346	jg13799.t1	0	toll-like receptor 6	AGAP007060-PA-like protein	UniRef90_A0A084WJR5	FALSE	
+zca_aus	CX1_17	stack only		chr8	5689565	5691032	jg13800.t1	1	protein artichoke-like	Insulin-like growth factor-binding protein complex acid labile subunit (Fragment)	UniRef90_A0A087TMU5	FALSE	
+zca_aus	CX1_17	stack only		chr8	5694528	5695265	jg13801.t1	6	fork head domain-containing protein FD4-like	Fork-head domain-containing protein	UniRef90_A0A5N4AU37	FALSE	
+zca_aus	CX1_17	stack only		chr8	5713227	5713820	jg13802.t1	25	uncharacterized protein LOC111428940	putative nuclease HARBI1	UniRef90_A0A6J2X3T8	TRUE	
+zca_aus	CX1_17	stack only		chr8	5738693	5739691	jg13803.t1	50	forkhead box protein B1-like	Fork-head domain-containing protein	UniRef90_A0A7J6ZHS2	FALSE	
+zca_aus	CX1_17	stack only		chr8	5741722	5745821	jg13804.t1	53	uncharacterized protein LOC111425505	uncharacterized protein LOC115888478	UniRef90_A0A6J2YMM3	FALSE	
+zca_aus	CX1_17	stack only		chr8	5747931	5748518	jg13805.t1	60	uncharacterized protein LOC111425539	Uncharacterized protein (Fragment)	UniRef90_A0A482W334	FALSE	
+zca_aus	CX1_17	stack only		chr8	5748682	5749289	jg13806.t1	60	uncharacterized protein LOC111425538	Uncharacterized protein (Fragment)	UniRef90_A0A0T6ASI0	FALSE	
+zca_aus	CX1_17	stack only		chr8	5751856	5752629	jg13807.t1	63	dihydropteridine reductase	Hypothetical protein	UniRef90_A0A7R8UK67	FALSE	
+zca_aus	CX1_17	stack only		chr8	5757174	5758489	jg13808.t1	69	coiled-coil domain-containing protein R3HCC1L isoform X2	Uncharacterized protein	UniRef90_A0A0T6AXB6	FALSE	
+zca_aus	CX1_17	stack only		chr8	5759521	5760943	jg13809.t1	71	uncharacterized protein LOC111425203	Uncharacterized protein	UniRef90_A0A482VCM2	FALSE	
+zca_aus	CX1_17	stack only		chr8	5763912	5765393	jg13810.t1	76	serine protease inhibitor 77Ba-like	SERPIN domain-containing protein	UniRef90_A0A0T6AXN2	FALSE	
+zca_aus	CX1_17	stack only		chr8	5766734	5767758	jg13811.t1	78	alpha-soluble NSF attachment protein	Soluble NSF attachment protein-like Protein	UniRef90_D6W780	FALSE	
+zca_aus	CX1_17	stack only		chr8	5771539	5780513	jg13812.t1	83	protein capicua homolog isoform X4	Capicua	UniRef90_D6W6A1	FALSE	
+zca_aus	CX1_17	stack only		chr8	5782259	5786521	jg13813.t1	94	uncharacterized protein LOC111425182	Uncharacterized protein	UniRef90_A0A0T6AXH0	FALSE	
+zca_aus	CX1_17	stack only		chr8	5787385	5790138	jg13814.t1	99	polycomb group RING finger protein 3	RING-type domain-containing protein	UniRef90_A0A7J7A5X9	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16090572	16104272	jg14415.t1	89	NA	NA	NA	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16111557	16113711	jg14416.t1	79	uncharacterized protein LOC111423464, partial	Uncharacterized protein (Fragment)	UniRef90_A0A1Y1N228	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16127167	16130148	jg14417.t1	63	uncharacterized protein LOC111420084	Golgin subfamily a member 4-like protein	UniRef90_A0A0J7KSA7	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16134588	16135238	jg14418.t1	58	uncharacterized protein LOC111420145	Endonuclease	UniRef90_A0A653C1L0	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16135247	16136038	jg14419.t1	57	uncharacterized protein LOC111415413	Endonuclease	UniRef90_A0A653C1L0	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16136097	16136642	jg14420.t1	56	uncharacterized protein LOC111420145	Endonuclease	UniRef90_A0A653C1L0	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16142973	16148762	jg14421.t1	44	uncharacterized protein LOC111416181	uncharacterized protein LOC115880147 isoform X2	UniRef90_A0A6J2XPY5	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16151222	16160946	jg14422.t1	32	uncharacterized protein LOC111414058	Uncharacterized protein	UniRef90_A0A1Y1L2Y9	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16162912	16174327	jg14423.t1	18	uncharacterized protein LOC111417855	CCHC-type domain-containing protein	UniRef90_A0A1Y1KZF6	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16182386	16184597	jg14424.t1	8	protein ALP1-like	DDE Tnp4 domain-containing protein	UniRef90_A0A1B6KHN9	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16196734	16197561	jg14425.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16231274	16231948	jg14426.t1	0	uncharacterized protein LOC111418530	(diamondback moth) hypothetical protein	UniRef90_A0A811WRM2	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16232036	16233274	jg14427.t1	0	uncharacterized protein LOC111418530	Endonuclease (Fragment)	UniRef90_A0A146KQ88	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16250979	16251560	jg14428.t1	0	uncharacterized protein LOC111419351	Uncharacterized protein (Fragment)	UniRef90_V5G8Z6	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16251597	16251839	jg14429.t1	0	uncharacterized protein LOC111419720	Uncharacterized protein	UniRef90_A0A1Y1JVN3	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16259481	16261201	jg14430.t1	0	uncharacterized protein LOC111415968 isoform X2	uncharacterized protein LOC115889088	UniRef90_A0A6J2YLI4	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16264126	16264425	jg14431.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16267167	16267409	jg14432.t1	0	uncharacterized protein LOC111429325	uncharacterized protein LOC114343187	UniRef90_A0A6P7GJH1	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16267167	16268135	jg14432.t2	0	uncharacterized protein LOC111413996	uncharacterized protein LOC114343187	UniRef90_A0A6P7GJH1	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16267476	16268135	jg14432.t3	0	uncharacterized protein LOC111429325	uncharacterized protein LOC114343187	UniRef90_A0A6P7GJH1	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16324290	16326501	jg14433.t1	0	protein ALP1-like	DDE Tnp4 domain-containing protein	UniRef90_A0A1B6KHN9	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16326263	16326879	jg14434.t1	0	transcription factor Adf-1-like	Transcription factor Adf-1-like	UniRef90_A0A6G0VY78	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16331897	16332697	jg14435.t1	0	uncharacterized protein LOC111417309	uncharacterized protein LOC115890338	UniRef90_A0A6J2YT24	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16333027	16336794	jg14436.t1	0	KRAB-A domain-containing protein 2-like	Endonuclease (Fragment)	UniRef90_A0A1Y1K3I2	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16336818	16338053	jg14437.t1	0	NA	(diamondback moth) hypothetical protein	UniRef90_A0A811WKG6	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16364952	16365464	jg14438.t1	0	protein FAM200A-like	SCAN domain-containing protein 3 (Fragment)	UniRef90_A0A087UJ93	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16379743	16380306	jg14439.t1	0	uncharacterized protein LOC111417740	Reverse transcriptase domain-containing protein (Fragment)	UniRef90_D3JL25	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16383008	16387954	jg14440.t1	0	protein ALP1-like isoform X1	DDE Tnp4 domain-containing protein	UniRef90_A0A6A4JNM0	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16389112	16395096	jg14441.t1	0	NA	NA	NA	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16396894	16400019	jg14442.t1	4	zinc finger MYM-type protein 1-like	Dimer_Tnp_hAT domain-containing protein (Fragment)	UniRef90_A0A151IJP8	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16413423	16414265	jg14443.t1	20	uncharacterized protein LOC111420776	THAP-type domain-containing protein	UniRef90_J9KVC7	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16414325	16426978	jg14444.t1	21	uncharacterized protein LOC111417835	THAP-type domain-containing protein	UniRef90_J9LFR4	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16453847	16455013	jg14445.t1	61	uncharacterized protein LOC111421595	uncharacterized protein LOC115889571	UniRef90_A0A6J2YQD7	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16469282	16475243	jg14446.t1	76	uncharacterized protein LOC111422075, partial	DUF5641 domain-containing protein	UniRef90_A0A5N4B5D9	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16483877	16484797	jg14447.t1	91	LOW QUALITY PROTEIN: uncharacterized protein LOC111418981	Uncharacterized protein	UniRef90_X1WUB5	FALSE	
+zca_aus	CX1_18	suggestive (local score 95 %)		chr8	16487152	16492908	jg14448.t1	94	uncharacterized protein LOC111420342	Endonuclease	UniRef90_D7GXP0	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8457575	8478953	jg5684.t1	85	glutamate receptor ionotropic, NMDA 2B isoform X5	Uncharacterized protein	UniRef90_A0A834IMP1	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8508732	8509115	jg5685.t1	55	NA	NA	NA	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8515873	8516133	jg5686.t1	48	NA	NA	NA	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8524417	8524899	jg5687.t1	39	NA	NA	NA	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8526103	8530273	jg5688.t1	33	glutamate receptor ionotropic, NMDA 2B isoform X2	Uncharacterized protein	UniRef90_U4UQH9	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8529797	8530273	jg5688.t2	33	glutamate receptor ionotropic, NMDA 2B isoform X2	Uncharacterized protein	UniRef90_U4UQH9	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8541629	8543246	jg5689.t1	21	NA	NA	NA	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8548798	8549579	jg5690.t1	14	NA	NA	NA	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8555827	8556237	jg5692.t1	8	NA	TTF-type domain-containing protein	UniRef90_A0A2A4JN11	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8554326	8605235	jg5691.t1	0	GTP-binding protein Rhes isoform X2	Ras-like protein 3	UniRef90_D6WGV4	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8615563	8615919	jg5693.t1	43	histone-lysine N-methyltransferase SETMAR-like	DDE_3 domain-containing protein	UniRef90_A0A4Y2Q093	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8626344	8636657	jg5694.t1	54	kinesin-like protein KIF12	Kinesin-like protein	UniRef90_A0A7J6ZYH9	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8636679	8640009	jg5695.t1	64	NA	NA	NA	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8642206	8643935	jg5696.t1	70	U4/U6.U5 tri-snRNP-associated protein 2	Uncharacterized protein	UniRef90_A0A7J7AVH7	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8650722	8651786	jg5697.t1	78	casein kinase II subunit alpha-like	Protein kinase domain-containing protein	UniRef90_A0A7J7A0D6	FALSE	clock genes (timeless, period, clock, CK2)
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8659801	8661174	jg5698.t1	87	odorant receptor 49b-like	Odorant receptor	UniRef90_A0A411HR50	FALSE	odorant receptors
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8661402	8662454	jg5699.t1	89	NA	NA	NA	FALSE	
+zca_usa	CX2_01	suggestive (local score 95 %)		chr1	8670633	8682251	jg5700.t1	98	uncharacterized protein LOC111426876	AXH domain-containing protein	UniRef90_A0A0T6B7R9	FALSE	
+zca_usa	CX2_02	stack only		chr1	11458898	11459242	jg5873.t1	56	NA	NA	NA	FALSE	
+zca_usa	CX2_02	stack only		chr1	11485879	11486484	jg5874.t1	28	protein ALP1-like	Protein ANTAGONIST OF LIKE HETEROCHROMATIN PROTEIN 1-like	UniRef90_A0A6G0VSI8	FALSE	
+zca_usa	CX2_02	stack only		chr1	11548811	11550543	jg5875.t1	12	uncharacterized protein LOC111420515	WS_DGAT_C domain-containing protein	UniRef90_A0A0T6AVU5	FALSE	
+zca_usa	CX2_03	suggestive (local score 95 %)		chr1	14664493	14691230	jg6031.t1	58	NA	NA	NA	FALSE	
+zca_usa	CX2_03	suggestive (local score 95 %)		chr1	14691281	14703071	jg6032.t1	47	NA	NA	NA	FALSE	
+zca_usa	CX2_03	suggestive (local score 95 %)		chr1	14704086	14705893	jg6033.t1	44	NA	NA	NA	FALSE	
+zca_usa	CX2_03	suggestive (local score 95 %)		chr1	14714827	14768317	jg6034.t1	0	potassium channel subfamily T member 2 isoform X4	Potassium channel subfamily T member 1-like Protein	UniRef90_A0A139WM47	FALSE	
+zca_usa	CX2_03	suggestive (local score 95 %)		chr1	14769490	14769930	jg6035.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_03	suggestive (local score 95 %)		chr1	14784386	14784789	jg6036.t1	0	zinc finger BED domain-containing protein 4-like	Zinc finger BED domain-containing protein 4	UniRef90_A0A4C1VMR6	FALSE	
+zca_usa	CX2_03	suggestive (local score 95 %)		chr1	14907901	14913547	jg6037.t1	81	uncharacterized protein LOC111416786	RNA binding protein (Fragment)	UniRef90_A0A0T6BCS7	FALSE	
+zca_usa	CX2_03	suggestive (local score 95 %)		chr1	14924025	14939376	jg6038.t1	97	NA	NA	NA	FALSE	
+zca_usa	CX2_04	stack only		chr1	16908831	16909274	jg6102.t1	94	NA	NA	NA	FALSE	
+zca_usa	CX2_04	stack only		chr1	16930922	16964426	jg6103.t1	39	protein bric-a-brac 1-like isoform X4	HTH psq-type domain-containing protein	UniRef90_A0A0T6BFJ0	FALSE	
+zca_usa	CX2_04	stack only		chr1	16985489	16994413	jg6104.t1	9	NA	NA	NA	FALSE	
+zca_usa	CX2_04	stack only		chr1	17010839	17011228	jg6105.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_04	stack only		chr1	17014291	17014896	jg6106.t1	0	NA	Retrovirus-related Pol polyprotein from transposon TNT 1-94 (Fragment)	UniRef90_E1ZV45	TRUE	
+zca_usa	CX2_04	stack only		chr1	17029048	17101628	jg6107.t1	1	ankyrin repeat domain-containing protein 33B-like	Uncharacterized protein	UniRef90_A0A7J7BIR8	FALSE	
+zca_usa	CX2_04	stack only		chr1	17122133	17130480	jg6108.t1	94	dnaJ homolog subfamily C member 22	DnaJ homolog subfamily C member 22	UniRef90_A0A6P7FU67	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18315870	18317111	jg6145.t1	97	NA	NA	NA	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18315870	18333715	jg6145.t2	80	NA	NA	NA	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18344359	18345609	jg6146.t1	68	tubulin delta chain-like	Delta-tubulin	UniRef90_A0A0T6BE13	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18346841	18347062	jg6147.t1	67	NA	NA	NA	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18355523	18356154	jg6148.t1	58	NA	uncharacterized protein LOC108733156	UniRef90_A0A7F5RMB4	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18372851	18376225	jg6149.t1	38	SCY1-like protein 2	SCY1-like protein 2	UniRef90_A0A139WL81	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18417216	18432568	jg6150.t1	0	uncharacterized protein LOC111418530	Endonuclease	UniRef90_A0A6P7UD01	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18450189	18458283	jg6151.t1	0	SCY1-like protein 2	SCY1-like protein 2	UniRef90_A0A7F5RLY1	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18470974	18471327	jg6152.t1	0	uncharacterized protein LOC111414058	Uncharacterized protein (Fragment)	UniRef90_E9IWF1	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18471469	18472353	jg6153.t1	0	uncharacterized protein LOC111414058	CCHC-type domain-containing protein	UniRef90_T1HWV4	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18472791	18473147	jg6154.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18502880	18504178	jg6155.t1	0	uncharacterized protein LOC111419710, partial	probable serine/threonine-protein kinase DDB_G0276461	UniRef90_A0A6J2YGM5	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18504397	18505008	jg6156.t1	0	NA	uncharacterized protein LOC115876156	UniRef90_A0A6J2X938	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18511096	18519383	jg6157.t1	0	uncharacterized protein LOC111422075, partial	DUF5641 domain-containing protein	UniRef90_A0A5N4B5D9	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18546030	18546880	jg6158.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18557357	18570270	jg6159.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18575699	18576040	jg6160.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18589733	18590390	jg6161.t1	0	transmembrane protease serine 9-like	Chymotrypsin-1 (Fragment)	UniRef90_V5GWZ3	FALSE	digestive serine proteases (trypsin, chymotrypsin)
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18595785	18596823	jg6162.t1	0	transmembrane protease serine 9-like	Peptidase S1 domain-containing protein	UniRef90_A0A5N4B504	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18597978	18599011	jg6163.t1	0	transmembrane protease serine 9-like	Serine protease P41	UniRef90_D6WIP2	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18608819	18609912	jg6164.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18650167	18651927	jg6165.t1	15	NA	NA	NA	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18652225	18667526	jg6166.t1	17	tubulin gamma-1 chain-like	Tubulin gamma chain	UniRef90_D2A474	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18668089	18677251	jg6167.t1	33	catalase	Catalase	UniRef90_A0A482VSU8	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18685313	18685591	jg6168.t1	50	NA	NA	NA	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18685851	18686297	jg6169.t1	51	histone-lysine N-methyltransferase SETMAR-like	Transposable element Tc3 transposase-like Protein	UniRef90_D6W8R7	TRUE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18688510	18691938	jg6170.t1	53	NA	NA	NA	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18697956	18698822	jg6171.t1	63	fumarate hydratase, mitochondrial-like	Fumarate hydratase (Fragment)	UniRef90_A0A171A4V3	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18697956	18699476	jg6171.t2	63	fumarate hydratase, mitochondrial-like	Fumarate hydratase	UniRef90_A0A7E4SBP2	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18713387	18721866	jg6172.t1	78	deformed epidermal autoregulatory factor 1	Uncharacterized protein	UniRef90_A0A0T6BI46	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18727685	18729094	jg6173.t1	92	uncharacterized protein LOC111422778	NodB homology domain-containing protein	UniRef90_A0A0T6B3I1	FALSE	
+zca_usa	CX2_05	canonical (local score 99 %)		chr1	18734477	18735103	jg6174.t1	99	NA	NA	NA	FALSE	
+zca_usa	CX2_06	stack only		chr1	19857575	19859509	jg6217.t1	94	NA	NA	NA	FALSE	
+zca_usa	CX2_06	stack only		chr1	19861536	19867863	jg6218.t2	86	NA	NA	NA	FALSE	
+zca_usa	CX2_06	stack only		chr1	19866751	19867863	jg6218.t1	86	NA	NA	NA	FALSE	
+zca_usa	CX2_06	stack only		chr1	19869306	19870501	jg6219.t1	83	NA	NA	NA	FALSE	
+zca_usa	CX2_06	stack only		chr1	19871104	19872339	jg6220.t1	81	NA	NA	NA	FALSE	
+zca_usa	CX2_06	stack only		chr1	19876985	19877521	jg6221.t1	76	2-(3-amino-3-carboxypropyl)histidine synthase subunit 1-like	2-(3-amino-3-carboxypropyl)histidine synthase subunit 1	UniRef90_A0A0T6B9B4	FALSE	
+zca_usa	CX2_06	stack only		chr1	19884543	19886318	jg6222.t1	67	NA	NA	NA	FALSE	
+zca_usa	CX2_06	stack only		chr1	19919566	19929919	jg6223.t1	24	vanin-like protein 1	CN hydrolase domain-containing protein (Fragment)	UniRef90_A0A0T6BBB0	FALSE	
+zca_usa	CX2_06	stack only		chr1	19938270	19938512	jg6224.t1	15	NA	NA	NA	FALSE	
+zca_usa	CX2_06	stack only		chr1	19939536	19942543	jg6225.t1	11	uncharacterized protein LOC111415502	Tyr recombinase domain-containing protein (Fragment)	UniRef90_A0A1Y1NLW8	FALSE	
+zca_usa	CX2_06	stack only		chr1	19943672	19944010	jg6226.t1	10	uncharacterized protein LOC111424633	Uncharacterized protein	UniRef90_A0A2P8YTC2	FALSE	
+zca_usa	CX2_06	stack only		chr1	19944650	19945243	jg6227.t1	8	uncharacterized protein LOC111420145	DUF5641 domain-containing protein (Fragment)	UniRef90_A0A1Y1N213	FALSE	
+zca_usa	CX2_06	stack only		chr1	19952645	19957724	jg6228.t1	0	NA	Myosuppressin	UniRef90_D7EIL9	FALSE	
+zca_usa	CX2_06	stack only		chr1	19986010	19986518	jg6229.t1	21	NA	NA	NA	FALSE	
+zca_usa	CX2_06	stack only		chr1	20016329	20018263	jg6230.t1	51	major heat shock 70 kDa protein Ba, partial	Heat shock protein 68-like Protein	UniRef90_D6WT72	FALSE	heat-shock proteins (Hsp70/90, sHSP, Grp94)
+zca_usa	CX2_06	stack only		chr1	20022109	20024043	jg6231.t1	57	NA	NA	NA	FALSE	
+zca_usa	CX2_06	stack only		chr1	20033894	20034810	jg6232.t1	69	acyl-protein thioesterase 1-like	Hydrolase	UniRef90_A0A0T6B8R5	FALSE	
+zca_usa	CX2_06	stack only		chr1	20036679	20036918	jg6233.t1	71	NA	NA	NA	FALSE	
+zca_usa	CX2_06	stack only		chr1	20046105	20061092	jg6234.t1	81	ribonucleases P/MRP protein subunit POP1	Uncharacterized protein	UniRef90_A0A7J6Z4W4	FALSE	
+zca_usa	CX2_07	stack only		chr1	33136694	33137272	jg6790.t1	99	NA	NA	NA	FALSE	
+zca_usa	CX2_07	stack only		chr1	33167797	33191177	jg6791.t1	45	methyltransferase-like protein 9	Uncharacterized protein	UniRef90_A0A653CGL6	FALSE	
+zca_usa	CX2_07	stack only		chr1	33220970	33221326	jg6792.t1	15	NA	NA	NA	FALSE	
+zca_usa	CX2_07	stack only		chr1	33263727	33264305	jg6793.t1	28	NA	NA	NA	FALSE	
+zca_usa	CX2_07	stack only		chr1	33264359	33287256	jg6794.t1	28	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7570360	7570866	jg10022.t1	96	protein doublesex-like	Doublesex male-specific isoform	UniRef90_K9L352	FALSE	doublesex
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7580913	7588921	jg10023.t1	78	homeobox protein prospero isoform X2	Prospero	UniRef90_D6WUC4	FALSE	homeobox / Hox genes
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7588933	7628142	jg10024.t1	39	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7637554	7637790	jg10025.t1	29	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7686792	7687070	jg10026.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7718515	7720054	jg10027.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7729990	7736700	jg10028.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7737834	7738299	jg10029.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7738874	7739523	jg10030.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7740931	7741562	jg10031.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7742531	7743118	jg10032.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7746071	7746719	jg10033.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7803512	7808128	jg10034.t1	57	dihydrolipoyllysine-residue succinyltransferase component of 2-oxoglutarate dehydrogenase complex, mitochondrial	Dihydrolipoyllysine-residue succinyltransferase component of 2-oxoglutarate dehydrogenase complex, mitochondrial	UniRef90_A0A0T6BAH9	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7809019	7810479	jg10035.t1	62	probable methyltransferase-like protein 15 homolog	Putative methyltransferase-like protein 15 homolog	UniRef90_D6WUC0	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7814148	7817052	jg10036.t1	68	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7819329	7823525	jg10037.t1	73	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7825511	7825778	jg10038.t1	79	uncharacterized protein LOC111422805	Uncharacterized protein	UniRef90_A0A653BM23	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7827804	7836743	jg10039.t1	81	NA	NA	NA	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7836921	7837180	jg10040.t1	90	protein Asterix-like isoform X2	Uncharacterized protein	UniRef90_A0A653BVH7	FALSE	
+zca_usa	CX2_08	suggestive (local score 95 %)		chr7	7843421	7846244	jg10041.t1	97	protein bunched, class 2/F/G isoform-like isoform X1	Bunched, class 2/F/G isoform	UniRef90_A0A482VHU6	FALSE	
+zca_usa	CX2_09	canonical (local score 99 %)		chr7	11466580	11470540	jg10388.t1	81	NA	NA	NA	FALSE	
+zca_usa	CX2_09	canonical (local score 99 %)		chr7	11516931	11521836	jg10389.t1	30	NA	NA	NA	FALSE	
+zca_usa	CX2_09	canonical (local score 99 %)		chr7	11617716	11618120	jg10390.t1	56	uncharacterized protein LOC111420901	Uncharacterized protein	UniRef90_A0A834I022	FALSE	
+zca_usa	CX2_09	canonical (local score 99 %)		chr7	11628196	11629168	jg10391.t1	66	NA	NA	NA	FALSE	
+zca_usa	CX2_09	canonical (local score 99 %)		chr7	11640799	11677421	jg10392.t1	79	NA	NA	NA	FALSE	
+zca_usa	CX2_10	stack only		chr7	36088895	36089872	jg11648.t1	79	potassium/sodium hyperpolarization-activated cyclic nucleotide-gated channel 2-like	potassium/sodium hyperpolarization-activated cyclic nucleotide-gated channel 2-like	UniRef90_A0A6J2X1T8	FALSE	
+zca_usa	CX2_10	stack only		chr7	36092430	36093095	jg11649.t1	76	uncharacterized protein LOC111415500	Glycine--tRNA ligase	UniRef90_A0A653CCV3	FALSE	
+zca_usa	CX2_10	stack only		chr7	36093179	36096555	jg11650.t1	72	uncharacterized protein K02A2.6-like	Endonuclease (Fragment)	UniRef90_A0A2S2PQ10	FALSE	
+zca_usa	CX2_10	stack only		chr7	36105416	36110619	jg11651.t1	58	uncharacterized protein LOC111414763	uncharacterized protein LOC115890777	UniRef90_A0A6J2YUV8	FALSE	
+zca_usa	CX2_10	stack only		chr7	36115874	36116272	jg11652.t1	53	NA	NA	NA	FALSE	
+zca_usa	CX2_10	stack only		chr7	36116501	36116869	jg11653.t1	52	NA	NA	NA	FALSE	
+zca_usa	CX2_10	stack only		chr7	36182872	36183204	jg11654.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_10	stack only		chr7	36226997	36227272	jg11655.t1	28	NA	NA	NA	FALSE	
+zca_usa	CX2_10	stack only		chr7	36234801	36251027	jg11656.t1	35	NA	NA	NA	FALSE	
+zca_usa	CX2_10	stack only		chr7	36252196	36426158	jg11657.t1	53	NA	NA	NA	FALSE	
+zca_usa	CX2_11	suggestive (local score 95 %)		chr8	8879965	8904730	jg14067.t1	67	tyrosine-protein phosphatase 99A isoform X3	Down syndrome cell adhesion molecule-like protein Dscam2	UniRef90_A0A139WNY5	FALSE	
+zca_usa	CX2_11	suggestive (local score 95 %)		chr8	8921875	9030469	jg14068.t1	0	uncharacterized protein LOC111413892	uncharacterized protein LOC108733760	UniRef90_A0A7F5RI27	FALSE	
+zca_usa	CX2_11	suggestive (local score 95 %)		chr8	9054428	9065297	jg14069.t1	59	endoplasmic reticulum aminopeptidase 1-like isoform X6	Uncharacterized protein	UniRef90_A0A5N4AVP7	FALSE	
+zca_usa	CX2_11	suggestive (local score 95 %)		chr8	9068227	9101336	jg14070.t2	72	segmentation protein capncollar isoform X3	Segmentation protein capncollar-like Protein	UniRef90_A0A139WNK9	FALSE	
+zca_usa	CX2_11	suggestive (local score 95 %)		chr8	9068227	9116794	jg14070.t1	72	segmentation protein capncollar isoform X1	Segmentation protein capncollar-like Protein	UniRef90_A0A139WNK9	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4631418	4633155	jg830.t1	88	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4641737	4642111	jg831.t1	79	histone H2A-like	Histone H2A	UniRef90_D7GYF1	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4642425	4642796	jg832.t1	79	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4653246	4653722	jg833.t1	68	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4654854	4655726	jg834.t1	66	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4657587	4658974	jg835.t1	63	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4670107	4671165	jg836.t1	50	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4673889	4674176	jg837.t1	47	NA	Uncharacterized protein	UniRef90_A0A7J6ZG94	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4684722	4685507	jg838.t1	36	NA	uncharacterized protein LOC115878935	UniRef90_A0A6J2XL61	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4685568	4686856	jg839.t1	35	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4733573	4741637	jg840.t1	0	uncharacterized protein LOC111417713	Uncharacterized protein	UniRef90_A0A1Y1N893	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4742717	4746141	jg841.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4747913	4748230	jg842.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4748806	4750716	jg843.t1	0	uncharacterized protein LOC111415749 isoform X2	Uncharacterized protein	UniRef90_A0A7J7AFS7	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4754985	4755303	jg844.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4756074	4756516	jg845.t1	0	myb/SANT-like DNA-binding domain-containing protein 4	Regulatory protein zeste	UniRef90_B4K5I9	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4757223	4759196	jg846.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4759610	4766017	jg847.t1	0	protein ANTAGONIST OF LIKE HETEROCHROMATIN PROTEIN 1-like	DDE Tnp4 domain-containing protein	UniRef90_A0A6G0T5C7	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4782743	4782994	jg848.t1	0	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4789837	4790262	jg849.t1	2	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4792022	4792681	jg850.t1	4	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4798133	4802500	jg851.t1	10	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4836449	4837839	jg852.t1	49	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4843578	4846452	jg853.t1	56	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4849770	4850676	jg854.t1	62	NA	NA	NA	FALSE	
+zca_usa	CX2_12	canonical (local score 99 %)		chr11	4861067	4861677	jg855.t1	73	uncharacterized protein LOC111419132	uncharacterized protein LOC115887707	UniRef90_A0A6J2YIE0	FALSE	
+zca_usa	CX2_13	stack only		chr11	30619144	30624542	jg2585.t1	91	NA	NA	NA	FALSE	
+zca_usa	CX2_13	stack only		chr11	30624922	30627509	jg2586.t1	88	NA	NA	NA	FALSE	
+zca_usa	CX2_13	stack only		chr11	30633593	30638768	jg2587.t1	77	NA	NA	NA	FALSE	
+zca_usa	CX2_13	stack only		chr11	30639080	30645259	jg2588.t1	70	NA	NA	NA	FALSE	
+zca_usa	CX2_13	stack only		chr11	30646025	30651710	jg2589.t1	64	calumenin	HLH domain-containing protein	UniRef90_A0A0T6B3A3	FALSE	
+zca_usa	CX2_13	stack only		chr11	30658410	30659142	jg2590.t1	56	NA	NA	NA	FALSE	
+zca_usa	CX2_13	stack only		chr11	30659405	30660060	jg2591.t1	55	signal peptidase complex subunit 3	Death domain-containing protein	UniRef90_A0A7J6YNX5	FALSE	
+zca_usa	CX2_13	stack only		chr11	30660415	30661132	jg2592.t1	54	NA	NA	NA	FALSE	
+zca_usa	CX2_13	stack only		chr11	30677022	30678754	jg2593.t1	37	NA	NA	NA	FALSE	
+zca_usa	CX2_13	stack only		chr11	30725125	30725535	jg2594.t1	10	NA	NA	NA	FALSE	

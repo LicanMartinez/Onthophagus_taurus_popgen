@@ -1,0 +1,11 @@
+"stage","question","level","populations","n_pops","n_individuals","sample_sizes","n_loci"
+"R1","native-range topology","country","Spain/France/Italy",3,51,"10/11/30",7081
+"R2","source of the Australian invasion","country","Spain/France/Italy/Australia",4,89,"10/11/30/38",8534
+"R3","source of the North American invasion","country","Spain/France/Italy/Australia/USA",5,192,"10/11/30/38/103",9735
+"R4w","source of Australia_West","metapop","Italy/Spain/Australia_West/Australia_East/Australia_Canberra",5,78,"30/10/10/18/10",8396
+"R4e","source of Australia_East","metapop","Italy/Spain/Australia_West/Australia_East/Australia_Canberra",5,78,"30/10/10/18/10",8396
+"R4c","source of Australia_Canberra","metapop","Italy/Spain/Australia_West/Australia_East/Australia_Canberra",5,78,"30/10/10/18/10",8396
+"R4j","joint topology of the three Australian demes","metapop","Italy/Australia_West/Australia_East/Australia_Canberra",4,68,"30/10/18/10",7083
+"R4.1","joint Australian topology (canonical)","metapop","Italy/Spain/Australia_West/Australia_East/Australia_Canberra",5,78,"30/10/10/18/10",8396
+"R4b","introductions within North America","metapop","Italy/USA_Florida/USA_east/USA_midWest",4,133,"30/10/43/50",6559
+"R5","internal structure of the North American invasion","metapop","Australia/USA_Florida/USA_east/USA_midWest",4,141,"38/10/43/50",6610

@@ -1,0 +1,15 @@
+Branch	Peak	Chr	Window (Mb)	Local score	Level	Genes	Literature candidates	Frequency (It / Au / NA)
+Australia	A1	5†	1.99–2.98	3.8	95%	101	–	0.59 / 1.00 / 1.00
+Australia	A2	5†	3.37–3.65	4.0	95%	54	Tret1-like trehalose transporter; trypsin α-3-like; chymotrypsin-like elastase 2A	0.10 / 0.54 / 0.14
+Australia	A3	5†	8.54–10.59	5.0	99%	153	Hsp70 B2-like; odorant receptor Or92a-like	0.52 / 1.00 / 0.99
+Australia	A4	5†	10.87–12.29	5.3	99%	71	–	0.51 / 1.00 / 0.99
+Australia	A5	5†	12.32–14.54	4.6	99%	58	homeobox unc-4-like	–
+Australia	A6	7	24.26–26.90	9.6	99%	80	JHAMT-like ×2; esterase B1-like ×3 (24.6 Mb); KICSTOR kaptin-like (26.6 Mb)	0.28 / 0.64 / 0.08
+Australia	A7	8 (X)	15.85–16.49	4.1	95%	51	–	0.07 / 0.31 / 0.04
+North America	N1	1	8.44–8.71	4.7	95%	18	casein kinase II α (CK2α); odorant receptor Or49b-like	0.27 / 0.19 / 0.72
+North America	N2	1	14.61–14.92	5.1	95%	10	–	0.12 / 0.19 / 0.66
+North America	N3	1	18.19–18.88	6.3	99%	48	transmembrane serine protease 9-like	0.15 / 0.15 / 0.63
+North America	N4	7	7.57–7.83	4.4	95%	18	doublesex (5′ exon); homeobox prospero	0.06 / 0.14 / 0.42
+North America	N5	7	11.39–11.69	5.4	99%	26	odorant receptor Or30a-like ×2	0.11 / 0.24 / 0.75
+North America	N6	8 (X)	8.82–9.12	3.7	95%	7	–	0.03 / 0.14 / 0.70
+North America	N7	11	4.52–4.97	5.8	99%	53	–	0.07 / 0.09 / 0.68

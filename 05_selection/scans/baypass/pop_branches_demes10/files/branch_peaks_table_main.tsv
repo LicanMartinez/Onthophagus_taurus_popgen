@@ -1,0 +1,17 @@
+id	country	region	tier	local_score	n_genes	n_top_rad_snps	literature_genes	rna_supported_genes
+A1	Australia	chr5:1.99-2.98 Mb	95 %	3.82	101	3	""	""
+A2	Australia	chr5:3.37-3.65 Mb	95 %	4.03	54	1	facilitated trehalose transporter Tret1-like (jg12217); chymotrypsin-like elastase family member 2A (jg12232); trypsin alpha-3-like (jg12239)	jg12241; jg12242
+A3	Australia	chr5:8.54-10.59 Mb	99 %	4.98	153	4	heat shock protein 70 B2-like (jg12926); putative odorant receptor 92a, partial (jg12997)	jg12922 (uncharacterized protein LOC111421425)
+A4	Australia	chr5:10.87-12.29 Mb	99 %	5.32	71	2	""	""
+A5	Australia	chr5:12.32-14.54 Mb	99 %	4.55	58	0	homeobox protein unc-4-like (jg13150)	""
+A6	Australia	chr7:24.26-26.90 Mb	99 %	9.57	80	16	juvenile hormone acid O-methyltransferase-like (jg11129); juvenile hormone acid O-methyltransferase-like (jg11131); esterase B1-like (jg11132); esterase B1-like (jg11133); esterase B1-like (jg11135); KICSTOR complex protein kaptin-like (jg11160)	jg11127; jg11148; jg11161
+A6b	Australia	chr7:26.45-26.77 Mb	99 %		25	6	KICSTOR complex protein kaptin-like (jg11160)	jg11148; jg11161
+A7	Australia	chr8:15.85-16.49 Mb	95 %	4.07	51	1	""	""
+N1	North America	chr1:8.44-8.71 Mb	95 %	4.69	18	5	casein kinase II subunit alpha-like (jg5697); odorant receptor 49b-like (jg5698)	""
+N2	North America	chr1:14.61-14.92 Mb	95 %	5.11	10	2	""	""
+N3	North America	chr1:18.19-18.88 Mb	99 %	6.31	48	4	transmembrane protease serine 9-like (jg6161)	""
+N4	North America	chr7:7.57-7.83 Mb	95 %	4.42	18	3	protein doublesex-like (jg10022); homeobox protein prospero (jg10023)	""
+N4b	North America	chr7:7.50-7.60 Mb	95 %		5	1	protein doublesex-like (jg10020); protein doublesex-like (jg10022); homeobox protein prospero (jg10023)	""
+N5	North America	chr7:11.39-11.69 Mb	99 %	5.36	26	3	odorant receptor 30a-like (jg10395); odorant receptor 30a-like (jg10396)	""
+N6	North America	chr8:8.82-9.12 Mb	95 %	3.67	7	2	""	""
+N7	North America	chr11:4.52-4.97 Mb	99 %	5.79	53	5	""	""

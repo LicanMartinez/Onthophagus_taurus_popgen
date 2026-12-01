@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite this repository and the associated manuscript."
+title: "Migration History and Genomic Signals of Adaptation in Two Serial Invasions of the Bull-Headed Dung Beetle, Onthophagus taurus — Analysis Code"
+type: software
+authors:
+  - family-names: "Martínez"
+    given-names: "Lican E."
+    email: "lican.e.martinez@comahue-conicet.gob.ar"
+    affiliation: "Instituto de Investigaciones en Biodiversidad y Medioambiente (INIBIOMA), CONICET–Universidad Nacional del Comahue, Bariloche, Argentina"
+  - family-names: "Macagno"
+    given-names: "Anna L. M."
+    email: "amacagno@iu.edu"
+    affiliation: "Biostatistics Consulting Center, School of Public Health & Department of Biology, Indiana University, Bloomington, IN, USA"
+  - family-names: "Moczek"
+    given-names: "Armin P."
+    email: "armin@iu.edu"
+    affiliation: "Department of Biology, Indiana University, Bloomington, IN, USA"
+  - family-names: "Zattara"
+    given-names: "Eduardo E."
+    email: "ezattara@comahue-conicet.gob.ar"
+    affiliation: "Instituto de Investigaciones en Biodiversidad y Medioambiente (INIBIOMA), CONICET–Universidad Nacional del Comahue, Bariloche, Argentina; Department of Biology, Indiana University, Bloomington, IN, USA"
+repository-code: "https://github.com/LicanMartinez/Onthophagus_taurus_popgen"
+keywords:
+  - "Onthophagus taurus"
+  - "population genomics"
+  - "biological invasions"
+  - "bridgehead effect"
+  - "ddRAD-seq"
+  - "approximate Bayesian computation"
+  - "BayPass"
+  - "GONE"
+  - "fastsimcoal2"
+preferred-citation:
+  type: article
+  title: "Migration History and Genomic Signals of Adaptation in Two Serial Invasions of the Bull-Headed Dung Beetle, Onthophagus taurus"
+  authors:
+    - family-names: "Martínez"
+      given-names: "Lican E."
+    - family-names: "Macagno"
+      given-names: "Anna L. M."
+    - family-names: "Moczek"
+      given-names: "Armin P."
+    - family-names: "Zattara"
+      given-names: "Eduardo E."
+  journal: "Molecular Ecology"
+  status: submitted

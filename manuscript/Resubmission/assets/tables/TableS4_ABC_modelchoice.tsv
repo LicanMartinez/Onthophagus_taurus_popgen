@@ -1,0 +1,19 @@
+Round	Scenario	Votes	Winner
+R1	(Spain, France), Italy	0.184	
+R1	(Italy, France), Spain	0.224	
+R1	(Italy, Spain), France	0.025	
+R1	France = Italy × Spain	0.567	P = 0.633; OOB = 0.055
+R2	Italy	0.760	P = 0.876; OOB = 0.104
+R2	Spain	0	
+R2	ghost	0	
+R2	Italy + Spain	0.107	
+R2	Italy + ghost	0.069	
+R2	Italy + Spain + ghost	0.064	
+R3	Italy	0.153	
+R3	Spain	0.005	
+R3	ghost	0.003	
+R3	Australia	0.680	P = 0.850; OOB = 0.171
+R3	Italy + Spain	0.050	
+R3	Italy + ghost	0.029	
+R3	Spain + ghost	0.024	
+R3	Italy + Spain + ghost	0.056	

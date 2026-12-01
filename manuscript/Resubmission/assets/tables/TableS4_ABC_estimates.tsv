@@ -1,0 +1,15 @@
+Parameter (R3)	Median	90% CI	Prior	Identified
+N1, Ne Spain	6,678	5,225–14,016	log-uniform	yes
+N2, Ne France	18,669	5,822–75,985	log-uniform	no
+N3, Ne Italy	72,455	36,777–95,472	log-uniform	yes
+N4, Ne Australia	45,733	2,902–91,211	log-uniform	yes
+N5, Ne North America	53,415	517–98,501	log-uniform	no
+NbA, founder Ne Australia	859	311–1,564	log-uniform	yes
+NbU, founder Ne North America	603	68–1,700	log-uniform	yes
+rs, Italian fraction of France	0.83	0.72–0.93	uniform	yes
+teA, expansion of Australia (generations)	30	6–48	uniform	no
+teU, expansion of North America	26	3–48	uniform	no
+tiA, founding of Australia	112	64–146	uniform	no
+tiU, founding of North America (from Australia)	52	41–84	uniform	yes
+tm1, France–Italy divergence	2,006	1,158–2,379	log-uniform	yes
+tm2, Spain–Italy divergence	9,546	5,536–16,157	log-uniform	yes

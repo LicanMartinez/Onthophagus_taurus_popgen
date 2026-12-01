@@ -1,0 +1,51 @@
+R1.snp
+6 parameters and 1 summary statistics
+
+4 scenarios: 6 6 6 6
+scenario 1 [0.25] (5)
+N1 N2 N3
+0 sample 1
+0 sample 2
+0 sample 3
+tm1 merge 1 2
+tm2 merge 1 3
+scenario 2 [0.25] (5)
+N1 N2 N3
+0 sample 1
+0 sample 2
+0 sample 3
+tm1 merge 3 2
+tm2 merge 1 3
+scenario 3 [0.25] (5)
+N1 N2 N3
+0 sample 1
+0 sample 2
+0 sample 3
+tm1 merge 3 1
+tm2 merge 3 2
+scenario 4 [0.25] (6)
+N1 N2 N3
+0 sample 1
+0 sample 2
+0 sample 3
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+
+historical parameters priors (6,1)
+N1 N LU[100.0,100000.0,0.0,0.0]
+N2 N LU[100.0,100000.0,0.0,0.0]
+N3 N LU[100.0,100000.0,0.0,0.0]
+tm1 T LU[500.0,250000.0,0.0,0.0]
+tm2 T LU[500.0,250000.0,0.0,0.0]
+rs A UN[0.0100,0.9900,0.0,0.0]
+tm2>tm1
+DRAW UNTIL
+
+loci description (1)
+7081 <A> G1 from 1
+
+group summary statistics (1)
+group G1 (1)
+HWm 1
+
+scenario N1 N2 N3 tm1 tm2 rs HWm_1

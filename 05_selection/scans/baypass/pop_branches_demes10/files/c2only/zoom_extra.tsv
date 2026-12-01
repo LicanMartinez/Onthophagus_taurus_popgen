@@ -1,0 +1,3 @@
+lineage	peak	chr	start	end	tier	cherry_genes	cherry_labels
+zca_aus	A6b	chr7	26450000	26770000	99 %	KICSTOR complex protein kaptin	TOR pathway (KICSTOR)
+zca_usa	N4b	chr7	7500000	7600000	95 %	doublesex;homeobox protein prospero	dsx; prospero

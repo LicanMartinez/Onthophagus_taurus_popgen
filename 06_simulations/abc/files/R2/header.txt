@@ -1,0 +1,102 @@
+R2.snp
+16 parameters and 1 summary statistics
+
+6 scenarios: 9 9 10 9 10 11
+scenario 1 [0.1667] (10)
+N1 N2 N3 N4
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+tb varNe 4 Nb
+ti merge 3 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+scenario 2 [0.1667] (10)
+N1 N2 N3 N4
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+tb varNe 4 Nb
+ti merge 1 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+scenario 3 [0.1667] (12)
+N1 N2 N3 N4 Ng
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+tb varNe 4 Nb
+ti merge 5 4
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+tg merge 1 5
+scenario 4 [0.1667] (11)
+N1 N2 N3 N4
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+tb varNe 4 Nb
+ti split 4 3 1 ra
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+scenario 5 [0.1667] (13)
+N1 N2 N3 N4 Ng
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+tb varNe 4 Nb
+ti split 4 3 5 ra
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+tg merge 1 5
+scenario 6 [0.1667] (16)
+N1 N2 N3 N4 Ng Np
+0 sample 1
+0 sample 2
+0 sample 3
+0 sample 4
+tb varNe 4 Nb
+ti split 4 3 6 ra
+ti2 split 6 1 5 rb
+tm1 split 2 3 1 rs
+tm2 merge 1 3
+tg merge 1 5
+
+historical parameters priors (16,6)
+N1 N LU[100.0,100000.0,0.0,0.0]
+N2 N LU[100.0,100000.0,0.0,0.0]
+N3 N LU[100.0,100000.0,0.0,0.0]
+N4 N LU[100.0,100000.0,0.0,0.0]
+tb T UN[1.0,50.0,0.0,0.0]
+Nb N LU[2.0,2000.0,0.0,0.0]
+ti T UN[45.0,150.0,0.0,0.0]
+tm1 T LU[517.0,2449.0,0.0,0.0]
+rs A UN[0.2650,0.9710,0.0,0.0]
+tm2 T LU[1252.0,29375.0,0.0,0.0]
+Ng N LU[100.0,100000.0,0.0,0.0]
+tg T LU[1000.0,400000.0,0.0,0.0]
+ra A UN[0.0500,0.9500,0.0,0.0]
+Np N LU[100.0,100000.0,0.0,0.0]
+ti2 T UN[45.0,150.0,0.0,0.0]
+rb A UN[0.0500,0.9500,0.0,0.0]
+ti>tb
+tm1>ti
+tm2>tm1
+tg>tm2
+ti2>ti
+tg>ti2
+DRAW UNTIL
+
+loci description (1)
+8534 <A> G1 from 1
+
+group summary statistics (1)
+group G1 (1)
+HWm 1
+
+scenario N1 N2 N3 N4 tb Nb ti tm1 rs tm2 Ng tg ra Np ti2 rb HWm_1

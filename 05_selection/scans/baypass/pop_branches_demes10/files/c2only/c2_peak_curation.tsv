@@ -1,0 +1,15 @@
+lineage	auto_id	peak	chr	under_start	under_end	cherry_genes	cherry_labels	window_label	demes9_ids	hand_start	hand_end
+zca_aus	CX1_08	A1	chr5	1990957	2982427					2367029	2781804
+zca_aus	CX1_09	A2	chr5	3366266	3648710				A1	3366075	3662273
+zca_aus	CX1_10	A3	chr5	8539278	10590481				A2	9113944	10155881
+zca_aus	CX1_12	A4	chr5	10867191	12292598					11309488	11727355
+zca_aus	CX1_13	A5	chr5	12324727	14542289				A3	12387103	12925593
+zca_aus	CX1_16	A6	chr7	24256770	26895939	juvenile hormone acid O-methyltransferase;esterase B1-like	JHAMT; JH esterase; TOR (KICSTOR)	JHAMT; JH esterase	A4,A4b	24473128	26701776
+zca_aus	CX1_18	A7	chr8	15853709	16490373				A5	16092776	16493167
+zca_usa	CX2_01	N1	chr1	8444029	8708803	casein kinase II subunit alpha;odorant receptor 49b	CK2α (clock); odorant receptors	CK2α (clock); odorant receptors	N1	8463761	8672467
+zca_usa	CX2_03	N2	chr1	14612625	14921743				N2	14649653	14927399
+zca_usa	CX2_05	N3	chr1	18189522	18875742				N3	18314031	18735324
+zca_usa	CX2_08	N4	chr7	7565423	7833628	doublesex;homeobox protein prospero	dsx; prospero (flank)			7567033	7846521
+zca_usa	CX2_09	N5	chr7	11385582	11694317				N6	11451776	11661858
+zca_usa	CX2_11	N6	chr8	8817827	9115826					8872161	9095923
+zca_usa	CX2_12	N7	chr11	4517156	4970829				N7	4621556	4887927

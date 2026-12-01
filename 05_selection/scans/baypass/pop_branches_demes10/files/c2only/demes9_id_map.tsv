@@ -1,0 +1,17 @@
+lineage	demes10	demes9
+zca_aus	A1	""
+zca_aus	A2	A1
+zca_aus	A3	A2
+zca_aus	A4	""
+zca_aus	A5	A3
+zca_aus	A6	A4,A4b
+zca_aus	A7	A5
+zca_usa	N1	N1
+zca_usa	N2	N2
+zca_usa	N3	N3
+zca_usa	N4	""
+zca_usa	N5	N6
+zca_usa	N6	""
+zca_usa	N7	N7
+zca_usa	-	N4
+zca_usa	-	N5
